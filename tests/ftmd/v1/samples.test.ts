@@ -1,7 +1,11 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
-import { parseFamilyTree, renderFamilyTreeSvg } from "@/lib/familytree";
+import {
+  DEFAULT_FAMILY_TREE_EXAMPLE,
+  parseFamilyTree,
+  renderFamilyTreeSvg,
+} from "@/lib/familytree";
 
 const samplesDir = join(process.cwd(), "public", "samples");
 const samples = readdirSync(samplesDir).filter((f) => f.endsWith(".ftmd"));
@@ -34,5 +38,22 @@ describe("bundled samples", () => {
     await expect(svg).toMatchFileSnapshot(
       `./__render__/${file.replace(/\.ftmd$/, "")}.svg`,
     );
+  });
+});
+
+describe("documentation examples", () => {
+  it("default editor example parses without issues", () => {
+    expect(parseFamilyTree(DEFAULT_FAMILY_TREE_EXAMPLE).issues).toEqual([]);
+  });
+
+  it.each([
+    "README.md",
+    "docs/ftmd-v1.md",
+    "src/components/family-tree-how-to-sheet.tsx",
+  ])("%s example parses without issues", (file) => {
+    const text = readFileSync(join(process.cwd(), file), "utf8");
+    const example = text.match(/(<!-- ftmd v1 -->\n[\s\S]*?)(?:\n```|`;)/)?.[1];
+    expect(example).toBeDefined();
+    expect(parseFamilyTree(example ?? "").issues).toEqual([]);
   });
 });

@@ -7,15 +7,18 @@ nested bullet list where nesting expresses parent → union → child relations.
 
 ```markdown
 <!-- ftmd v1 -->
-# The Duck Family
+# Tudor Dynasty
 
-- Fergus McDuck @fergus_mcduck
-  - + Downy O'Drake @downy_odrake
-    - Scrooge McDuck @scrooge_mcduck "Scrooge" [v] (1867-1967)
-    - Hortense McDuck @hortense_mcduck
-      - + Quackmore Duck @quackmore_duck
-        - Donald Duck @donald_duck [v]
-        - a+ Adopted Duck {raised by Hortense}
+- Henry VII @henry7 "Henry VII" [v] (1457-1509)
+  - + Elizabeth of York @elizabeth_york (1466-1503)
+    - Henry VIII @henry8 "Henry VIII" [v] (1491-1547)
+      - x+ Catherine of Aragon @catherine_aragon (1485-1536)
+        - Mary I @mary1 "Mary I" [v] (1516-1558)
+      - x+ Anne Boleyn @anne_boleyn (1501-1536)
+        - Elizabeth I @elizabeth1 "Elizabeth I" [v] (1533-1603) {The Virgin Queen}
+    - Mary Tudor @mary_tudor (1496-1533)
+      - + Charles Brandon @charles_brandon "Duke of Suffolk"
+        - Frances Brandon @frances_brandon (1517-1559)
 ```
 
 ## 1. Lines

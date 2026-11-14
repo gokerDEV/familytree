@@ -6,11 +6,13 @@ browser (IndexedDB). Nothing is uploaded.
 
 ```markdown
 <!-- ftmd v1 -->
-# The Duck Family
+# Tudor Dynasty
 
-- Fergus McDuck @fergus_mcduck
-  - + Downy O'Drake @downy_odrake
-    - Scrooge McDuck @scrooge_mcduck "Scrooge" [v] (1867-1967)
+- Henry VII @henry7 "Henry VII" [v] (1457-1509)
+  - + Elizabeth of York @elizabeth_york (1466-1503)
+    - Henry VIII @henry8 "Henry VIII" [v] (1491-1547)
+      - x+ Anne Boleyn @anne_boleyn (1501-1536)
+        - Elizabeth I @elizabeth1 "Elizabeth I" [v] (1533-1603)
 ```
 
 - Notation spec: [docs/ftmd-v1.md](docs/ftmd-v1.md) (v1 is locked)

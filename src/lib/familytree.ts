@@ -303,33 +303,28 @@ export function mergeFamilyTreeVisualConfig(
 }
 
 export const DEFAULT_FAMILY_TREE_EXAMPLE = `<!-- ftmd v1 -->
-# Yılmaz Krallığı / Ailesi
+# Tudor Dynasty
 
-- Ahmet Yılmaz @ahmet1945 "Kral Ahmet" (1945)
-  - + Ayşe Yılmaz @ayse1948 "Kraliçe Ayşe" (1948)
-    - Mehmet Yılmaz @mehmet1972 "Büyük Oğul" (1972)
-      - x+ Fatma Demir @fatma1974 (1974)
-        - Ali Yılmaz @ali1998 (1998)
-        - Elif Yılmaz @elif2001 [v] (2001)
-        - a+ Ece Yılmaz @ece2004 (2004)
-      - + Sema Kaya @sema1978 (1978)
-        - ~ Bora Kaya @bora2005 (2005) {Sema'nın önceki evliliğinden çocuğu}
-
-    - Zeynep Yılmaz @zeynep1975 [v] (1975)
-      - x+ Kemal Arslan @kemal1973 (1973)
-        - Mert Arslan @mert1999 (1999)
-        - Deniz Arslan @deniz2002 (2002)
-        - a+ Ekin Arslan @ekin2006 (2006)
-      - + Murat Çelik @murat1977 (1977)
-        - ~ Lara Çelik @lara2008 (2008) {Murat'ın önceki evliliğinden çocuğu}
-
-    - a+ Cem Yılmaz @cem1980 (1980)
-      - x+ Derya Koç @derya1982 (1982)
-        - Okan Yılmaz @okan2007 (2007)
-        - Selin Yılmaz @selin2010 (2010)
-        - a+ Ada Yılmaz @ada2013 (2013)
-      - + Nehir Aydın @nehir1985 (1985)
-        - ~ Tuna Aydın @tuna2011 (2011) {Nehir'in önceki evliliğinden çocuğu}`;
+- Henry VII @henry7 "Henry VII" [v] (1457-1509) {Founder of the Tudor dynasty}
+  - + Elizabeth of York @elizabeth_york (1466-1503)
+    - Arthur Tudor @arthur_tudor (1486-1502)
+      - + Catherine of Aragon @catherine_aragon
+    - Margaret Tudor @margaret_tudor (1489-1541)
+      - + James IV of Scotland @james4_scotland "James IV" (1473-1513)
+        - James V of Scotland @james5_scotland "James V" (1512-1542)
+    - Henry VIII @henry8 "Henry VIII" [v] (1491-1547)
+      - x+ Catherine of Aragon @catherine_aragon (1485-1536)
+        - Mary I @mary1 "Mary I" [v] (1516-1558)
+      - x+ Anne Boleyn @anne_boleyn (1501-1536)
+        - Elizabeth I @elizabeth1 "Elizabeth I" [v] (1533-1603) {The Virgin Queen}
+      - + Jane Seymour @jane_seymour (1508-1537)
+        - Edward VI @edward6 "Edward VI" [v] (1537-1553)
+      - + Catherine Parr @catherine_parr (1512-1548)
+    - Mary Tudor @mary_tudor (1496-1533)
+      - + Charles Brandon @charles_brandon "Duke of Suffolk" (1484-1545)
+        - Frances Brandon @frances_brandon (1517-1559)
+          - + Henry Grey @henry_grey (1517-1554)
+            - Lady Jane Grey @lady_jane_grey "Nine Days' Queen" [v] (1537-1554)`;
 
 type MutableDocument = {
   title?: string;

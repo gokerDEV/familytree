@@ -56,18 +56,19 @@ function RefTable({ rows }: { rows: Array<[string, string]> }) {
 }
 
 const EXAMPLE = `<!-- ftmd v1 -->
-# The Duck Family
+# Tudor Dynasty
 
-- Fergus McDuck @fergus
-  - + Downy O'Drake @downy
-    - Scrooge McDuck @scrooge "Scrooge" [v] (1867-1967)
-    - Hortense McDuck @hortense
-      - + Quackmore Duck @quackmore
-        - Donald Duck @donald
-        - a+ Dewey Duck {adopted}
-      - x+ Former Husband
-- Elvira Coot @elvira + Humperdink Duck @humperdink
-  - Quackmore Duck @quackmore`;
+- Henry VII @henry7 "Henry VII" [v] (1457-1509)
+  - + Elizabeth of York @elizabeth_york (1466-1503)
+    - Arthur Tudor @arthur_tudor (1486-1502)
+      - + Catherine of Aragon @catherine_aragon
+    - Henry VIII @henry8 "Henry VIII" [v] (1491-1547)
+      - x+ Catherine of Aragon @catherine_aragon (1485-1536)
+        - Mary I @mary1 "Mary I" [v] (1516-1558)
+      - x+ Anne Boleyn @anne_boleyn (1501-1536)
+        - Elizabeth I @elizabeth1 "Elizabeth I" [v] (1533-1603)
+      - + Jane Seymour @jane_seymour (1508-1537)
+        - Edward VI @edward6 "Edward VI" [v] (1537-1553)`;
 
 export function FamilyTreeHowToSheet() {
   return (
@@ -78,8 +79,8 @@ export function FamilyTreeHowToSheet() {
         How to
       </SheetTrigger>
       <SheetContent
-        side="left"
-        className="w-[85vw] data-[side=left]:max-w-full! data-[side=left]:w-xl flex flex-col gap-0 p-0"
+        side="right"
+        className="w-[85vw] data-[side=right]:max-w-full! data-[side=right]:w-xl flex flex-col gap-0 p-0"
       >
         <SheetHeader className="p-6 pb-2 text-left">
           <SheetTitle>How to write a family tree</SheetTitle>
@@ -160,7 +161,7 @@ export function FamilyTreeHowToSheet() {
                   ["[v, will]", "Tags, comma separated."],
                 ]}
               />
-              <Code>{`- Ahmet Ali Yılmaz @ahmet "Kral" [v] (1945-2020) {founder}`}</Code>
+              <Code>{`- Henry Tudor @henry8 "Henry VIII" [v] (1491-1547) {King of England}`}</Code>
               <p className="text-sm text-muted-foreground">
                 The last word of the name is the surname. Without{" "}
                 <code>@id</code> an id is generated from the name and dates.

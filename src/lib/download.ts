@@ -16,7 +16,7 @@ export function downloadFile(
   setTimeout(() => URL.revokeObjectURL(url), 0);
 }
 
-/** "The Duck Family" → "the-duck-family" (falls back to "family-tree"). */
+/** "Tudor Dynasty" → "tudor-dynasty" (falls back to "family-tree"). */
 export function fileSlug(title: string | undefined): string {
   return (
     (title ?? "")

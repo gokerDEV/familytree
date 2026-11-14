@@ -94,7 +94,7 @@ export function FamilyTreeTemplateSheet({
         side="left"
         showOverlay={false}
         initialFocus={false}
-        className="w-[90vw] data-[side=left]:max-w-full! data-[side=left]:w-[400px] flex flex-col gap-0 p-0 shadow-xl"
+        className="w-[90vw] data-[side=left]:top-14! data-[side=left]:h-auto! data-[side=left]:max-w-full! data-[side=left]:w-[460px] flex flex-col gap-0 p-0 shadow-xl"
       >
         <SheetHeader className="flex flex-row items-center justify-between space-y-0 p-6 pb-2 pr-12 text-left">
           <SheetTitle>Customize template</SheetTitle>
@@ -128,7 +128,7 @@ export function FamilyTreeTemplateSheet({
                       key={key}
                       className="flex items-center justify-between gap-4"
                     >
-                      <Label className="text-sm w-36 truncate">
+                      <Label className="text-sm w-36 shrink-0 truncate">
                         {rule.label}
                       </Label>
                       <div className="flex items-center gap-2 flex-1 justify-end">
@@ -175,7 +175,7 @@ export function FamilyTreeTemplateSheet({
                 Tree connectors
               </h4>
               <div className="flex items-center justify-between gap-4">
-                <Label className="text-sm w-36 truncate">Shape</Label>
+                <Label className="text-sm w-36 shrink-0 truncate">Shape</Label>
                 <Select
                   value={visualConfig.connectors.shape}
                   onValueChange={(val) => {
@@ -210,7 +210,7 @@ export function FamilyTreeTemplateSheet({
                       key={key}
                       className="flex items-center justify-between gap-4"
                     >
-                      <Label className="text-sm w-36 truncate">
+                      <Label className="text-sm w-36 shrink-0 truncate">
                         {rule.label}
                       </Label>
                       <div className="flex items-center gap-2 flex-1 justify-end">

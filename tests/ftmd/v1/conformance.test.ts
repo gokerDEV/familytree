@@ -86,17 +86,17 @@ describe("FTMD v1 — version directive", () => {
 describe("FTMD v1 — person", () => {
   it("parses name, surname, id, nickname, tags, dates and info", () => {
     const result = parse(
-      '- Ahmet Ali Yılmaz @ahmet1945 "Kral" [v, will] (1945-2020) {note one} {note two}',
+      '- Mary Ann Evans @mary1819 "George Eliot" [v, will] (1819-1880) {note one} {note two}',
     );
     expect(result.ok).toBe(true);
-    expect(person(result, "ahmet1945")).toMatchObject({
-      displayName: "Ahmet Ali Yılmaz",
-      name: "Ahmet Ali",
-      surname: "Yılmaz",
-      nickname: "Kral",
+    expect(person(result, "mary1819")).toMatchObject({
+      displayName: "Mary Ann Evans",
+      name: "Mary Ann",
+      surname: "Evans",
+      nickname: "George Eliot",
       tags: ["v", "will"],
-      birthDate: "1945",
-      deathDate: "2020",
+      birthDate: "1819",
+      deathDate: "1880",
       info: "note one\nnote two",
     });
   });
@@ -109,8 +109,8 @@ describe("FTMD v1 — person", () => {
   });
 
   it("generates a slug id from name and dates when @id is missing", () => {
-    expect(parse("- Çağrı Öz (1990)").document.persons[0]?.id).toBe(
-      "cagri-oz-1990",
+    expect(parse("- Zoë Brontë (1990)").document.persons[0]?.id).toBe(
+      "zoe-bronte-1990",
     );
   });
 
@@ -124,8 +124,8 @@ describe("FTMD v1 — person", () => {
   });
 
   it("slug transliterates letters without a decomposition", () => {
-    expect(parse("- Işık Straße Łukasz").document.persons[0]?.id).toBe(
-      "isik-strasse-lukasz",
+    expect(parse("- Dotless ı Straße Łukasz").document.persons[0]?.id).toBe(
+      "dotless-i-strasse-lukasz",
     );
   });
 

@@ -3,6 +3,7 @@
   <g transform="scale(1.6785)">
     <rect x=".7" y=".7" width="111.2" height="33.9" fill="{{fillColor}}" stroke="{{strokeColor}}" stroke-miterlimit="10" stroke-width="1.4"/>
     <text x="56.3" y="21.5" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="10" font-weight="700" fill="{{textColor}}" text-anchor="middle">{{displayName}}</text>
-    <g transform="translate(120, -6)">{{tags}}</g>
+    
   </g>
+  <g transform="translate(17, -17)">{{tags}}</g>
 </svg>

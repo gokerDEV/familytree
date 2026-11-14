@@ -10,13 +10,16 @@ import {
 } from "@/components/ui/resizable";
 import {
   DEFAULT_FAMILY_TREE_EXAMPLE,
+  type FamilyTreeDataMap,
   type FamilyTreeVisualConfig,
   mergeFamilyTreeVisualConfig,
 } from "@/lib/familytree";
+import { FamilyTreeDataSheet } from "./family-tree-data-sheet";
 import { FamilyTreeHeader } from "./family-tree-header";
 import { FamilyTreePreview } from "./family-tree-preview";
 
 const FAMILY_TREE_VISUAL_CONFIG_STORAGE_KEY = "familytree.visual-config.v1";
+const FAMILY_TREE_DATA_MAP_STORAGE_KEY = "familytree.data-map.v1";
 
 export function FamilyTreeEditor() {
   const [source, setSource] = useState(DEFAULT_FAMILY_TREE_EXAMPLE);
@@ -27,6 +30,10 @@ export function FamilyTreeEditor() {
   const [visualConfig, setVisualConfig] = useState<FamilyTreeVisualConfig>(() =>
     mergeFamilyTreeVisualConfig(),
   );
+  const [dataMaps, setDataMaps] = useState<Record<string, FamilyTreeDataMap>>(
+    {},
+  );
+  const [isImagesSheetOpen, setIsImagesSheetOpen] = useState(false);
   const [templateSvg, setTemplateSvg] = useState<string | null>(null);
   const [isMounted, setIsMounted] = useState(false);
 
@@ -40,6 +47,17 @@ export function FamilyTreeEditor() {
         setVisualConfig(mergeFamilyTreeVisualConfig(JSON.parse(stored)));
       } catch (e) {
         console.error("Failed to parse stored visual config", e);
+      }
+    }
+
+    const storedDataMapStr = localStorage.getItem(
+      FAMILY_TREE_DATA_MAP_STORAGE_KEY,
+    );
+    if (storedDataMapStr) {
+      try {
+        setDataMaps(JSON.parse(storedDataMapStr));
+      } catch (e) {
+        console.error("Failed to parse stored data map", e);
       }
     }
 
@@ -71,7 +89,19 @@ export function FamilyTreeEditor() {
   }, [visualConfig, isMounted]);
 
   useEffect(() => {
-    if (visualConfig.cardTemplateId && visualConfig.cardTemplateId !== "default") {
+    if (isMounted) {
+      localStorage.setItem(
+        FAMILY_TREE_DATA_MAP_STORAGE_KEY,
+        JSON.stringify(dataMaps),
+      );
+    }
+  }, [dataMaps, isMounted]);
+
+  useEffect(() => {
+    if (
+      visualConfig.cardTemplateId &&
+      visualConfig.cardTemplateId !== "default"
+    ) {
       fetch(`/templates/${visualConfig.cardTemplateId}.svg`)
         .then((res) => res.text())
         .then(setTemplateSvg)
@@ -117,6 +147,14 @@ export function FamilyTreeEditor() {
     }
   };
 
+  const activeDataMap = dataMaps[activeSample] || {};
+  const handleDataMapChange = (newMap: FamilyTreeDataMap) => {
+    setDataMaps((prev) => ({
+      ...prev,
+      [activeSample]: newMap,
+    }));
+  };
+
   if (!isMounted) return null;
 
   return (
@@ -128,6 +166,15 @@ export function FamilyTreeEditor() {
         activeSample={activeSample}
         onSelectSample={handleSelectSample}
         isDirty={isDirty}
+        onOpenImagesSheet={() => setIsImagesSheetOpen(true)}
+      />
+
+      <FamilyTreeDataSheet
+        open={isImagesSheetOpen}
+        onOpenChange={setIsImagesSheetOpen}
+        source={source}
+        dataMap={activeDataMap}
+        onChangeDataMap={handleDataMapChange}
       />
 
       <div className="flex-1 overflow-hidden w-full">
@@ -159,6 +206,8 @@ export function FamilyTreeEditor() {
               source={source}
               visualConfig={visualConfig}
               templateSvg={templateSvg}
+              dataMap={activeDataMap}
+              activeSample={activeSample}
             />
           </ResizablePanel>
         </ResizablePanelGroup>

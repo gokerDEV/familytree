@@ -1,0 +1,17 @@
+# The Skywalker Family — Compact Portrait Tree
+
+- Shmi Skywalker @shmi_skywalker "Shmi"
+  - + Cliegg Lars @cliegg_lars "Cliegg Lars"
+    - ~ Owen Lars @owen_lars "Owen"
+      - + Beru Whitesun Lars @beru_lars "Beru"
+        - ~ Luke Skywalker @luke_skywalker "Raised by Owen & Beru"
+    - Anakin Skywalker @anakin_skywalker "Darth Vader" [v]
+      - + Padmé Amidala @padme_amidala "Padmé"
+        - Luke Skywalker @luke_skywalker "Luke" [v]
+        - Leia Organa @leia_organa "Leia" [v]
+          - + Han Solo @han_solo "Han"
+            - Ben Solo @ben_solo "Kylo Ren" [m:heir]
+
+- Bail Organa @bail_organa "Bail"
+  - + Breha Organa @breha_organa "Breha"
+    - a+ Leia Organa @leia_organa "Leia" [v]

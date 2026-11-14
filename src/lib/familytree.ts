@@ -282,7 +282,8 @@ export function mergeFamilyTreeVisualConfig(
       ...stored?.connectors,
     },
     cardTemplateId:
-      stored?.cardTemplateId || DEFAULT_FAMILY_TREE_VISUAL_CONFIG.cardTemplateId,
+      stored?.cardTemplateId ||
+      DEFAULT_FAMILY_TREE_VISUAL_CONFIG.cardTemplateId,
   };
 }
 
@@ -541,7 +542,13 @@ export function parseFamilyTree(
           return;
         }
 
-        attachPerson(document, parent, personNode, parsedItem.relationKind, line);
+        attachPerson(
+          document,
+          parent,
+          personNode,
+          parsedItem.relationKind,
+          line,
+        );
         const unionNode = createUnion(
           document,
           parsedItem.unionKind ?? "current",
@@ -1042,7 +1049,10 @@ function extractRows(
   return rows;
 }
 
-function computeRowLayouts(rows: Map<number, RowLayoutNode[]>, context: RenderContext) {
+function computeRowLayouts(
+  rows: Map<number, RowLayoutNode[]>,
+  context: RenderContext,
+) {
   const cardW = context.options.cardWidth;
   const cardH = context.options.cardHeight;
   const spouseGap = context.options.partnerGap;
@@ -1130,7 +1140,8 @@ function renderRowLayoutNode(
       (entry) => entry.personId === union.spousePersonId,
     );
     const unionInfo = context.unionById.get(union.unionId);
-    const relationType = unionInfo?.kind === "former" ? "formerSpouse" : "spouse";
+    const relationType =
+      unionInfo?.kind === "former" ? "formerSpouse" : "spouse";
 
     if (spouse) {
       drawConnector(
@@ -1161,7 +1172,8 @@ function renderRowLayoutNode(
 
     if (!union.childrenIds.length) continue;
     const childNodes = (rows.get(node.depth + 1) || []).filter(
-      (child) => !child.isDummy && union.childrenIds.includes(child.personId ?? ""),
+      (child) =>
+        !child.isDummy && union.childrenIds.includes(child.personId ?? ""),
     );
 
     for (const child of childNodes) {
@@ -1195,7 +1207,11 @@ function renderCard(
   context: RenderContext,
   incomingRelation: keyof FamilyTreeVisualConfig["relations"],
 ): Point {
-  const visual = resolvePersonVisual(person, incomingRelation, context.visualConfig);
+  const visual = resolvePersonVisual(
+    person,
+    incomingRelation,
+    context.visualConfig,
+  );
   const displayName = person?.displayName ?? "Unknown";
   const dates = formatDates(person);
 
@@ -1234,7 +1250,12 @@ function renderCard(
         `<text x="${round(x + 14)}" y="${round(y + (person?.nickname ? 56 : 40))}" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="11" fill="${attr(context.theme.mutedText)}">${text(dates)}</text>`,
       );
     }
-    renderTags(person?.tags ?? [], x + context.options.cardWidth - 12, y + 12, context);
+    renderTags(
+      person?.tags ?? [],
+      x + context.options.cardWidth - 12,
+      y + 12,
+      context,
+    );
   }
 
   return {
@@ -1257,7 +1278,14 @@ function renderCardTemplate(
       attr(personData[key] ?? ""),
     )
     .replace(/\{\{([A-Za-z0-9_-]+)\}\}/g, (_, key: string) =>
-      resolveBuiltinTemplateValue(key, person, context, borderColor, displayName, dates),
+      resolveBuiltinTemplateValue(
+        key,
+        person,
+        context,
+        borderColor,
+        displayName,
+        dates,
+      ),
     );
 }
 
@@ -1313,9 +1341,13 @@ function getPersonData(
   return dataMap[person.id] ?? dataMap[`@${person.id}`] ?? {};
 }
 
-function getTemplateSize(template: string | null): { width: number; height: number } | undefined {
+function getTemplateSize(
+  template: string | null,
+): { width: number; height: number } | undefined {
   if (!template) return undefined;
-  const viewBox = template.match(/viewBox="\s*[-\d.]+\s+[-\d.]+\s+([\d.]+)\s+([\d.]+)\s*"/);
+  const viewBox = template.match(
+    /viewBox="\s*[-\d.]+\s+[-\d.]+\s+([\d.]+)\s+([\d.]+)\s*"/,
+  );
   if (!viewBox) return undefined;
   const width = Number.parseFloat(viewBox[1] ?? "");
   const height = Number.parseFloat(viewBox[2] ?? "");
@@ -1338,7 +1370,11 @@ function resolvePersonVisual(
   config: FamilyTreeVisualConfig,
 ) {
   const relationRule = config.relations[incomingRelation];
-  const baseColor = resolvePersonEffectiveColor(person, incomingRelation, config);
+  const baseColor = resolvePersonEffectiveColor(
+    person,
+    incomingRelation,
+    config,
+  );
   const isDeceased = !!person?.deathDate;
   return {
     borderColor: isDeceased
@@ -1353,7 +1389,12 @@ function formatStatusLabel(tag: string): string {
   return tag;
 }
 
-function renderTags(tags: string[], rightX: number, y: number, context: RenderContext): void {
+function renderTags(
+  tags: string[],
+  rightX: number,
+  y: number,
+  context: RenderContext,
+): void {
   let cursorX = rightX;
   for (const tag of tags.slice(0, 3).reverse()) {
     const color = findStatusColor(tag, context.visualConfig);
@@ -1409,8 +1450,16 @@ function layoutLegend(context: RenderContext, maxWidth: number) {
     color: rule.color,
     width: 24 + rule.label.length * 7,
   }));
-  const rows: Array<Array<{ x: number; y: number; label: string; color: string; width: number }>> = [];
-  let currentRow: Array<{ x: number; y: number; label: string; color: string; width: number }> = [];
+  const rows: Array<
+    Array<{ x: number; y: number; label: string; color: string; width: number }>
+  > = [];
+  let currentRow: Array<{
+    x: number;
+    y: number;
+    label: string;
+    color: string;
+    width: number;
+  }> = [];
   let currentRowWidth = 0;
   const itemGap = 32;
   const rowHeight = 24;
@@ -1490,7 +1539,8 @@ function findStatusColor(
   tag: string,
   config: FamilyTreeVisualConfig,
 ): string | undefined {
-  if (tag === "v" && config.statuses.heir.visible) return config.statuses.heir.color;
+  if (tag === "v" && config.statuses.heir.visible)
+    return config.statuses.heir.color;
   if (tag.startsWith("m") && config.statuses.inheritance.visible) {
     return config.statuses.inheritance.color;
   }
@@ -1500,7 +1550,8 @@ function findStatusColor(
   if (tag === "red" && config.statuses.renounced.visible) {
     return config.statuses.renounced.color;
   }
-  if (tag === "will" && config.statuses.will.visible) return config.statuses.will.color;
+  if (tag === "will" && config.statuses.will.visible)
+    return config.statuses.will.color;
   return undefined;
 }
 

@@ -9,6 +9,7 @@ import {
   ContextMenuTrigger,
 } from "@/components/ui/context-menu";
 import {
+  type FamilyTreeDataMap,
   type FamilyTreeVisualConfig,
   parseAndRenderFamilyTreeSvg,
 } from "@/lib/familytree";
@@ -17,20 +18,25 @@ interface FamilyTreePreviewProps {
   source: string;
   visualConfig: FamilyTreeVisualConfig;
   templateSvg?: string | null;
+  dataMap?: FamilyTreeDataMap;
+  activeSample?: string;
 }
 
 export function FamilyTreePreview({
   source,
   visualConfig,
   templateSvg,
+  dataMap,
+  activeSample,
 }: FamilyTreePreviewProps) {
   const { result, svg } = useMemo(() => {
     return parseAndRenderFamilyTreeSvg(source, {
       visualConfig,
       showLegend: true,
       cardTemplateSvg: templateSvg,
+      dataMap,
     });
-  }, [source, visualConfig, templateSvg]);
+  }, [source, visualConfig, templateSvg, dataMap]);
 
   const [scale, setScale] = useState(1);
   const [pan, setPan] = useState({ x: 0, y: 0 });
@@ -99,6 +105,15 @@ export function FamilyTreePreview({
       y: (containerRect.height - viewBox.height * clampedScale) / 2,
     });
   }, []);
+
+  useEffect(() => {
+    if (activeSample) {
+      const timeout = setTimeout(() => {
+        fitToWindow();
+      }, 50);
+      return () => clearTimeout(timeout);
+    }
+  }, [activeSample, fitToWindow]);
 
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {

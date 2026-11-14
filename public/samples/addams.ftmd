@@ -1,0 +1,17 @@
+# The Addams Family — Compact Portrait Tree
+
+- Grandmama Addams @grandmama_addams "Grandmama" [m:matriarch]
+  - + Unknown Addams @unknown_addams
+    - Gomez Addams @gomez_addams "Gomez" [v]
+      - + Morticia Frump @morticia_addams "Morticia" [v]
+        - Wednesday Addams @wednesday_addams "Wednesday"
+        - Pugsley Addams @pugsley_addams "Pugsley"
+        - Pubert Addams @pubert_addams "Pubert" {Addams Family Values}
+      - ~ Thing @thing "Thing" {Household companion}
+      - ~ Lurch @lurch "Lurch" {Butler}
+    - Uncle Fester @uncle_fester "Fester"
+    - Cousin Itt @cousin_itt "Cousin Itt"
+- Hester Frump @hester_frump "Granny Frump" [m:frump]
+  - + Unknown Frump @unknown_frump
+    - Morticia Frump @morticia_addams "Morticia" [v]
+    - Ophelia Frump @ophelia_frump "Ophelia"

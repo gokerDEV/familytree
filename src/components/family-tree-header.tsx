@@ -1,8 +1,9 @@
 "use client";
 
 import { Dialog } from "@base-ui/react/dialog";
+import { Image as ImageIcon, RefreshCcw } from "lucide-react";
 import { useState } from "react";
-import { buttonVariants } from "@/components/ui/button";
+import { Button, buttonVariants } from "@/components/ui/button";
 import {
   Select,
   SelectContent,
@@ -11,6 +12,7 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import type { FamilyTreeVisualConfig } from "@/lib/familytree";
+import { useSamples } from "@/hooks/use-samples";
 import { FamilyTreeHowToSheet } from "./family-tree-how-to-sheet";
 
 interface FamilyTreeHeaderProps {
@@ -20,6 +22,7 @@ interface FamilyTreeHeaderProps {
   activeSample: string;
   onSelectSample: (content: string) => void;
   isDirty: boolean;
+  onOpenImagesSheet: () => void;
 }
 
 export function FamilyTreeHeader({
@@ -29,7 +32,9 @@ export function FamilyTreeHeader({
   activeSample,
   onSelectSample,
   isDirty,
+  onOpenImagesSheet,
 }: FamilyTreeHeaderProps) {
+  const { samples, getSampleLabel } = useSamples();
   const [confirmOpen, setConfirmOpen] = useState(false);
   const [pendingSample, setPendingSample] = useState<string | null>(null);
 
@@ -57,19 +62,25 @@ export function FamilyTreeHeader({
         <span className="font-semibold text-foreground">family tree</span>
         <Select value={activeSample} onValueChange={handleSampleChange}>
           <SelectTrigger className="w-[180px] h-8 text-xs">
-            <SelectValue placeholder="Load a sample..." />
+            <SelectValue placeholder="Load a sample...">
+              {getSampleLabel(activeSample)}
+            </SelectValue>
           </SelectTrigger>
           <SelectContent>
-            <SelectItem value="custom">Custom</SelectItem>
-            <SelectItem value="ottoman">Ottoman Dynasty</SelectItem>
-            <SelectItem value="tudors">Tudors</SelectItem>
-            <SelectItem value="romanov">Romanovs</SelectItem>
+            {samples.map((sample) => (
+              <SelectItem key={sample.value} value={sample.value}>
+                {sample.label}
+              </SelectItem>
+            ))}
           </SelectContent>
         </Select>
         <Select
           value={visualConfig.cardTemplateId}
           onValueChange={(val) =>
-            setVisualConfig((prev) => ({ ...prev, cardTemplateId: val || "default" }))
+            setVisualConfig((prev) => ({
+              ...prev,
+              cardTemplateId: val || "default",
+            }))
           }
         >
           <SelectTrigger className="w-[180px] h-8 text-xs">
@@ -83,6 +94,10 @@ export function FamilyTreeHeader({
         </Select>
       </div>
       <div className="flex items-center gap-2">
+        <Button variant="outline" size="sm" onClick={onOpenImagesSheet}>
+          <ImageIcon className="w-4 h-4 mr-2" />
+          Images
+        </Button>
         <FamilyTreeHowToSheet
           visualConfig={visualConfig}
           setVisualConfig={setVisualConfig}

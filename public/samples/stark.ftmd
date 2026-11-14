@@ -1,0 +1,66 @@
+# House Stark
+
+- Brandon Stark @brandon_builder "Bran the Builder" [m:legend] (Age of Heroes)
+  - + Unknown Consort @brandon_builder_consort
+    - Stark Kings of Winter @stark_kings_winter [m:line] {Ancient Stark line, many generations omitted}
+      - Theon Stark @theon_stark "The Hungry Wolf" [v] (?-?)
+      - Brandon Stark @brandon_shipwright "The Shipwright" (?-?)
+        - + Unknown Consort @shipwright_consort
+          - Brandon Stark @brandon_sailor "The Burner" (?-?)
+      - Torrhen Stark @torrhen_stark "The King Who Knelt" [v] (?-?)
+        - + Unknown Queen @torrhen_queen
+          - Stark Lords of Winterfell @stark_lords_winterfell [m:line] {Post-conquest Stark line}
+            - Cregan Stark @cregan_stark "The Old Man of the North" [v] (108-?)
+              - + Arra Norrey @arra_norrey
+                - Rickon Stark @rickon_son_cregan (?-?)
+                  - + Jeyne Manderly @jeyne_manderly
+                    - Sansa Stark @sansa_daughter_rickon (?-?)
+                    - Serena Stark @serena_stark (?-?)
+                    - Jonnel Stark @jonnel_stark "One-Eye" [v] (?-?)
+                      - + Sansa Stark @sansa_daughter_rickon (?-?)
+                    - Edric Stark @edric_stark (?-?)
+                      - + Serena Stark @serena_stark (?-?)
+                    - Barthogan Stark @barthogan_stark "Barth Blacksword" [v] (?-?)
+                    - Brandon Stark @brandon_son_rickon [v] (?-?)
+              - + Alysanne Blackwood @alysanne_blackwood "Black Aly"
+                - Sarra Stark @sarra_stark (?-?)
+                - Alys Stark @alys_stark (?-?)
+                - Raya Stark @raya_stark (?-?)
+                - Mariah Stark @mariah_stark (?-?)
+              - + Lynara Stark @lynara_stark
+                - Artos Stark @artos_stark "The Implacable" (?-?)
+                  - + Lysara Karstark @lysara_karstark
+                    - Brandon Stark @brandon_son_artos (?-?)
+                    - Benjen Stark @benjen_son_artos (?-?)
+                - Beron Stark @beron_stark [v] (?-?)
+                  - + Lorra Royce @lorra_royce
+                    - Donnor Stark @donnor_stark [v] (?-?)
+                    - Willam Stark @willam_stark [v] (?-226 AC)
+                      - + Melantha Blackwood @melantha_blackwood
+                        - Edwyle Stark @edwyle_stark [v] (?-?)
+                          - + Marna Locke @marna_locke
+                            - Rickard Stark @rickard_stark [v] (?-282 AC)
+                              - + Lyarra Stark @lyarra_stark
+                                - Brandon Stark @brandon_son_rickard "The Wild Wolf" [m:heir] (262-282 AC)
+                                  - + Catelyn Tully @catelyn_tully (264-300 AC)
+                                - Eddard Stark @eddard_stark "Ned" [v] (263-299 AC)
+                                  - + Catelyn Tully @catelyn_tully (264-300 AC)
+                                    - Robb Stark @robb_stark "The Young Wolf" [v] (283-299 AC)
+                                      - + Talisa Maegyr @talisa_maegyr (?-299 AC) {show canon}
+                                      - + Jeyne Westerling @jeyne_westerling {book canon}
+                                    - Sansa Stark @sansa_stark [v] (286 AC)
+                                      - x+ Tyrion Lannister @tyrion_lannister (273 AC)
+                                      - x+ Ramsay Bolton @ramsay_bolton (282-303 AC) {show canon}
+                                    - Arya Stark @arya_stark (289 AC)
+                                    - Bran Stark @bran_stark "Bran the Broken" [v] (290 AC)
+                                    - Rickon Stark @rickon_stark (295-303 AC)
+                                  - ~ Jon Snow @jon_snow "Raised as Ned's son" [m:secret] (283 AC)
+                                - Lyanna Stark @lyanna_stark "The She-Wolf" (266-283 AC)
+                                  - + Rhaegar Targaryen @rhaegar_targaryen "The Last Dragon" [m:secret] (259-283 AC)
+                                    - Jon Snow @jon_snow "Aegon Targaryen" [m:claimant] (283 AC)
+                                      - + Ygritte @ygritte (?-300 AC)
+                                      - + Daenerys Targaryen @daenerys_stormborn "Stormborn" [m:claimant] (284 AC) {show canon}
+                                - Benjen Stark @benjen_stark "First Ranger" (267-303 AC)
+                    - Rodrik Stark @rodrik_son_beron (?-?)
+                    - Arrana Stark @arrana_stark (?-?)
+                    - Aregelle Stark @aregelle_stark (?-?)

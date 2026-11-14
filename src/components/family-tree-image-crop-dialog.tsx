@@ -114,7 +114,7 @@ export function FamilyTreeImageCropDialog({
               onComplete={(c) => setCompletedCrop(c)}
               aspect={PORTRAIT_ASPECT}
             >
-              {/* eslint-disable-next-line @next/next/no-img-element */}
+              {/* biome-ignore lint/performance/noImgElement: local blob: URL for cropping */}
               <img
                 ref={imgRef}
                 src={imageUrl}

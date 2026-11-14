@@ -26,9 +26,7 @@ export function useSamples() {
   );
 
   const getSampleLabel = (value: string): string => {
-    return (
-      samples.find((s) => s.value === value)?.label || "Load a sample..."
-    );
+    return samples.find((s) => s.value === value)?.label || "Load a sample...";
   };
 
   return {

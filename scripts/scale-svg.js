@@ -1,10 +1,10 @@
-const fs = require("fs");
+const fs = require("node:fs");
 const file = process.argv[2];
 const scale = parseFloat(process.argv[3]);
 
 let content = fs.readFileSync(file, "utf8");
 
-content = content.replace(/([-\d.]+)/g, (match, num) => {
+content = content.replace(/([-\d.]+)/g, (_match, num) => {
   if (num === "0") return "0";
   if (num === "1.0") return "1.0";
   if (num === "1.1") return "1.1";

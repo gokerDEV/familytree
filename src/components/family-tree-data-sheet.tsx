@@ -52,7 +52,11 @@ export function FamilyTreeDataSheet({
       };
     });
 
-    const inactive: Array<{ refId: string; displayName: string; data: Record<string, string> }> = [];
+    const inactive: Array<{
+      refId: string;
+      displayName: string;
+      data: Record<string, string>;
+    }> = [];
     for (const refId of Object.keys(dataMap)) {
       if (!activeRefs.has(refId)) {
         inactive.push({
@@ -147,16 +151,15 @@ export function FamilyTreeDataSheet({
         key={row.refId}
         className={`flex items-start gap-4 p-3 rounded-lg border bg-card text-card-foreground shadow-sm ${!isActive ? "opacity-50 grayscale" : ""}`}
       >
-        <div
-          role="button"
-          tabIndex={0}
-          className="relative w-[75px] h-[113px] bg-muted border-2 border-dashed border-muted-foreground/25 rounded cursor-pointer overflow-hidden flex flex-col items-center justify-center shrink-0 hover:bg-muted/80 transition-colors"
+        <button
+          type="button"
+          className="relative w-[75px] h-[113px] bg-muted border-2 border-dashed border-muted-foreground/25 rounded cursor-pointer overflow-hidden flex flex-col items-center justify-center shrink-0 hover:bg-muted/80 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
           onClick={() => handleThumbnailClick(row.refId)}
-          onKeyDown={(e) => e.key === "Enter" && handleThumbnailClick(row.refId)}
           title={isActive ? "Click to upload image" : "Inactive person"}
+          aria-label={`Upload image for ${row.displayName}`}
         >
           {hasImage ? (
-            // eslint-disable-next-line @next/next/no-img-element
+            // biome-ignore lint/performance/noImgElement: data: URLs from local storage; next/image adds no value
             <img
               src={row.data.image}
               alt={row.displayName}
@@ -170,7 +173,7 @@ export function FamilyTreeDataSheet({
               </span>
             </>
           )}
-        </div>
+        </button>
         <div className="flex-1 min-w-0 py-1 flex flex-col gap-1">
           <div className="font-medium text-sm truncate">{row.displayName}</div>
           <div className="text-xs text-muted-foreground truncate">

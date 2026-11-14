@@ -1,7 +1,7 @@
 "use client";
 
 import { Dialog } from "@base-ui/react/dialog";
-import { Image as ImageIcon, RefreshCcw } from "lucide-react";
+import { Image as ImageIcon } from "lucide-react";
 import { useState } from "react";
 import { Button, buttonVariants } from "@/components/ui/button";
 import {
@@ -11,8 +11,9 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
-import type { FamilyTreeVisualConfig } from "@/lib/familytree";
 import { useSamples } from "@/hooks/use-samples";
+import type { FamilyTreeVisualConfig } from "@/lib/familytree";
+import { REPOSITORY_URL } from "@/lib/site";
 import { FamilyTreeHowToSheet } from "./family-tree-how-to-sheet";
 
 interface FamilyTreeHeaderProps {
@@ -104,7 +105,7 @@ export function FamilyTreeHeader({
           onResetConfig={onResetConfig}
         />
         <a
-          href="https://github.com/gokerm/familytree"
+          href={REPOSITORY_URL}
           target="_blank"
           rel="noreferrer"
           className={buttonVariants({ variant: "ghost", size: "sm" })}

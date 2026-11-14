@@ -82,10 +82,19 @@ export function FamilyTreeTemplateSheet({
   };
 
   return (
-    <Sheet open={open} onOpenChange={onOpenChange}>
+    // Non-modal: the tree stays visible and interactive while editing.
+    // Closes only via the X button or Escape — not on outside clicks.
+    <Sheet
+      open={open}
+      onOpenChange={onOpenChange}
+      modal={false}
+      disablePointerDismissal
+    >
       <SheetContent
-        side="right"
-        className="w-[85vw] data-[side=right]:max-w-full! data-[side=right]:w-xl flex flex-col gap-0 p-0"
+        side="left"
+        showOverlay={false}
+        initialFocus={false}
+        className="w-[90vw] data-[side=left]:max-w-full! data-[side=left]:w-[400px] flex flex-col gap-0 p-0 shadow-xl"
       >
         <SheetHeader className="flex flex-row items-center justify-between space-y-0 p-6 pb-2 pr-12 text-left">
           <SheetTitle>Customize template</SheetTitle>

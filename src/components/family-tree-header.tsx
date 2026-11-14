@@ -1,7 +1,7 @@
 "use client";
 
 import { Dialog } from "@base-ui/react/dialog";
-import { Download, Image as ImageIcon, Upload } from "lucide-react";
+import { Download, Image as ImageIcon, Paintbrush, Upload } from "lucide-react";
 import { useRef, useState } from "react";
 import { Button, buttonVariants } from "@/components/ui/button";
 import {
@@ -13,8 +13,10 @@ import {
 } from "@/components/ui/select";
 import { useSamples } from "@/hooks/use-samples";
 import type { FamilyTreeVisualConfig } from "@/lib/familytree";
+import { CARD_TEMPLATES, getCardTemplateLabel } from "@/lib/samples";
 import { REPOSITORY_URL } from "@/lib/site";
 import { FamilyTreeHowToSheet } from "./family-tree-how-to-sheet";
+import { FamilyTreeTemplateSheet } from "./family-tree-template-sheet";
 
 interface FamilyTreeHeaderProps {
   visualConfig: FamilyTreeVisualConfig;
@@ -50,6 +52,7 @@ export function FamilyTreeHeader({
     null,
   );
   const importInputRef = useRef<HTMLInputElement>(null);
+  const [templateSheetOpen, setTemplateSheetOpen] = useState(false);
 
   const handleSampleChange = (val: string | null) => {
     if (!val || val === activeSample) return;
@@ -104,27 +107,42 @@ export function FamilyTreeHeader({
             ))}
           </SelectContent>
         </Select>
-        <Select
-          value={visualConfig.cardTemplateId}
-          onValueChange={(val) =>
-            setVisualConfig((prev) => ({
-              ...prev,
-              cardTemplateId: val || "default",
-            }))
-          }
-        >
-          <SelectTrigger
-            className="w-[180px] h-8 text-xs"
-            aria-label="Card template"
+        <div className="flex items-center gap-1.5">
+          <Select
+            value={visualConfig.cardTemplateId}
+            onValueChange={(val) =>
+              setVisualConfig((prev) => ({
+                ...prev,
+                cardTemplateId: val || "default",
+              }))
+            }
           >
-            <SelectValue placeholder="Card Template" />
-          </SelectTrigger>
-          <SelectContent>
-            <SelectItem value="default">Default Rectangle</SelectItem>
-            <SelectItem value="person-00">Template 00</SelectItem>
-            <SelectItem value="person-01">Template 01</SelectItem>
-          </SelectContent>
-        </Select>
+            <SelectTrigger
+              className="w-[180px] h-8 text-xs"
+              aria-label="Card template"
+            >
+              <SelectValue placeholder="Card Template">
+                {getCardTemplateLabel(visualConfig.cardTemplateId)}
+              </SelectValue>
+            </SelectTrigger>
+            <SelectContent>
+              {CARD_TEMPLATES.map((template) => (
+                <SelectItem key={template.value} value={template.value}>
+                  {template.label}
+                </SelectItem>
+              ))}
+            </SelectContent>
+          </Select>
+          <Button
+            variant="outline"
+            size="icon-sm"
+            onClick={() => setTemplateSheetOpen(true)}
+            aria-label="Customize template"
+            title="Customize template"
+          >
+            <Paintbrush className="w-4 h-4" />
+          </Button>
+        </div>
       </div>
       <div className="flex items-center gap-2">
         <Button variant="outline" size="sm" onClick={onOpenImagesSheet}>
@@ -156,11 +174,7 @@ export function FamilyTreeHeader({
           className="hidden"
           onChange={handleImportFile}
         />
-        <FamilyTreeHowToSheet
-          visualConfig={visualConfig}
-          setVisualConfig={setVisualConfig}
-          onResetConfig={onResetConfig}
-        />
+        <FamilyTreeHowToSheet />
         <a
           href={REPOSITORY_URL}
           target="_blank"
@@ -170,6 +184,14 @@ export function FamilyTreeHeader({
           GitHub
         </a>
       </div>
+
+      <FamilyTreeTemplateSheet
+        open={templateSheetOpen}
+        onOpenChange={setTemplateSheetOpen}
+        visualConfig={visualConfig}
+        setVisualConfig={setVisualConfig}
+        onResetConfig={onResetConfig}
+      />
 
       <Dialog.Root
         open={pendingConfirm !== null}

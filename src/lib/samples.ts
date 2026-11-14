@@ -34,11 +34,21 @@ export async function fetchSample(id: string): Promise<string> {
   return res.text();
 }
 
-export const CARD_TEMPLATE_IDS = ["default", "person-00", "person-01"] as const;
+export const CARD_TEMPLATES: readonly SampleItem[] = [
+  { value: "default", label: "Default Rectangle" },
+  { value: "person-00", label: "Template 00" },
+  { value: "person-01", label: "Template 01" },
+];
+
+export const CARD_TEMPLATE_IDS = CARD_TEMPLATES.map((t) => t.value);
+
+export function getCardTemplateLabel(id: string): string {
+  return CARD_TEMPLATES.find((t) => t.value === id)?.label ?? "Card Template";
+}
 
 export async function fetchCardTemplate(id: string): Promise<string | null> {
   if (id === "default") return null;
-  if (!(CARD_TEMPLATE_IDS as readonly string[]).includes(id)) {
+  if (!CARD_TEMPLATE_IDS.includes(id)) {
     throw new Error(`Unknown card template "${id}"`);
   }
   const res = await fetch(`/templates/${id}.svg`);

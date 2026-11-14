@@ -1,16 +1,7 @@
 "use client";
 
-import { Lock } from "lucide-react";
-import { Button, buttonVariants } from "@/components/ui/button";
-import { Label } from "@/components/ui/label";
+import { buttonVariants } from "@/components/ui/button";
 import { ScrollArea } from "@/components/ui/scroll-area";
-import {
-  Select,
-  SelectContent,
-  SelectItem,
-  SelectTrigger,
-  SelectValue,
-} from "@/components/ui/select";
 import { Separator } from "@/components/ui/separator";
 import {
   Sheet,
@@ -20,66 +11,65 @@ import {
   SheetTitle,
   SheetTrigger,
 } from "@/components/ui/sheet";
-import { Slider } from "@/components/ui/slider";
-import { Switch } from "@/components/ui/switch";
-import type {
-  FamilyTreeConnectorShape,
-  FamilyTreeLineStyle,
-  FamilyTreeVisualConfig,
-} from "@/lib/familytree";
 import { REPOSITORY_URL } from "@/lib/site";
 
-interface FamilyTreeHowToSheetProps {
-  visualConfig: FamilyTreeVisualConfig;
-  setVisualConfig: React.Dispatch<React.SetStateAction<FamilyTreeVisualConfig>>;
-  onResetConfig: () => void;
+function Code({ children }: { children: string }) {
+  return (
+    <pre className="overflow-x-auto rounded-md bg-muted p-3 font-mono text-xs leading-relaxed text-foreground">
+      {children}
+    </pre>
+  );
 }
 
-export function FamilyTreeHowToSheet({
-  visualConfig,
-  setVisualConfig,
-  onResetConfig,
-}: FamilyTreeHowToSheetProps) {
-  const updateRelation = <K extends keyof FamilyTreeVisualConfig["relations"]>(
-    key: K,
-    updates: Partial<FamilyTreeVisualConfig["relations"][K]>,
-  ) => {
-    setVisualConfig((prev) => ({
-      ...prev,
-      relations: {
-        ...prev.relations,
-        [key]: { ...prev.relations[key], ...updates },
-      },
-    }));
-  };
+function Section({
+  title,
+  children,
+}: {
+  title: string;
+  children: React.ReactNode;
+}) {
+  return (
+    <section className="space-y-3">
+      <h3 className="font-heading text-sm font-semibold">{title}</h3>
+      {children}
+    </section>
+  );
+}
 
-  const updateStatus = <K extends keyof FamilyTreeVisualConfig["statuses"]>(
-    key: K,
-    updates: Partial<FamilyTreeVisualConfig["statuses"][K]>,
-  ) => {
-    setVisualConfig((prev) => ({
-      ...prev,
-      statuses: {
-        ...prev.statuses,
-        [key]: { ...prev.statuses[key], ...updates },
-      },
-    }));
-  };
+function RefTable({ rows }: { rows: Array<[string, string]> }) {
+  return (
+    <table className="w-full text-sm">
+      <tbody>
+        {rows.map(([syntax, meaning]) => (
+          <tr key={syntax} className="border-b border-border last:border-0">
+            <td className="py-1.5 pr-4 align-top">
+              <code className="whitespace-nowrap rounded bg-muted px-1.5 py-0.5 font-mono text-xs">
+                {syntax}
+              </code>
+            </td>
+            <td className="py-1.5 text-muted-foreground">{meaning}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  );
+}
 
-  const updateDeceased = (desaturate: number) => {
-    setVisualConfig((prev) => ({
-      ...prev,
-      deceased: { ...prev.deceased, desaturate },
-    }));
-  };
+const EXAMPLE = `<!-- ftmd v1 -->
+# The Duck Family
 
-  const updateConnectorShape = (shape: FamilyTreeConnectorShape) => {
-    setVisualConfig((prev) => ({
-      ...prev,
-      connectors: { ...prev.connectors, shape },
-    }));
-  };
+- Fergus McDuck @fergus
+  - + Downy O'Drake @downy
+    - Scrooge McDuck @scrooge "Scrooge" [v] (1867-1967)
+    - Hortense McDuck @hortense
+      - + Quackmore Duck @quackmore
+        - Donald Duck @donald
+        - a+ Dewey Duck {adopted}
+      - x+ Former Husband
+- Elvira Coot @elvira + Humperdink Duck @humperdink
+  - Quackmore Duck @quackmore`;
 
+export function FamilyTreeHowToSheet() {
   return (
     <Sheet>
       <SheetTrigger
@@ -92,202 +82,136 @@ export function FamilyTreeHowToSheet({
         className="w-[85vw] data-[side=left]:max-w-full! data-[side=left]:w-xl flex flex-col gap-0 p-0"
       >
         <SheetHeader className="p-6 pb-2 text-left">
-          <SheetTitle>Documentation & Config</SheetTitle>
-          <SheetDescription className="sr-only">
-            How to use and customize.
+          <SheetTitle>How to write a family tree</SheetTitle>
+          <SheetDescription>
+            Family trees are written in FTMD v1 — a nested Markdown list.
           </SheetDescription>
         </SheetHeader>
         <ScrollArea className="flex-1 min-h-0 p-6 pt-4">
-          <div className="flex flex-col gap-6">
-            <div className="space-y-3">
-              <h3 className="font-medium text-sm">Notation Guide (FTMD v1)</h3>
-              <div className="text-sm font-mono bg-muted p-3 rounded-md text-muted-foreground whitespace-pre">
-                {`<!-- ftmd v1 -->  version (first line, optional)
-# Title
-- Person            2 spaces per level
-+      marriage / spouse
-x+     divorced / former spouse
-a+     adopted child relation
-~      step / external relation
-@id    explicit person id / same person reference
-"..."  nickname
-(...)  birth / death date
-{...}  plain text info
-[...]  status / inheritance / succession tag`}
-              </div>
-              <a
-                href={`${REPOSITORY_URL}/blob/main/docs/ftmd-v1.md`}
-                target="_blank"
-                rel="noreferrer"
-                className="text-xs text-primary underline underline-offset-4"
-              >
-                Full FTMD v1 specification
-              </a>
-            </div>
+          <div className="flex flex-col gap-6 pb-8">
+            <Section title="Example">
+              <Code>{EXAMPLE}</Code>
+            </Section>
 
             <Separator />
 
-            <div className="space-y-6">
-              <div className="flex items-center justify-between">
-                <h3 className="font-medium text-sm">Visual Configuration</h3>
-                <Button
-                  variant="ghost"
-                  size="sm"
-                  onClick={onResetConfig}
-                  className="h-8"
-                >
-                  Reset config
-                </Button>
-              </div>
+            <Section title="Structure">
+              <RefTable
+                rows={[
+                  [
+                    "<!-- ftmd v1 -->",
+                    "Version directive. Optional; if used it must be the first line.",
+                  ],
+                  ["# Title", "Tree title. The first heading is used."],
+                  ["- Person", "A person. Top-level items are tree roots."],
+                  [
+                    "2 spaces",
+                    "One nesting level. No tabs, and only one level deeper at a time.",
+                  ],
+                ]}
+              />
+              <p className="text-sm text-muted-foreground">
+                Every non-empty line must be a heading or a list item. Other
+                lines (paragraphs, <code>##</code>, comments) are reported as
+                errors and skipped.
+              </p>
+            </Section>
 
-              <div className="space-y-4">
-                <h4 className="text-xs font-semibold text-muted-foreground uppercase tracking-wider">
-                  Relationships
-                </h4>
-                <div className="grid gap-4">
-                  {(
-                    Object.keys(visualConfig.relations) as Array<
-                      keyof typeof visualConfig.relations
-                    >
-                  ).map((key) => {
-                    const rule = visualConfig.relations[key];
-                    return (
-                      <div
-                        key={key}
-                        className="flex items-center justify-between gap-4"
-                      >
-                        <Label className="text-sm w-36 truncate">
-                          {rule.label}
-                        </Label>
-                        <div className="flex items-center gap-2 flex-1 justify-end">
-                          <input
-                            type="color"
-                            value={rule.color}
-                            onChange={(e) =>
-                              updateRelation(key, { color: e.target.value })
-                            }
-                            className="h-8 w-8 rounded cursor-pointer p-0 border-0"
-                          />
-                          <Select
-                            value={rule.lineStyle}
-                            onValueChange={(val) => {
-                              if (val) {
-                                updateRelation(key, {
-                                  lineStyle: val as FamilyTreeLineStyle,
-                                });
-                              }
-                            }}
-                          >
-                            <SelectTrigger className="w-24 h-8">
-                              <SelectValue />
-                            </SelectTrigger>
-                            <SelectContent>
-                              <SelectItem value="solid">Solid</SelectItem>
-                              <SelectItem value="dashed">Dashed</SelectItem>
-                              <SelectItem value="dotted">Dotted</SelectItem>
-                            </SelectContent>
-                          </Select>
-                          <div className="flex items-center gap-1.5 w-16 justify-end text-muted-foreground">
-                            <Lock className="w-3.5 h-3.5" />
-                            <span className="text-xs">Locked</span>
-                          </div>
-                        </div>
-                      </div>
-                    );
-                  })}
-                </div>
-              </div>
+            <Section title="Relations">
+              <RefTable
+                rows={[
+                  ["- + Partner", "Current spouse of the person above."],
+                  ["- x+ Partner", "Former / divorced spouse."],
+                  [
+                    "- Child",
+                    "Biological child (of the union or person above).",
+                  ],
+                  ["- a+ Child", "Adopted child."],
+                  ["- ~ Child", "Step child."],
+                  [
+                    "- A + B",
+                    "Inline couple on one line; children nest below.",
+                  ],
+                  ["- A x+ B", "Inline former couple."],
+                ]}
+              />
+              <Code>{`- Mother @mom
+  - + Father @dad        ← union
+    - Child @kid         ← child of mom + dad
+  - Only Mom's Child     ← single parent`}</Code>
+            </Section>
 
-              <div className="space-y-4">
-                <h4 className="text-xs font-semibold text-muted-foreground uppercase tracking-wider">
-                  Tree connectors
-                </h4>
-                <div className="flex items-center justify-between gap-4">
-                  <Label className="text-sm w-36 truncate">Shape</Label>
-                  <Select
-                    value={visualConfig.connectors.shape}
-                    onValueChange={(val) => {
-                      if (val)
-                        updateConnectorShape(val as FamilyTreeConnectorShape);
-                    }}
-                  >
-                    <SelectTrigger className="w-40 h-8">
-                      <SelectValue />
-                    </SelectTrigger>
-                    <SelectContent>
-                      <SelectItem value="curved">Curved</SelectItem>
-                      <SelectItem value="elbow">Elbow</SelectItem>
-                    </SelectContent>
-                  </Select>
-                </div>
-              </div>
+            <Section title="Person details">
+              <p className="text-sm text-muted-foreground">
+                Write the name, then add any of these tokens in any order:
+              </p>
+              <RefTable
+                rows={[
+                  [
+                    "@id",
+                    "Explicit id (letters, digits, _ and -). Same id = same person.",
+                  ],
+                  ['"Nick"', "Nickname."],
+                  [
+                    "(1945)",
+                    "Birth year. (1945-2020) or (1 May 1945 - 2020) for birth – death.",
+                  ],
+                  ["{text}", "Free-text note. Can be used several times."],
+                  ["[v, will]", "Tags, comma separated."],
+                ]}
+              />
+              <Code>{`- Ahmet Ali Yılmaz @ahmet "Kral" [v] (1945-2020) {founder}`}</Code>
+              <p className="text-sm text-muted-foreground">
+                The last word of the name is the surname. Without{" "}
+                <code>@id</code> an id is generated from the name and dates.
+              </p>
+            </Section>
 
-              <div className="space-y-4">
-                <h4 className="text-xs font-semibold text-muted-foreground uppercase tracking-wider">
-                  Statuses
-                </h4>
-                <div className="grid gap-4">
-                  {(
-                    Object.keys(visualConfig.statuses) as Array<
-                      keyof typeof visualConfig.statuses
-                    >
-                  ).map((key) => {
-                    const rule = visualConfig.statuses[key];
-                    return (
-                      <div
-                        key={key}
-                        className="flex items-center justify-between gap-4"
-                      >
-                        <Label className="text-sm w-36 truncate">
-                          {rule.label}
-                        </Label>
-                        <div className="flex items-center gap-2 flex-1 justify-end">
-                          <input
-                            type="color"
-                            value={rule.color}
-                            onChange={(e) =>
-                              updateStatus(key, { color: e.target.value })
-                            }
-                            className="h-8 w-8 rounded cursor-pointer p-0 border-0"
-                          />
-                          <div className="w-24 h-8" />
-                          <div className="flex items-center gap-2 w-16 justify-end">
-                            <Switch
-                              checked={rule.visible}
-                              onCheckedChange={(val) =>
-                                updateStatus(key, { visible: val })
-                              }
-                            />
-                          </div>
-                        </div>
-                      </div>
-                    );
-                  })}
-                </div>
-              </div>
+            <Section title="Status tags">
+              <RefTable
+                rows={[
+                  ["[v]", "Heir"],
+                  ["[m1/2]", "Inheritance share (any tag starting with m)"],
+                  ["[x]", "Excluded from inheritance"],
+                  ["[red]", "Renounced"],
+                  ["[will]", "Named in will"],
+                ]}
+              />
+              <p className="text-sm text-muted-foreground">
+                Colors and visibility of tags can be changed with the brush
+                button next to the template selector.
+              </p>
+            </Section>
 
-              <div className="space-y-4 pb-8">
-                <h4 className="text-xs font-semibold text-muted-foreground uppercase tracking-wider">
-                  Deceased Desaturation
-                </h4>
-                <div className="flex items-center gap-4">
-                  <Slider
-                    min={0}
-                    max={100}
-                    step={1}
-                    value={[visualConfig.deceased.desaturate]}
-                    onValueChange={(vals) => {
-                      const v = Array.isArray(vals) ? vals[0] : vals;
-                      if (typeof v === "number") updateDeceased(v);
-                    }}
-                    className="flex-1"
-                  />
-                  <span className="text-sm font-mono text-muted-foreground w-8 text-right">
-                    {visualConfig.deceased.desaturate}%
-                  </span>
-                </div>
-              </div>
-            </div>
+            <Section title="Tips">
+              <ul className="list-disc space-y-1.5 pl-5 text-sm text-muted-foreground">
+                <li>
+                  To show a person in two families (e.g. married into another
+                  branch), write them twice with the same <code>@id</code>.
+                </li>
+                <li>
+                  Portraits are linked by <code>@id</code>. Give people explicit
+                  ids before adding images so renaming does not unlink them.
+                </li>
+                <li>
+                  Use <strong>Export</strong> to back up your tree with its
+                  images; data otherwise lives only in this browser.
+                </li>
+                <li>
+                  Right-click the preview to download SVG or FTMD. Zoom with{" "}
+                  <code>+</code> / <code>-</code>, fit with <code>0</code>.
+                </li>
+              </ul>
+            </Section>
+
+            <a
+              href={`${REPOSITORY_URL}/blob/main/docs/ftmd-v1.md`}
+              target="_blank"
+              rel="noreferrer"
+              className="text-xs text-primary underline underline-offset-4"
+            >
+              Full FTMD v1 specification
+            </a>
           </div>
         </ScrollArea>
       </SheetContent>

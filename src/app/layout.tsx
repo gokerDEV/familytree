@@ -20,27 +20,27 @@ const geistMono = Geist_Mono({
 });
 
 const description =
-  "Write your family tree in plain markdown (FTMD) and get a printable SVG family tree instantly. Everything stays in your browser.";
+  "Turn a simple, readable document into a beautiful family tree. Open source, private by design, and stored entirely in your browser.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Family Tree — Markdown to printable family tree",
-    template: "%s · Family Tree",
+    default: "familyTree — Map the people who made you",
+    template: "%s · familyTree",
   },
   description,
-  applicationName: "Family Tree",
+  applicationName: "familyTree",
   keywords: ["family tree", "genealogy", "markdown", "ftmd", "svg"],
   openGraph: {
     type: "website",
-    title: "Family Tree",
+    title: "familyTree",
     description,
     url: "/",
-    siteName: "Family Tree",
+    siteName: "familyTree",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Family Tree",
+    title: "familyTree",
     description,
   },
 };

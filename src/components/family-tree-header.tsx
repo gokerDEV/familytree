@@ -2,6 +2,7 @@
 
 import { Dialog } from "@base-ui/react/dialog";
 import { Download, Image as ImageIcon, Paintbrush, Upload } from "lucide-react";
+import Link from "next/link";
 import { useRef, useState } from "react";
 import { Button, buttonVariants } from "@/components/ui/button";
 import {
@@ -89,7 +90,13 @@ export function FamilyTreeHeader({
   return (
     <header className="flex h-14 items-center justify-between border-b border-border bg-background px-4">
       <div className="flex items-center gap-4">
-        <span className="font-semibold text-foreground">family tree</span>
+        <Link
+          href="/"
+          className="font-semibold text-foreground transition-colors hover:text-muted-foreground"
+          aria-label="Familytree home"
+        >
+          familyTree
+        </Link>
         <Select value={activeSample} onValueChange={handleSampleChange}>
           <SelectTrigger
             className="w-[180px] h-8 text-xs"

@@ -8,173 +8,112 @@ import {
   ResizablePanel,
   ResizablePanelGroup,
 } from "@/components/ui/resizable";
-import {
-  DEFAULT_FAMILY_TREE_EXAMPLE,
-  type FamilyTreeDataMap,
-  type FamilyTreeVisualConfig,
-  mergeFamilyTreeVisualConfig,
-} from "@/lib/familytree";
+import { useFamilyTreeStore } from "@/hooks/use-family-tree-store";
+import { downloadFile, fileSlug } from "@/lib/download";
+import { parseFamilyTree, withFtmdVersionDirective } from "@/lib/familytree";
+import { fetchCardTemplate } from "@/lib/samples";
+import { createProjectFile, parseProjectFile } from "@/lib/storage";
 import { FamilyTreeDataSheet } from "./family-tree-data-sheet";
+import { PreviewErrorBoundary, StorageBanner } from "./family-tree-feedback";
 import { FamilyTreeHeader } from "./family-tree-header";
 import { FamilyTreePreview } from "./family-tree-preview";
 
-const FAMILY_TREE_VISUAL_CONFIG_STORAGE_KEY = "familytree.visual-config.v1";
-const FAMILY_TREE_DATA_MAP_STORAGE_KEY = "familytree.data-map.v1";
-
 export function FamilyTreeEditor() {
-  const [source, setSource] = useState(DEFAULT_FAMILY_TREE_EXAMPLE);
-  const [originalSource, setOriginalSource] = useState(
-    DEFAULT_FAMILY_TREE_EXAMPLE,
-  );
-  const [activeSample, setActiveSample] = useState("custom");
-  const [visualConfig, setVisualConfig] = useState<FamilyTreeVisualConfig>(() =>
-    mergeFamilyTreeVisualConfig(),
-  );
-  const [dataMaps, setDataMaps] = useState<Record<string, FamilyTreeDataMap>>(
-    {},
-  );
+  const store = useFamilyTreeStore();
+  const { visualConfig, reportError } = store;
   const [isImagesSheetOpen, setIsImagesSheetOpen] = useState(false);
   const [templateSvg, setTemplateSvg] = useState<string | null>(null);
-  const [isMounted, setIsMounted] = useState(false);
-
-  const isDirty = activeSample !== "custom" && source !== originalSource;
 
   useEffect(() => {
-    setIsMounted(true);
-    const stored = localStorage.getItem(FAMILY_TREE_VISUAL_CONFIG_STORAGE_KEY);
-    if (stored) {
-      try {
-        setVisualConfig(mergeFamilyTreeVisualConfig(JSON.parse(stored)));
-      } catch (e) {
-        console.error("Failed to parse stored visual config", e);
-      }
-    }
+    let cancelled = false;
+    fetchCardTemplate(visualConfig.cardTemplateId)
+      .then((svg) => {
+        if (!cancelled) setTemplateSvg(svg);
+      })
+      .catch((err: unknown) => {
+        console.error(err);
+        if (cancelled) return;
+        setTemplateSvg(null);
+        reportError(
+          `Could not load the card template: ${err instanceof Error ? err.message : String(err)}`,
+        );
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [visualConfig.cardTemplateId, reportError]);
 
-    const storedDataMapStr = localStorage.getItem(
-      FAMILY_TREE_DATA_MAP_STORAGE_KEY,
+  const handleExportProject = () => {
+    const source = withFtmdVersionDirective(store.source);
+    const project = createProjectFile({
+      source,
+      dataMap: store.activeDataMap,
+      visualConfig: store.visualConfig,
+    });
+    const title = parseFamilyTree(source).document.title;
+    downloadFile(
+      JSON.stringify(project, null, 2),
+      `${fileSlug(title)}.familytree.json`,
+      "application/json",
     );
-    if (storedDataMapStr) {
-      try {
-        setDataMaps(JSON.parse(storedDataMapStr));
-      } catch (e) {
-        console.error("Failed to parse stored data map", e);
-      }
-    }
-
-    const storedSample =
-      localStorage.getItem("familytree.activeSample") || "custom";
-    setActiveSample(storedSample);
-
-    const storedSource =
-      localStorage.getItem("familytree.source") ||
-      localStorage.getItem("familytree.custom.source") ||
-      DEFAULT_FAMILY_TREE_EXAMPLE;
-    setSource(storedSource);
-
-    if (storedSample !== "custom") {
-      fetch(`/samples/${storedSample}.ftmd`)
-        .then((res) => res.text())
-        .then((text) => setOriginalSource(text))
-        .catch(console.error);
-    }
-  }, []);
-
-  useEffect(() => {
-    if (isMounted) {
-      localStorage.setItem(
-        FAMILY_TREE_VISUAL_CONFIG_STORAGE_KEY,
-        JSON.stringify(visualConfig),
-      );
-    }
-  }, [visualConfig, isMounted]);
-
-  useEffect(() => {
-    if (isMounted) {
-      localStorage.setItem(
-        FAMILY_TREE_DATA_MAP_STORAGE_KEY,
-        JSON.stringify(dataMaps),
-      );
-    }
-  }, [dataMaps, isMounted]);
-
-  useEffect(() => {
-    if (
-      visualConfig.cardTemplateId &&
-      visualConfig.cardTemplateId !== "default"
-    ) {
-      fetch(`/templates/${visualConfig.cardTemplateId}.svg`)
-        .then((res) => res.text())
-        .then(setTemplateSvg)
-        .catch(console.error);
-    } else {
-      setTemplateSvg(null);
-    }
-  }, [visualConfig.cardTemplateId]);
-
-  const handleResetConfig = () => {
-    setVisualConfig(mergeFamilyTreeVisualConfig());
   };
 
-  const handleSourceChange = (val: string) => {
-    setSource(val);
-    localStorage.setItem("familytree.source", val);
-    if (activeSample === "custom") {
-      localStorage.setItem("familytree.custom.source", val);
-    }
-  };
-
-  const handleSelectSample = async (sampleId: string) => {
-    if (sampleId === "custom") {
-      const customSource = localStorage.getItem("familytree.custom.source");
-      setSource(customSource || DEFAULT_FAMILY_TREE_EXAMPLE);
-      setActiveSample("custom");
-      localStorage.setItem("familytree.activeSample", "custom");
-      return;
-    }
-
+  const handleImportProject = async (file: File) => {
     try {
-      const res = await fetch(`/samples/${sampleId}.ftmd`);
-      if (res.ok) {
-        const text = await res.text();
-        setSource(text);
-        setOriginalSource(text);
-        setActiveSample(sampleId);
-        localStorage.setItem("familytree.activeSample", sampleId);
-        localStorage.setItem("familytree.source", text);
-      }
-    } catch (e) {
-      console.error("Failed to load sample", e);
+      const project = parseProjectFile(await file.text());
+      await store.importProject(project);
+    } catch (err) {
+      reportError(
+        `Could not import the project: ${err instanceof Error ? err.message : String(err)}`,
+      );
     }
   };
 
-  const activeDataMap = dataMaps[activeSample] || {};
-  const handleDataMapChange = (newMap: FamilyTreeDataMap) => {
-    setDataMaps((prev) => ({
-      ...prev,
-      [activeSample]: newMap,
-    }));
-  };
-
-  if (!isMounted) return null;
+  if (store.status === "loading") {
+    return (
+      <div className="flex h-full w-full flex-col" aria-busy="true">
+        <div className="h-14 border-b border-border" />
+        <div className="flex flex-1 items-center justify-center text-sm text-muted-foreground">
+          Loading your family tree…
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div className="flex flex-col h-full overflow-hidden w-full">
       <FamilyTreeHeader
-        visualConfig={visualConfig}
-        setVisualConfig={setVisualConfig}
-        onResetConfig={handleResetConfig}
-        activeSample={activeSample}
-        onSelectSample={handleSelectSample}
-        isDirty={isDirty}
+        visualConfig={store.visualConfig}
+        setVisualConfig={store.setVisualConfig}
+        onResetConfig={store.resetVisualConfig}
+        activeSample={store.activeSample}
+        onSelectSample={store.selectSample}
+        isDirty={store.isDirty}
         onOpenImagesSheet={() => setIsImagesSheetOpen(true)}
+        onExportProject={handleExportProject}
+        onImportProject={handleImportProject}
       />
+
+      {!store.persistent && (
+        <StorageBanner
+          tone="warning"
+          message="Browser storage is unavailable (private mode?). Your changes will be lost when you close this tab — use Export to keep them."
+        />
+      )}
+      {store.error && (
+        <StorageBanner
+          tone="error"
+          message={store.error}
+          onDismiss={store.dismissError}
+        />
+      )}
 
       <FamilyTreeDataSheet
         open={isImagesSheetOpen}
         onOpenChange={setIsImagesSheetOpen}
-        source={source}
-        dataMap={activeDataMap}
-        onChangeDataMap={handleDataMapChange}
+        source={store.source}
+        dataMap={store.activeDataMap}
+        onChangeDataMap={store.setActiveDataMap}
       />
 
       <div className="flex-1 overflow-hidden w-full">
@@ -186,11 +125,12 @@ export function FamilyTreeEditor() {
           >
             <div className="flex-1 overflow-auto h-full relative">
               <CodeMirror
-                value={source}
+                value={store.source}
                 height="100%"
                 extensions={[markdown()]}
-                onChange={handleSourceChange}
+                onChange={store.setSource}
                 className="absolute inset-0"
+                aria-label="Family tree notation (FTMD)"
               />
             </div>
           </ResizablePanel>
@@ -202,13 +142,17 @@ export function FamilyTreeEditor() {
             minSize={35}
             className="flex flex-col bg-background relative"
           >
-            <FamilyTreePreview
-              source={source}
-              visualConfig={visualConfig}
-              templateSvg={templateSvg}
-              dataMap={activeDataMap}
-              activeSample={activeSample}
-            />
+            <PreviewErrorBoundary
+              resetKey={`${store.source}\u0000${visualConfig.cardTemplateId}`}
+            >
+              <FamilyTreePreview
+                source={store.source}
+                visualConfig={store.visualConfig}
+                templateSvg={templateSvg}
+                dataMap={store.activeDataMap}
+                activeSample={store.activeSample}
+              />
+            </PreviewErrorBoundary>
           </ResizablePanel>
         </ResizablePanelGroup>
       </div>

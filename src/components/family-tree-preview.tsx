@@ -8,10 +8,12 @@ import {
   ContextMenuItem,
   ContextMenuTrigger,
 } from "@/components/ui/context-menu";
+import { downloadFile, fileSlug } from "@/lib/download";
 import {
   type FamilyTreeDataMap,
   type FamilyTreeVisualConfig,
   parseAndRenderFamilyTreeSvg,
+  withFtmdVersionDirective,
 } from "@/lib/familytree";
 
 interface FamilyTreePreviewProps {
@@ -163,16 +165,18 @@ export function FamilyTreePreview({
     return () => window.removeEventListener("keydown", handleKeyDown);
   }, [fitToWindow]);
 
+  const filename = fileSlug(result.document.title);
+
   const downloadSvg = () => {
-    const blob = new Blob([svg], { type: "image/svg+xml;charset=utf-8" });
-    const url = URL.createObjectURL(blob);
+    downloadFile(svg, `${filename}.svg`, "image/svg+xml;charset=utf-8");
+  };
 
-    const link = document.createElement("a");
-    link.href = url;
-    link.download = "family-tree.svg";
-    link.click();
-
-    URL.revokeObjectURL(url);
+  const downloadSource = () => {
+    downloadFile(
+      withFtmdVersionDirective(source),
+      `${filename}.ftmd`,
+      "text/markdown;charset=utf-8",
+    );
   };
 
   return (
@@ -218,6 +222,9 @@ export function FamilyTreePreview({
             Fit the window
           </ContextMenuItem>
           <ContextMenuItem onClick={downloadSvg}>Download SVG</ContextMenuItem>
+          <ContextMenuItem onClick={downloadSource}>
+            Download FTMD
+          </ContextMenuItem>
         </ContextMenuContent>
       </ContextMenu>
     </div>

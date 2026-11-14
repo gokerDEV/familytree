@@ -153,8 +153,6 @@ export type FamilyTreeRenderOptions = FamilyTreeParseOptions & {
   dataMap?: FamilyTreeDataMap;
 };
 
-export const FAMILY_TREE_DATA_MAP_STORAGE_KEY = "familytree.data-map.v1";
-
 export const DEFAULT_FAMILY_TREE_THEME: FamilyTreeTheme = {
   background: "#ffffff",
   text: "#18181b",

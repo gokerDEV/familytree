@@ -1,0 +1,4517 @@
+{
+  "version": 1,
+  "title": "House Targaryen",
+  "persons": [
+    {
+      "id": "aenar",
+      "explicitId": "aenar",
+      "displayName": "Aenar Targaryen",
+      "name": "Aenar",
+      "surname": "Targaryen",
+      "birthDate": "?-?",
+      "nickname": "The Exile",
+      "tags": [],
+      "raw": "Aenar Targaryen @aenar \"The Exile\" (?-?)"
+    },
+    {
+      "id": "aenar_wives",
+      "explicitId": "aenar_wives",
+      "displayName": "Unknown Wives",
+      "name": "Unknown",
+      "surname": "Wives",
+      "tags": [],
+      "raw": "Unknown Wives @aenar_wives"
+    },
+    {
+      "id": "gaemon",
+      "explicitId": "gaemon",
+      "displayName": "Gaemon Targaryen",
+      "name": "Gaemon",
+      "surname": "Targaryen",
+      "birthDate": "?-?",
+      "nickname": "The Glorious",
+      "tags": [],
+      "raw": "Gaemon Targaryen @gaemon \"The Glorious\" (?-?)"
+    },
+    {
+      "id": "daenys",
+      "explicitId": "daenys",
+      "displayName": "Daenys Targaryen",
+      "name": "Daenys",
+      "surname": "Targaryen",
+      "birthDate": "?-?",
+      "nickname": "The Dreamer",
+      "tags": [],
+      "raw": "Daenys Targaryen @daenys \"The Dreamer\" (?-?)"
+    },
+    {
+      "id": "aegon_dragonstone_1",
+      "explicitId": "aegon_dragonstone_1",
+      "displayName": "Aegon Targaryen",
+      "name": "Aegon",
+      "surname": "Targaryen",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Aegon Targaryen @aegon_dragonstone_1 (?-?)"
+    },
+    {
+      "id": "elaena_dragonstone",
+      "explicitId": "elaena_dragonstone",
+      "displayName": "Elaena Targaryen",
+      "name": "Elaena",
+      "surname": "Targaryen",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Elaena Targaryen @elaena_dragonstone (?-?)"
+    },
+    {
+      "id": "maegon",
+      "explicitId": "maegon",
+      "displayName": "Maegon Targaryen",
+      "name": "Maegon",
+      "surname": "Targaryen",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Maegon Targaryen @maegon (?-?)"
+    },
+    {
+      "id": "aerys_dragonstone",
+      "explicitId": "aerys_dragonstone",
+      "displayName": "Aerys Targaryen",
+      "name": "Aerys",
+      "surname": "Targaryen",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Aerys Targaryen @aerys_dragonstone (?-?)"
+    },
+    {
+      "id": "aerys_dragonstone_wife",
+      "explicitId": "aerys_dragonstone_wife",
+      "displayName": "Unknown Wife",
+      "name": "Unknown",
+      "surname": "Wife",
+      "tags": [],
+      "raw": "Unknown Wife @aerys_dragonstone_wife"
+    },
+    {
+      "id": "aelyx",
+      "explicitId": "aelyx",
+      "displayName": "Aelyx Targaryen",
+      "name": "Aelyx",
+      "surname": "Targaryen",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Aelyx Targaryen @aelyx (?-?)"
+    },
+    {
+      "id": "baelon_dragonstone",
+      "explicitId": "baelon_dragonstone",
+      "displayName": "Baelon Targaryen",
+      "name": "Baelon",
+      "surname": "Targaryen",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Baelon Targaryen @baelon_dragonstone (?-?)"
+    },
+    {
+      "id": "daemion",
+      "explicitId": "daemion",
+      "displayName": "Daemion Targaryen",
+      "name": "Daemion",
+      "surname": "Targaryen",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Daemion Targaryen @daemion (?-?)"
+    },
+    {
+      "id": "daemion_wife",
+      "explicitId": "daemion_wife",
+      "displayName": "Unknown Wife",
+      "name": "Unknown",
+      "surname": "Wife",
+      "tags": [],
+      "raw": "Unknown Wife @daemion_wife"
+    },
+    {
+      "id": "aerion_dragonstone",
+      "explicitId": "aerion_dragonstone",
+      "displayName": "Aerion Targaryen",
+      "name": "Aerion",
+      "surname": "Targaryen",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Aerion Targaryen @aerion_dragonstone (?-?)"
+    },
+    {
+      "id": "valaena_velaryon",
+      "explicitId": "valaena_velaryon",
+      "displayName": "Valaena Velaryon",
+      "name": "Valaena",
+      "surname": "Velaryon",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Valaena Velaryon @valaena_velaryon (?-?)"
+    },
+    {
+      "id": "visenya",
+      "explicitId": "visenya",
+      "displayName": "Visenya Targaryen",
+      "name": "Visenya",
+      "surname": "Targaryen",
+      "birthDate": "?-44 AC",
+      "nickname": "Queen Visenya",
+      "tags": [],
+      "raw": "Visenya Targaryen @visenya \"Queen Visenya\" (?-44 AC)"
+    },
+    {
+      "id": "aegon1",
+      "explicitId": "aegon1",
+      "displayName": "Aegon I Targaryen",
+      "name": "Aegon I",
+      "surname": "Targaryen",
+      "birthDate": "27 BC-37 AC",
+      "nickname": "The Conqueror",
+      "tags": [
+        "v"
+      ],
+      "raw": "Aegon I Targaryen @aegon1 \"The Conqueror\" [v] (27 BC-37 AC)"
+    },
+    {
+      "id": "maegor1",
+      "explicitId": "maegor1",
+      "displayName": "Maegor I Targaryen",
+      "name": "Maegor I",
+      "surname": "Targaryen",
+      "birthDate": "12-48 AC",
+      "nickname": "Maegor the Cruel",
+      "tags": [
+        "v"
+      ],
+      "raw": "Maegor I Targaryen @maegor1 \"Maegor the Cruel\" [v] (12-48 AC)"
+    },
+    {
+      "id": "ceryse_hightower",
+      "explicitId": "ceryse_hightower",
+      "displayName": "Ceryse Hightower",
+      "name": "Ceryse",
+      "surname": "Hightower",
+      "birthDate": "?-45 AC",
+      "tags": [],
+      "raw": "Ceryse Hightower @ceryse_hightower (?-45 AC)"
+    },
+    {
+      "id": "alys_harroway",
+      "explicitId": "alys_harroway",
+      "displayName": "Alys Harroway",
+      "name": "Alys",
+      "surname": "Harroway",
+      "birthDate": "?-44 AC",
+      "tags": [],
+      "raw": "Alys Harroway @alys_harroway (?-44 AC)"
+    },
+    {
+      "id": "tyanna",
+      "explicitId": "tyanna",
+      "displayName": "Tyanna of the Tower",
+      "name": "Tyanna of the",
+      "surname": "Tower",
+      "birthDate": "?-48 AC",
+      "tags": [],
+      "raw": "Tyanna of the Tower @tyanna (?-48 AC)"
+    },
+    {
+      "id": "elinor_costayne",
+      "explicitId": "elinor_costayne",
+      "displayName": "Elinor Costayne",
+      "name": "Elinor",
+      "surname": "Costayne",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Elinor Costayne @elinor_costayne (?-?)"
+    },
+    {
+      "id": "jeyne_westerling",
+      "explicitId": "jeyne_westerling",
+      "displayName": "Jeyne Westerling",
+      "name": "Jeyne",
+      "surname": "Westerling",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Jeyne Westerling @jeyne_westerling (?-?)"
+    },
+    {
+      "id": "rhaena_daughter_aenys",
+      "explicitId": "rhaena_daughter_aenys",
+      "displayName": "Rhaena Targaryen",
+      "name": "Rhaena",
+      "surname": "Targaryen",
+      "birthDate": "23-73 AC",
+      "tags": [],
+      "raw": "Rhaena Targaryen @rhaena_daughter_aenys (23-73 AC)"
+    },
+    {
+      "id": "rhaenys_conqueror",
+      "explicitId": "rhaenys_conqueror",
+      "displayName": "Rhaenys Targaryen",
+      "name": "Rhaenys",
+      "surname": "Targaryen",
+      "birthDate": "?-10 AC",
+      "nickname": "Queen Rhaenys",
+      "tags": [],
+      "raw": "Rhaenys Targaryen @rhaenys_conqueror \"Queen Rhaenys\" (?-10 AC)"
+    },
+    {
+      "id": "aenys1",
+      "explicitId": "aenys1",
+      "displayName": "Aenys I Targaryen",
+      "name": "Aenys I",
+      "surname": "Targaryen",
+      "birthDate": "7-42 AC",
+      "tags": [
+        "v"
+      ],
+      "raw": "Aenys I Targaryen @aenys1 [v] (7-42 AC)"
+    },
+    {
+      "id": "alyssa_velaryon",
+      "explicitId": "alyssa_velaryon",
+      "displayName": "Alyssa Velaryon",
+      "name": "Alyssa",
+      "surname": "Velaryon",
+      "birthDate": "?-54 AC",
+      "tags": [],
+      "raw": "Alyssa Velaryon @alyssa_velaryon (?-54 AC)"
+    },
+    {
+      "id": "aegon_uncrowned",
+      "explicitId": "aegon_uncrowned",
+      "displayName": "Aegon Targaryen",
+      "name": "Aegon",
+      "surname": "Targaryen",
+      "birthDate": "26-43 AC",
+      "nickname": "The Uncrowned",
+      "tags": [
+        "m:claimant"
+      ],
+      "raw": "Aegon Targaryen @aegon_uncrowned \"The Uncrowned\" [m:claimant] (26-43 AC)"
+    },
+    {
+      "id": "aerea",
+      "explicitId": "aerea",
+      "displayName": "Aerea Targaryen",
+      "name": "Aerea",
+      "surname": "Targaryen",
+      "birthDate": "42-56 AC",
+      "tags": [],
+      "raw": "Aerea Targaryen @aerea (42-56 AC)"
+    },
+    {
+      "id": "rhaella_daughter_aegon",
+      "explicitId": "rhaella_daughter_aegon",
+      "displayName": "Rhaella Targaryen",
+      "name": "Rhaella",
+      "surname": "Targaryen",
+      "birthDate": "42-?",
+      "tags": [],
+      "raw": "Rhaella Targaryen @rhaella_daughter_aegon (42-?)"
+    },
+    {
+      "id": "viserys_son_aenys",
+      "explicitId": "viserys_son_aenys",
+      "displayName": "Viserys Targaryen",
+      "name": "Viserys",
+      "surname": "Targaryen",
+      "birthDate": "29-44 AC",
+      "tags": [],
+      "raw": "Viserys Targaryen @viserys_son_aenys (29-44 AC)"
+    },
+    {
+      "id": "jaehaerys1",
+      "explicitId": "jaehaerys1",
+      "displayName": "Jaehaerys I Targaryen",
+      "name": "Jaehaerys I",
+      "surname": "Targaryen",
+      "birthDate": "34-103 AC",
+      "nickname": "The Conciliator",
+      "tags": [
+        "v"
+      ],
+      "raw": "Jaehaerys I Targaryen @jaehaerys1 \"The Conciliator\" [v] (34-103 AC)"
+    },
+    {
+      "id": "alysanne",
+      "explicitId": "alysanne",
+      "displayName": "Alysanne Targaryen",
+      "name": "Alysanne",
+      "surname": "Targaryen",
+      "birthDate": "36-100 AC",
+      "nickname": "Good Queen Alysanne",
+      "tags": [],
+      "raw": "Alysanne Targaryen @alysanne \"Good Queen Alysanne\" (36-100 AC)"
+    },
+    {
+      "id": "aegon_son_jaehaerys",
+      "explicitId": "aegon_son_jaehaerys",
+      "displayName": "Aegon Targaryen",
+      "name": "Aegon",
+      "surname": "Targaryen",
+      "birthDate": "52-52 AC",
+      "tags": [],
+      "raw": "Aegon Targaryen @aegon_son_jaehaerys (52-52 AC)"
+    },
+    {
+      "id": "daenerys_daughter_jaehaerys",
+      "explicitId": "daenerys_daughter_jaehaerys",
+      "displayName": "Daenerys Targaryen",
+      "name": "Daenerys",
+      "surname": "Targaryen",
+      "birthDate": "53-60 AC",
+      "tags": [],
+      "raw": "Daenerys Targaryen @daenerys_daughter_jaehaerys (53-60 AC)"
+    },
+    {
+      "id": "aemon_son_jaehaerys",
+      "explicitId": "aemon_son_jaehaerys",
+      "displayName": "Aemon Targaryen",
+      "name": "Aemon",
+      "surname": "Targaryen",
+      "birthDate": "55-92 AC",
+      "nickname": "Prince of Dragonstone",
+      "tags": [],
+      "raw": "Aemon Targaryen @aemon_son_jaehaerys \"Prince of Dragonstone\" (55-92 AC)"
+    },
+    {
+      "id": "jocelyn_baratheon",
+      "explicitId": "jocelyn_baratheon",
+      "displayName": "Jocelyn Baratheon",
+      "name": "Jocelyn",
+      "surname": "Baratheon",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Jocelyn Baratheon @jocelyn_baratheon (?-?)"
+    },
+    {
+      "id": "rhaenys_queen_who_never_was",
+      "explicitId": "rhaenys_queen_who_never_was",
+      "displayName": "Rhaenys Targaryen",
+      "name": "Rhaenys",
+      "surname": "Targaryen",
+      "birthDate": "74-129 AC",
+      "nickname": "The Queen Who Never Was",
+      "tags": [
+        "m:claimant"
+      ],
+      "raw": "Rhaenys Targaryen @rhaenys_queen_who_never_was \"The Queen Who Never Was\" [m:claimant] (74-129 AC)"
+    },
+    {
+      "id": "corlys_velaryon",
+      "explicitId": "corlys_velaryon",
+      "displayName": "Corlys Velaryon",
+      "name": "Corlys",
+      "surname": "Velaryon",
+      "birthDate": "53-132 AC",
+      "nickname": "The Sea Snake",
+      "tags": [],
+      "raw": "Corlys Velaryon @corlys_velaryon \"The Sea Snake\" (53-132 AC)"
+    },
+    {
+      "id": "laena_velaryon",
+      "explicitId": "laena_velaryon",
+      "displayName": "Laena Velaryon",
+      "name": "Laena",
+      "surname": "Velaryon",
+      "birthDate": "92-120 AC",
+      "tags": [],
+      "raw": "Laena Velaryon @laena_velaryon (92-120 AC)"
+    },
+    {
+      "id": "daemon",
+      "explicitId": "daemon",
+      "displayName": "Daemon Targaryen",
+      "name": "Daemon",
+      "surname": "Targaryen",
+      "birthDate": "81-130 AC",
+      "nickname": "The Rogue Prince",
+      "tags": [],
+      "raw": "Daemon Targaryen @daemon \"The Rogue Prince\" (81-130 AC)"
+    },
+    {
+      "id": "baela",
+      "explicitId": "baela",
+      "displayName": "Baela Targaryen",
+      "name": "Baela",
+      "surname": "Targaryen",
+      "birthDate": "116-?",
+      "tags": [],
+      "raw": "Baela Targaryen @baela (116-?)"
+    },
+    {
+      "id": "rhaena_daughter_daemon",
+      "explicitId": "rhaena_daughter_daemon",
+      "displayName": "Rhaena Targaryen",
+      "name": "Rhaena",
+      "surname": "Targaryen",
+      "birthDate": "116-?",
+      "tags": [],
+      "raw": "Rhaena Targaryen @rhaena_daughter_daemon (116-?)"
+    },
+    {
+      "id": "laenor_velaryon",
+      "explicitId": "laenor_velaryon",
+      "displayName": "Laenor Velaryon",
+      "name": "Laenor",
+      "surname": "Velaryon",
+      "birthDate": "94-120 AC",
+      "tags": [],
+      "raw": "Laenor Velaryon @laenor_velaryon (94-120 AC)"
+    },
+    {
+      "id": "rhaenyra",
+      "explicitId": "rhaenyra",
+      "displayName": "Rhaenyra Targaryen",
+      "name": "Rhaenyra",
+      "surname": "Targaryen",
+      "birthDate": "97-130 AC",
+      "nickname": "The Realm's Delight",
+      "tags": [
+        "m:heir"
+      ],
+      "raw": "Rhaenyra Targaryen @rhaenyra \"The Realm's Delight\" [m:heir] (97-130 AC)"
+    },
+    {
+      "id": "jacaerys",
+      "explicitId": "jacaerys",
+      "displayName": "Jacaerys Velaryon",
+      "name": "Jacaerys",
+      "surname": "Velaryon",
+      "birthDate": "114-129 AC",
+      "nickname": "Jace",
+      "tags": [
+        "m:heir"
+      ],
+      "raw": "Jacaerys Velaryon @jacaerys \"Jace\" [m:heir] (114-129 AC)"
+    },
+    {
+      "id": "lucerys",
+      "explicitId": "lucerys",
+      "displayName": "Lucerys Velaryon",
+      "name": "Lucerys",
+      "surname": "Velaryon",
+      "birthDate": "115-129 AC",
+      "nickname": "Luke",
+      "tags": [],
+      "raw": "Lucerys Velaryon @lucerys \"Luke\" (115-129 AC)"
+    },
+    {
+      "id": "joffrey_velaryon",
+      "explicitId": "joffrey_velaryon",
+      "displayName": "Joffrey Velaryon",
+      "name": "Joffrey",
+      "surname": "Velaryon",
+      "birthDate": "117-130 AC",
+      "tags": [],
+      "raw": "Joffrey Velaryon @joffrey_velaryon (117-130 AC)"
+    },
+    {
+      "id": "baelon_son_jaehaerys",
+      "explicitId": "baelon_son_jaehaerys",
+      "displayName": "Baelon Targaryen",
+      "name": "Baelon",
+      "surname": "Targaryen",
+      "birthDate": "57-101 AC",
+      "nickname": "Baelon the Brave",
+      "tags": [],
+      "raw": "Baelon Targaryen @baelon_son_jaehaerys \"Baelon the Brave\" (57-101 AC)"
+    },
+    {
+      "id": "alyssa_targaryen",
+      "explicitId": "alyssa_targaryen",
+      "displayName": "Alyssa Targaryen",
+      "name": "Alyssa",
+      "surname": "Targaryen",
+      "birthDate": "60-84 AC",
+      "tags": [],
+      "raw": "Alyssa Targaryen @alyssa_targaryen (60-84 AC)"
+    },
+    {
+      "id": "viserys1",
+      "explicitId": "viserys1",
+      "displayName": "Viserys I Targaryen",
+      "name": "Viserys I",
+      "surname": "Targaryen",
+      "birthDate": "77-129 AC",
+      "tags": [
+        "v"
+      ],
+      "raw": "Viserys I Targaryen @viserys1 [v] (77-129 AC)"
+    },
+    {
+      "id": "aemma_arryn",
+      "explicitId": "aemma_arryn",
+      "displayName": "Aemma Arryn",
+      "name": "Aemma",
+      "surname": "Arryn",
+      "birthDate": "82-105 AC",
+      "tags": [],
+      "raw": "Aemma Arryn @aemma_arryn (82-105 AC)"
+    },
+    {
+      "id": "visenya_daughter_rhaenyra",
+      "explicitId": "visenya_daughter_rhaenyra",
+      "displayName": "Visenya Targaryen",
+      "name": "Visenya",
+      "surname": "Targaryen",
+      "birthDate": "129-129 AC",
+      "tags": [],
+      "raw": "Visenya Targaryen @visenya_daughter_rhaenyra (129-129 AC)"
+    },
+    {
+      "id": "aegon3",
+      "explicitId": "aegon3",
+      "displayName": "Aegon III Targaryen",
+      "name": "Aegon III",
+      "surname": "Targaryen",
+      "birthDate": "120-157 AC",
+      "nickname": "The Dragonbane",
+      "tags": [
+        "v"
+      ],
+      "raw": "Aegon III Targaryen @aegon3 \"The Dragonbane\" [v] (120-157 AC)"
+    },
+    {
+      "id": "viserys2",
+      "explicitId": "viserys2",
+      "displayName": "Viserys II Targaryen",
+      "name": "Viserys II",
+      "surname": "Targaryen",
+      "birthDate": "122-172 AC",
+      "tags": [
+        "v"
+      ],
+      "raw": "Viserys II Targaryen @viserys2 [v] (122-172 AC)"
+    },
+    {
+      "id": "alicent_hightower",
+      "explicitId": "alicent_hightower",
+      "displayName": "Alicent Hightower",
+      "name": "Alicent",
+      "surname": "Hightower",
+      "birthDate": "88-133 AC",
+      "tags": [],
+      "raw": "Alicent Hightower @alicent_hightower (88-133 AC)"
+    },
+    {
+      "id": "aegon2",
+      "explicitId": "aegon2",
+      "displayName": "Aegon II Targaryen",
+      "name": "Aegon II",
+      "surname": "Targaryen",
+      "birthDate": "107-131 AC",
+      "tags": [
+        "v"
+      ],
+      "raw": "Aegon II Targaryen @aegon2 [v] (107-131 AC)"
+    },
+    {
+      "id": "helaena",
+      "explicitId": "helaena",
+      "displayName": "Helaena Targaryen",
+      "name": "Helaena",
+      "surname": "Targaryen",
+      "birthDate": "109-130 AC",
+      "tags": [],
+      "raw": "Helaena Targaryen @helaena (109-130 AC)"
+    },
+    {
+      "id": "jaehaerys_son_aegon2",
+      "explicitId": "jaehaerys_son_aegon2",
+      "displayName": "Jaehaerys Targaryen",
+      "name": "Jaehaerys",
+      "surname": "Targaryen",
+      "birthDate": "123-129 AC",
+      "tags": [],
+      "raw": "Jaehaerys Targaryen @jaehaerys_son_aegon2 (123-129 AC)"
+    },
+    {
+      "id": "jaehaera",
+      "explicitId": "jaehaera",
+      "displayName": "Jaehaera Targaryen",
+      "name": "Jaehaera",
+      "surname": "Targaryen",
+      "birthDate": "123-133 AC",
+      "tags": [],
+      "raw": "Jaehaera Targaryen @jaehaera (123-133 AC)"
+    },
+    {
+      "id": "maelor",
+      "explicitId": "maelor",
+      "displayName": "Maelor Targaryen",
+      "name": "Maelor",
+      "surname": "Targaryen",
+      "birthDate": "127-130 AC",
+      "tags": [],
+      "raw": "Maelor Targaryen @maelor (127-130 AC)"
+    },
+    {
+      "id": "aemond",
+      "explicitId": "aemond",
+      "displayName": "Aemond Targaryen",
+      "name": "Aemond",
+      "surname": "Targaryen",
+      "birthDate": "110-130 AC",
+      "nickname": "One-Eye",
+      "tags": [],
+      "raw": "Aemond Targaryen @aemond \"One-Eye\" (110-130 AC)"
+    },
+    {
+      "id": "daeron_daring",
+      "explicitId": "daeron_daring",
+      "displayName": "Daeron Targaryen",
+      "name": "Daeron",
+      "surname": "Targaryen",
+      "birthDate": "114-130 AC",
+      "nickname": "The Daring",
+      "tags": [],
+      "raw": "Daeron Targaryen @daeron_daring \"The Daring\" (114-130 AC)"
+    },
+    {
+      "id": "rhea_royce",
+      "explicitId": "rhea_royce",
+      "displayName": "Rhea Royce",
+      "name": "Rhea",
+      "surname": "Royce",
+      "birthDate": "?-115 AC",
+      "tags": [],
+      "raw": "Rhea Royce @rhea_royce (?-115 AC)"
+    },
+    {
+      "id": "aegon_son_baelon",
+      "explicitId": "aegon_son_baelon",
+      "displayName": "Aegon Targaryen",
+      "name": "Aegon",
+      "surname": "Targaryen",
+      "birthDate": "84-84 AC",
+      "tags": [],
+      "raw": "Aegon Targaryen @aegon_son_baelon (84-84 AC)"
+    },
+    {
+      "id": "maegelle",
+      "explicitId": "maegelle",
+      "displayName": "Maegelle Targaryen",
+      "name": "Maegelle",
+      "surname": "Targaryen",
+      "birthDate": "62-96 AC",
+      "tags": [],
+      "raw": "Maegelle Targaryen @maegelle (62-96 AC)"
+    },
+    {
+      "id": "vaegon",
+      "explicitId": "vaegon",
+      "displayName": "Vaegon Targaryen",
+      "name": "Vaegon",
+      "surname": "Targaryen",
+      "birthDate": "63-?",
+      "tags": [],
+      "raw": "Vaegon Targaryen @vaegon (63-?)"
+    },
+    {
+      "id": "daella",
+      "explicitId": "daella",
+      "displayName": "Daella Targaryen",
+      "name": "Daella",
+      "surname": "Targaryen",
+      "birthDate": "64-82 AC",
+      "tags": [],
+      "raw": "Daella Targaryen @daella (64-82 AC)"
+    },
+    {
+      "id": "saera",
+      "explicitId": "saera",
+      "displayName": "Saera Targaryen",
+      "name": "Saera",
+      "surname": "Targaryen",
+      "birthDate": "67-?",
+      "tags": [],
+      "raw": "Saera Targaryen @saera (67-?)"
+    },
+    {
+      "id": "viserra",
+      "explicitId": "viserra",
+      "displayName": "Viserra Targaryen",
+      "name": "Viserra",
+      "surname": "Targaryen",
+      "birthDate": "71-87 AC",
+      "tags": [],
+      "raw": "Viserra Targaryen @viserra (71-87 AC)"
+    },
+    {
+      "id": "gaemon_son_jaehaerys",
+      "explicitId": "gaemon_son_jaehaerys",
+      "displayName": "Gaemon Targaryen",
+      "name": "Gaemon",
+      "surname": "Targaryen",
+      "birthDate": "73-73 AC",
+      "tags": [],
+      "raw": "Gaemon Targaryen @gaemon_son_jaehaerys (73-73 AC)"
+    },
+    {
+      "id": "valerion",
+      "explicitId": "valerion",
+      "displayName": "Valerion Targaryen",
+      "name": "Valerion",
+      "surname": "Targaryen",
+      "birthDate": "77-78 AC",
+      "tags": [],
+      "raw": "Valerion Targaryen @valerion (77-78 AC)"
+    },
+    {
+      "id": "gael",
+      "explicitId": "gael",
+      "displayName": "Gael Targaryen",
+      "name": "Gael",
+      "surname": "Targaryen",
+      "birthDate": "80-99 AC",
+      "tags": [],
+      "raw": "Gael Targaryen @gael (80-99 AC)"
+    },
+    {
+      "id": "daenaera_velaryon",
+      "explicitId": "daenaera_velaryon",
+      "displayName": "Daenaera Velaryon",
+      "name": "Daenaera",
+      "surname": "Velaryon",
+      "birthDate": "127-?",
+      "tags": [],
+      "raw": "Daenaera Velaryon @daenaera_velaryon (127-?)"
+    },
+    {
+      "id": "daeron1",
+      "explicitId": "daeron1",
+      "displayName": "Daeron I Targaryen",
+      "name": "Daeron I",
+      "surname": "Targaryen",
+      "birthDate": "143-161 AC",
+      "nickname": "The Young Dragon",
+      "tags": [
+        "v"
+      ],
+      "raw": "Daeron I Targaryen @daeron1 \"The Young Dragon\" [v] (143-161 AC)"
+    },
+    {
+      "id": "baelor1",
+      "explicitId": "baelor1",
+      "displayName": "Baelor I Targaryen",
+      "name": "Baelor I",
+      "surname": "Targaryen",
+      "birthDate": "144-171 AC",
+      "nickname": "The Blessed",
+      "tags": [
+        "v"
+      ],
+      "raw": "Baelor I Targaryen @baelor1 \"The Blessed\" [v] (144-171 AC)"
+    },
+    {
+      "id": "daena",
+      "explicitId": "daena",
+      "displayName": "Daena Targaryen",
+      "name": "Daena",
+      "surname": "Targaryen",
+      "birthDate": "145-?",
+      "nickname": "The Defiant",
+      "tags": [],
+      "raw": "Daena Targaryen @daena \"The Defiant\" (145-?)"
+    },
+    {
+      "id": "aegon4",
+      "explicitId": "aegon4",
+      "displayName": "Aegon IV Targaryen",
+      "name": "Aegon IV",
+      "surname": "Targaryen",
+      "birthDate": "135-184 AC",
+      "nickname": "The Unworthy",
+      "tags": [
+        "v"
+      ],
+      "raw": "Aegon IV Targaryen @aegon4 \"The Unworthy\" [v] (135-184 AC)"
+    },
+    {
+      "id": "daemon_blackfyre",
+      "explicitId": "daemon_blackfyre",
+      "displayName": "Daemon Blackfyre",
+      "name": "Daemon",
+      "surname": "Blackfyre",
+      "birthDate": "170-196 AC",
+      "nickname": "The Black Dragon",
+      "tags": [
+        "m:blackfyre"
+      ],
+      "raw": "Daemon Blackfyre @daemon_blackfyre \"The Black Dragon\" [m:blackfyre] (170-196 AC)"
+    },
+    {
+      "id": "rohanne_tyrosh",
+      "explicitId": "rohanne_tyrosh",
+      "displayName": "Rohanne of Tyrosh",
+      "name": "Rohanne of",
+      "surname": "Tyrosh",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Rohanne of Tyrosh @rohanne_tyrosh (?-?)"
+    },
+    {
+      "id": "aegon_blackfyre",
+      "explicitId": "aegon_blackfyre",
+      "displayName": "Aegon Blackfyre",
+      "name": "Aegon",
+      "surname": "Blackfyre",
+      "birthDate": "?-196 AC",
+      "tags": [],
+      "raw": "Aegon Blackfyre @aegon_blackfyre (?-196 AC)"
+    },
+    {
+      "id": "aemon_blackfyre",
+      "explicitId": "aemon_blackfyre",
+      "displayName": "Aemon Blackfyre",
+      "name": "Aemon",
+      "surname": "Blackfyre",
+      "birthDate": "?-196 AC",
+      "tags": [],
+      "raw": "Aemon Blackfyre @aemon_blackfyre (?-196 AC)"
+    },
+    {
+      "id": "haegon_blackfyre",
+      "explicitId": "haegon_blackfyre",
+      "displayName": "Haegon Blackfyre",
+      "name": "Haegon",
+      "surname": "Blackfyre",
+      "birthDate": "?-219 AC",
+      "tags": [
+        "m:blackfyre"
+      ],
+      "raw": "Haegon Blackfyre @haegon_blackfyre [m:blackfyre] (?-219 AC)"
+    },
+    {
+      "id": "daemon2_blackfyre",
+      "explicitId": "daemon2_blackfyre",
+      "displayName": "Daemon II Blackfyre",
+      "name": "Daemon II",
+      "surname": "Blackfyre",
+      "birthDate": "?-212 AC",
+      "tags": [
+        "m:blackfyre"
+      ],
+      "raw": "Daemon II Blackfyre @daemon2_blackfyre [m:blackfyre] (?-212 AC)"
+    },
+    {
+      "id": "rhaena_daughter_aegon3",
+      "explicitId": "rhaena_daughter_aegon3",
+      "displayName": "Rhaena Targaryen",
+      "name": "Rhaena",
+      "surname": "Targaryen",
+      "birthDate": "147-?",
+      "tags": [],
+      "raw": "Rhaena Targaryen @rhaena_daughter_aegon3 (147-?)"
+    },
+    {
+      "id": "elaena_daughter_aegon3",
+      "explicitId": "elaena_daughter_aegon3",
+      "displayName": "Elaena Targaryen",
+      "name": "Elaena",
+      "surname": "Targaryen",
+      "birthDate": "150-?",
+      "tags": [],
+      "raw": "Elaena Targaryen @elaena_daughter_aegon3 (150-?)"
+    },
+    {
+      "id": "ossifer_plumm",
+      "explicitId": "ossifer_plumm",
+      "displayName": "Ossifer Plumm",
+      "name": "Ossifer",
+      "surname": "Plumm",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Ossifer Plumm @ossifer_plumm (?-?)"
+    },
+    {
+      "id": "ronnel_penrose",
+      "explicitId": "ronnel_penrose",
+      "displayName": "Ronnel Penrose",
+      "name": "Ronnel",
+      "surname": "Penrose",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Ronnel Penrose @ronnel_penrose (?-?)"
+    },
+    {
+      "id": "robin_penrose",
+      "explicitId": "robin_penrose",
+      "displayName": "Robin Penrose",
+      "name": "Robin",
+      "surname": "Penrose",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Robin Penrose @robin_penrose (?-?)"
+    },
+    {
+      "id": "michael_manwoody",
+      "explicitId": "michael_manwoody",
+      "displayName": "Michael Manwoody",
+      "name": "Michael",
+      "surname": "Manwoody",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Michael Manwoody @michael_manwoody (?-?)"
+    },
+    {
+      "id": "jeyne_manwoody",
+      "explicitId": "jeyne_manwoody",
+      "displayName": "Jeyne Manwoody",
+      "name": "Jeyne",
+      "surname": "Manwoody",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Jeyne Manwoody @jeyne_manwoody (?-?)"
+    },
+    {
+      "id": "denys_manwoody",
+      "explicitId": "denys_manwoody",
+      "displayName": "Denys Manwoody",
+      "name": "Denys",
+      "surname": "Manwoody",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Denys Manwoody @denys_manwoody (?-?)"
+    },
+    {
+      "id": "larra_rogare",
+      "explicitId": "larra_rogare",
+      "displayName": "Larra Rogare",
+      "name": "Larra",
+      "surname": "Rogare",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Larra Rogare @larra_rogare (?-?)"
+    },
+    {
+      "id": "naerys",
+      "explicitId": "naerys",
+      "displayName": "Naerys Targaryen",
+      "name": "Naerys",
+      "surname": "Targaryen",
+      "birthDate": "138-184 AC",
+      "tags": [],
+      "raw": "Naerys Targaryen @naerys (138-184 AC)"
+    },
+    {
+      "id": "daeron2",
+      "explicitId": "daeron2",
+      "displayName": "Daeron II Targaryen",
+      "name": "Daeron II",
+      "surname": "Targaryen",
+      "birthDate": "153-209 AC",
+      "nickname": "The Good",
+      "tags": [
+        "v"
+      ],
+      "raw": "Daeron II Targaryen @daeron2 \"The Good\" [v] (153-209 AC)"
+    },
+    {
+      "id": "mariah_martell",
+      "explicitId": "mariah_martell",
+      "displayName": "Mariah Martell",
+      "name": "Mariah",
+      "surname": "Martell",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Mariah Martell @mariah_martell (?-?)"
+    },
+    {
+      "id": "baelor_breakspear",
+      "explicitId": "baelor_breakspear",
+      "displayName": "Baelor Targaryen",
+      "name": "Baelor",
+      "surname": "Targaryen",
+      "birthDate": "170-209 AC",
+      "nickname": "Breakspear",
+      "tags": [],
+      "raw": "Baelor Targaryen @baelor_breakspear \"Breakspear\" (170-209 AC)"
+    },
+    {
+      "id": "jena_dondarrion",
+      "explicitId": "jena_dondarrion",
+      "displayName": "Jena Dondarrion",
+      "name": "Jena",
+      "surname": "Dondarrion",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Jena Dondarrion @jena_dondarrion (?-?)"
+    },
+    {
+      "id": "valarr",
+      "explicitId": "valarr",
+      "displayName": "Valarr Targaryen",
+      "name": "Valarr",
+      "surname": "Targaryen",
+      "birthDate": "183-209 AC",
+      "tags": [],
+      "raw": "Valarr Targaryen @valarr (183-209 AC)"
+    },
+    {
+      "id": "matarys",
+      "explicitId": "matarys",
+      "displayName": "Matarys Targaryen",
+      "name": "Matarys",
+      "surname": "Targaryen",
+      "birthDate": "?-209 AC",
+      "tags": [],
+      "raw": "Matarys Targaryen @matarys (?-209 AC)"
+    },
+    {
+      "id": "aerys1",
+      "explicitId": "aerys1",
+      "displayName": "Aerys I Targaryen",
+      "name": "Aerys I",
+      "surname": "Targaryen",
+      "birthDate": "172-221 AC",
+      "tags": [
+        "v"
+      ],
+      "raw": "Aerys I Targaryen @aerys1 [v] (172-221 AC)"
+    },
+    {
+      "id": "aelinor_penrose",
+      "explicitId": "aelinor_penrose",
+      "displayName": "Aelinor Penrose",
+      "name": "Aelinor",
+      "surname": "Penrose",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Aelinor Penrose @aelinor_penrose (?-?)"
+    },
+    {
+      "id": "rhaegel",
+      "explicitId": "rhaegel",
+      "displayName": "Rhaegel Targaryen",
+      "name": "Rhaegel",
+      "surname": "Targaryen",
+      "birthDate": "?-215 AC",
+      "tags": [],
+      "raw": "Rhaegel Targaryen @rhaegel (?-215 AC)"
+    },
+    {
+      "id": "alys_arryn",
+      "explicitId": "alys_arryn",
+      "displayName": "Alys Arryn",
+      "name": "Alys",
+      "surname": "Arryn",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Alys Arryn @alys_arryn (?-?)"
+    },
+    {
+      "id": "aelor",
+      "explicitId": "aelor",
+      "displayName": "Aelor Targaryen",
+      "name": "Aelor",
+      "surname": "Targaryen",
+      "birthDate": "?-217 AC",
+      "tags": [],
+      "raw": "Aelor Targaryen @aelor (?-217 AC)"
+    },
+    {
+      "id": "aelora",
+      "explicitId": "aelora",
+      "displayName": "Aelora Targaryen",
+      "name": "Aelora",
+      "surname": "Targaryen",
+      "birthDate": "?-217 AC",
+      "tags": [],
+      "raw": "Aelora Targaryen @aelora (?-217 AC)"
+    },
+    {
+      "id": "daenora",
+      "explicitId": "daenora",
+      "displayName": "Daenora Targaryen",
+      "name": "Daenora",
+      "surname": "Targaryen",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Daenora Targaryen @daenora (?-?)"
+    },
+    {
+      "id": "aerion_brightflame",
+      "explicitId": "aerion_brightflame",
+      "displayName": "Aerion Targaryen",
+      "name": "Aerion",
+      "surname": "Targaryen",
+      "birthDate": "?-232 AC",
+      "nickname": "Brightflame",
+      "tags": [],
+      "raw": "Aerion Targaryen @aerion_brightflame \"Brightflame\" (?-232 AC)"
+    },
+    {
+      "id": "maegor_son_aerion",
+      "explicitId": "maegor_son_aerion",
+      "displayName": "Maegor Targaryen",
+      "name": "Maegor",
+      "surname": "Targaryen",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Maegor Targaryen @maegor_son_aerion (?-?)"
+    },
+    {
+      "id": "maekar1",
+      "explicitId": "maekar1",
+      "displayName": "Maekar I Targaryen",
+      "name": "Maekar I",
+      "surname": "Targaryen",
+      "birthDate": "174-233 AC",
+      "tags": [
+        "v"
+      ],
+      "raw": "Maekar I Targaryen @maekar1 [v] (174-233 AC)"
+    },
+    {
+      "id": "dyanna_dayne",
+      "explicitId": "dyanna_dayne",
+      "displayName": "Dyanna Dayne",
+      "name": "Dyanna",
+      "surname": "Dayne",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Dyanna Dayne @dyanna_dayne (?-?)"
+    },
+    {
+      "id": "daeron_son_maekar",
+      "explicitId": "daeron_son_maekar",
+      "displayName": "Daeron Targaryen",
+      "name": "Daeron",
+      "surname": "Targaryen",
+      "birthDate": "?-?",
+      "nickname": "The Drunken",
+      "tags": [],
+      "raw": "Daeron Targaryen @daeron_son_maekar \"The Drunken\" (?-?)"
+    },
+    {
+      "id": "aemon_maester",
+      "explicitId": "aemon_maester",
+      "displayName": "Aemon Targaryen",
+      "name": "Aemon",
+      "surname": "Targaryen",
+      "birthDate": "198-300 AC",
+      "nickname": "Maester Aemon",
+      "tags": [],
+      "raw": "Aemon Targaryen @aemon_maester \"Maester Aemon\" (198-300 AC)"
+    },
+    {
+      "id": "aegon5",
+      "explicitId": "aegon5",
+      "displayName": "Aegon V Targaryen",
+      "name": "Aegon V",
+      "surname": "Targaryen",
+      "birthDate": "200-259 AC",
+      "nickname": "The Unlikely",
+      "tags": [
+        "v"
+      ],
+      "raw": "Aegon V Targaryen @aegon5 \"The Unlikely\" [v] (200-259 AC)"
+    },
+    {
+      "id": "betha_blackwood",
+      "explicitId": "betha_blackwood",
+      "displayName": "Betha Blackwood",
+      "name": "Betha",
+      "surname": "Blackwood",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Betha Blackwood @betha_blackwood (?-?)"
+    },
+    {
+      "id": "duncan_small",
+      "explicitId": "duncan_small",
+      "displayName": "Duncan Targaryen",
+      "name": "Duncan",
+      "surname": "Targaryen",
+      "birthDate": "?-259 AC",
+      "nickname": "Prince Duncan",
+      "tags": [],
+      "raw": "Duncan Targaryen @duncan_small \"Prince Duncan\" (?-259 AC)"
+    },
+    {
+      "id": "jenny_oldstones",
+      "explicitId": "jenny_oldstones",
+      "displayName": "Jenny of Oldstones",
+      "name": "Jenny of",
+      "surname": "Oldstones",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Jenny of Oldstones @jenny_oldstones (?-?)"
+    },
+    {
+      "id": "jaehaerys2",
+      "explicitId": "jaehaerys2",
+      "displayName": "Jaehaerys II Targaryen",
+      "name": "Jaehaerys II",
+      "surname": "Targaryen",
+      "birthDate": "225-262 AC",
+      "tags": [
+        "v"
+      ],
+      "raw": "Jaehaerys II Targaryen @jaehaerys2 [v] (225-262 AC)"
+    },
+    {
+      "id": "shaera",
+      "explicitId": "shaera",
+      "displayName": "Shaera Targaryen",
+      "name": "Shaera",
+      "surname": "Targaryen",
+      "birthDate": "226-?",
+      "tags": [],
+      "raw": "Shaera Targaryen @shaera (226-?)"
+    },
+    {
+      "id": "aerys2",
+      "explicitId": "aerys2",
+      "displayName": "Aerys II Targaryen",
+      "name": "Aerys II",
+      "surname": "Targaryen",
+      "birthDate": "244-283 AC",
+      "nickname": "The Mad King",
+      "tags": [
+        "v"
+      ],
+      "raw": "Aerys II Targaryen @aerys2 \"The Mad King\" [v] (244-283 AC)"
+    },
+    {
+      "id": "rhaella",
+      "explicitId": "rhaella",
+      "displayName": "Rhaella Targaryen",
+      "name": "Rhaella",
+      "surname": "Targaryen",
+      "birthDate": "245-284 AC",
+      "tags": [],
+      "raw": "Rhaella Targaryen @rhaella (245-284 AC)"
+    },
+    {
+      "id": "rhaegar",
+      "explicitId": "rhaegar",
+      "displayName": "Rhaegar Targaryen",
+      "name": "Rhaegar",
+      "surname": "Targaryen",
+      "birthDate": "259-283 AC",
+      "nickname": "The Last Dragon",
+      "tags": [
+        "m:heir"
+      ],
+      "raw": "Rhaegar Targaryen @rhaegar \"The Last Dragon\" [m:heir] (259-283 AC)"
+    },
+    {
+      "id": "elia_martell",
+      "explicitId": "elia_martell",
+      "displayName": "Elia Martell",
+      "name": "Elia",
+      "surname": "Martell",
+      "birthDate": "257-283 AC",
+      "tags": [],
+      "raw": "Elia Martell @elia_martell (257-283 AC)"
+    },
+    {
+      "id": "rhaenys_daughter_rhaegar",
+      "explicitId": "rhaenys_daughter_rhaegar",
+      "displayName": "Rhaenys Targaryen",
+      "name": "Rhaenys",
+      "surname": "Targaryen",
+      "birthDate": "280-283 AC",
+      "tags": [],
+      "raw": "Rhaenys Targaryen @rhaenys_daughter_rhaegar (280-283 AC)"
+    },
+    {
+      "id": "aegon_son_rhaegar",
+      "explicitId": "aegon_son_rhaegar",
+      "displayName": "Aegon Targaryen",
+      "name": "Aegon",
+      "surname": "Targaryen",
+      "birthDate": "281-283 AC",
+      "tags": [
+        "m:claimant"
+      ],
+      "raw": "Aegon Targaryen @aegon_son_rhaegar [m:claimant] (281-283 AC)"
+    },
+    {
+      "id": "lyanna_stark",
+      "explicitId": "lyanna_stark",
+      "displayName": "Lyanna Stark",
+      "name": "Lyanna",
+      "surname": "Stark",
+      "birthDate": "266-283 AC",
+      "info": "show canon",
+      "tags": [],
+      "raw": "Lyanna Stark @lyanna_stark (266-283 AC) {show canon}"
+    },
+    {
+      "id": "jon_snow",
+      "explicitId": "jon_snow",
+      "displayName": "Jon Snow",
+      "name": "Jon",
+      "surname": "Snow",
+      "birthDate": "283 AC",
+      "nickname": "Aegon Targaryen",
+      "tags": [
+        "m:claimant"
+      ],
+      "raw": "Jon Snow @jon_snow \"Aegon Targaryen\" [m:claimant] (283 AC)"
+    },
+    {
+      "id": "shaena",
+      "explicitId": "shaena",
+      "displayName": "Shaena Targaryen",
+      "name": "Shaena",
+      "surname": "Targaryen",
+      "birthDate": "267-267 AC",
+      "tags": [],
+      "raw": "Shaena Targaryen @shaena (267-267 AC)"
+    },
+    {
+      "id": "daeron_son_aerys2",
+      "explicitId": "daeron_son_aerys2",
+      "displayName": "Daeron Targaryen",
+      "name": "Daeron",
+      "surname": "Targaryen",
+      "birthDate": "269-269 AC",
+      "tags": [],
+      "raw": "Daeron Targaryen @daeron_son_aerys2 (269-269 AC)"
+    },
+    {
+      "id": "aegon_son_aerys2",
+      "explicitId": "aegon_son_aerys2",
+      "displayName": "Aegon Targaryen",
+      "name": "Aegon",
+      "surname": "Targaryen",
+      "birthDate": "272-273 AC",
+      "tags": [],
+      "raw": "Aegon Targaryen @aegon_son_aerys2 (272-273 AC)"
+    },
+    {
+      "id": "jaehaerys_son_aerys2",
+      "explicitId": "jaehaerys_son_aerys2",
+      "displayName": "Jaehaerys Targaryen",
+      "name": "Jaehaerys",
+      "surname": "Targaryen",
+      "birthDate": "274-274 AC",
+      "tags": [],
+      "raw": "Jaehaerys Targaryen @jaehaerys_son_aerys2 (274-274 AC)"
+    },
+    {
+      "id": "viserys3",
+      "explicitId": "viserys3",
+      "displayName": "Viserys Targaryen",
+      "name": "Viserys",
+      "surname": "Targaryen",
+      "birthDate": "276-298 AC",
+      "nickname": "The Beggar King",
+      "tags": [
+        "m:claimant"
+      ],
+      "raw": "Viserys Targaryen @viserys3 \"The Beggar King\" [m:claimant] (276-298 AC)"
+    },
+    {
+      "id": "daenerys_stormborn",
+      "explicitId": "daenerys_stormborn",
+      "displayName": "Daenerys Targaryen",
+      "name": "Daenerys",
+      "surname": "Targaryen",
+      "birthDate": "284 AC",
+      "nickname": "Stormborn",
+      "tags": [
+        "m:claimant"
+      ],
+      "raw": "Daenerys Targaryen @daenerys_stormborn \"Stormborn\" [m:claimant] (284 AC)"
+    },
+    {
+      "id": "khal_drogo",
+      "explicitId": "khal_drogo",
+      "displayName": "Khal Drogo",
+      "name": "Khal",
+      "surname": "Drogo",
+      "birthDate": "?-298 AC",
+      "tags": [],
+      "raw": "Khal Drogo @khal_drogo (?-298 AC)"
+    },
+    {
+      "id": "rhaego",
+      "explicitId": "rhaego",
+      "displayName": "Rhaego",
+      "name": "Rhaego",
+      "surname": "",
+      "birthDate": "298-298 AC",
+      "tags": [],
+      "raw": "Rhaego @rhaego (298-298 AC)"
+    },
+    {
+      "id": "daeron_son_aegon5",
+      "explicitId": "daeron_son_aegon5",
+      "displayName": "Daeron Targaryen",
+      "name": "Daeron",
+      "surname": "Targaryen",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Daeron Targaryen @daeron_son_aegon5 (?-?)"
+    },
+    {
+      "id": "rhaelle",
+      "explicitId": "rhaelle",
+      "displayName": "Rhaelle Targaryen",
+      "name": "Rhaelle",
+      "surname": "Targaryen",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Rhaelle Targaryen @rhaelle (?-?)"
+    },
+    {
+      "id": "ormund_baratheon",
+      "explicitId": "ormund_baratheon",
+      "displayName": "Ormund Baratheon",
+      "name": "Ormund",
+      "surname": "Baratheon",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Ormund Baratheon @ormund_baratheon (?-?)"
+    },
+    {
+      "id": "steffon_baratheon",
+      "explicitId": "steffon_baratheon",
+      "displayName": "Steffon Baratheon",
+      "name": "Steffon",
+      "surname": "Baratheon",
+      "birthDate": "?-278 AC",
+      "tags": [],
+      "raw": "Steffon Baratheon @steffon_baratheon (?-278 AC)"
+    },
+    {
+      "id": "cassana_estermont",
+      "explicitId": "cassana_estermont",
+      "displayName": "Cassana Estermont",
+      "name": "Cassana",
+      "surname": "Estermont",
+      "birthDate": "?-278 AC",
+      "tags": [],
+      "raw": "Cassana Estermont @cassana_estermont (?-278 AC)"
+    },
+    {
+      "id": "robert_baratheon",
+      "explicitId": "robert_baratheon",
+      "displayName": "Robert Baratheon",
+      "name": "Robert",
+      "surname": "Baratheon",
+      "birthDate": "262-298 AC",
+      "tags": [
+        "v"
+      ],
+      "raw": "Robert Baratheon @robert_baratheon [v] (262-298 AC)"
+    },
+    {
+      "id": "stannis_baratheon",
+      "explicitId": "stannis_baratheon",
+      "displayName": "Stannis Baratheon",
+      "name": "Stannis",
+      "surname": "Baratheon",
+      "birthDate": "264-300 AC",
+      "tags": [
+        "m:claimant"
+      ],
+      "raw": "Stannis Baratheon @stannis_baratheon [m:claimant] (264-300 AC)"
+    },
+    {
+      "id": "renly_baratheon",
+      "explicitId": "renly_baratheon",
+      "displayName": "Renly Baratheon",
+      "name": "Renly",
+      "surname": "Baratheon",
+      "birthDate": "277-299 AC",
+      "tags": [
+        "m:claimant"
+      ],
+      "raw": "Renly Baratheon @renly_baratheon [m:claimant] (277-299 AC)"
+    },
+    {
+      "id": "daella_daughter_maekar",
+      "explicitId": "daella_daughter_maekar",
+      "displayName": "Daella Targaryen",
+      "name": "Daella",
+      "surname": "Targaryen",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Daella Targaryen @daella_daughter_maekar (?-?)"
+    },
+    {
+      "id": "rhae_daughter_maekar",
+      "explicitId": "rhae_daughter_maekar",
+      "displayName": "Rhae Targaryen",
+      "name": "Rhae",
+      "surname": "Targaryen",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Rhae Targaryen @rhae_daughter_maekar (?-?)"
+    },
+    {
+      "id": "daenerys_daughter_aegon4",
+      "explicitId": "daenerys_daughter_aegon4",
+      "displayName": "Daenerys Targaryen",
+      "name": "Daenerys",
+      "surname": "Targaryen",
+      "birthDate": "172-?",
+      "tags": [],
+      "raw": "Daenerys Targaryen @daenerys_daughter_aegon4 (172-?)"
+    },
+    {
+      "id": "maron_martell",
+      "explicitId": "maron_martell",
+      "displayName": "Maron Martell",
+      "name": "Maron",
+      "surname": "Martell",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Maron Martell @maron_martell (?-?)"
+    },
+    {
+      "id": "melissa_blackwood",
+      "explicitId": "melissa_blackwood",
+      "displayName": "Melissa Blackwood",
+      "name": "Melissa",
+      "surname": "Blackwood",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Melissa Blackwood @melissa_blackwood (?-?)"
+    },
+    {
+      "id": "mya_rivers",
+      "explicitId": "mya_rivers",
+      "displayName": "Mya Rivers",
+      "name": "Mya",
+      "surname": "Rivers",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Mya Rivers @mya_rivers (?-?)"
+    },
+    {
+      "id": "gwenys_rivers",
+      "explicitId": "gwenys_rivers",
+      "displayName": "Gwenys Rivers",
+      "name": "Gwenys",
+      "surname": "Rivers",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Gwenys Rivers @gwenys_rivers (?-?)"
+    },
+    {
+      "id": "brynden_rivers",
+      "explicitId": "brynden_rivers",
+      "displayName": "Brynden Rivers",
+      "name": "Brynden",
+      "surname": "Rivers",
+      "birthDate": "175-?",
+      "nickname": "Bloodraven",
+      "tags": [
+        "m:regent"
+      ],
+      "raw": "Brynden Rivers @brynden_rivers \"Bloodraven\" [m:regent] (175-?)"
+    },
+    {
+      "id": "barba_bracken",
+      "explicitId": "barba_bracken",
+      "displayName": "Barba Bracken",
+      "name": "Barba",
+      "surname": "Bracken",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Barba Bracken @barba_bracken (?-?)"
+    },
+    {
+      "id": "aegor_rivers",
+      "explicitId": "aegor_rivers",
+      "displayName": "Aegor Rivers",
+      "name": "Aegor",
+      "surname": "Rivers",
+      "birthDate": "172-?",
+      "nickname": "Bittersteel",
+      "tags": [],
+      "raw": "Aegor Rivers @aegor_rivers \"Bittersteel\" (172-?)"
+    },
+    {
+      "id": "serenei_lys",
+      "explicitId": "serenei_lys",
+      "displayName": "Serenei of Lys",
+      "name": "Serenei of",
+      "surname": "Lys",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Serenei of Lys @serenei_lys (?-?)"
+    },
+    {
+      "id": "shiera_seastar",
+      "explicitId": "shiera_seastar",
+      "displayName": "Shiera Seastar",
+      "name": "Shiera",
+      "surname": "Seastar",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Shiera Seastar @shiera_seastar (?-?)"
+    },
+    {
+      "id": "aemon_dragonknight",
+      "explicitId": "aemon_dragonknight",
+      "displayName": "Aemon Targaryen",
+      "name": "Aemon",
+      "surname": "Targaryen",
+      "birthDate": "136-178 AC",
+      "nickname": "The Dragonknight",
+      "tags": [],
+      "raw": "Aemon Targaryen @aemon_dragonknight \"The Dragonknight\" (136-178 AC)"
+    }
+  ],
+  "unions": [
+    {
+      "id": "u1",
+      "kind": "current",
+      "partnerIds": [
+        "aenar",
+        "aenar_wives"
+      ],
+      "line": 5,
+      "anchorPersonId": "aenar"
+    },
+    {
+      "id": "u2",
+      "kind": "current",
+      "partnerIds": [
+        "gaemon",
+        "daenys"
+      ],
+      "line": 7,
+      "anchorPersonId": "gaemon"
+    },
+    {
+      "id": "u3",
+      "kind": "current",
+      "partnerIds": [
+        "aegon_dragonstone_1",
+        "elaena_dragonstone"
+      ],
+      "line": 9,
+      "anchorPersonId": "aegon_dragonstone_1"
+    },
+    {
+      "id": "u4",
+      "kind": "current",
+      "partnerIds": [
+        "aerys_dragonstone",
+        "aerys_dragonstone_wife"
+      ],
+      "line": 12,
+      "anchorPersonId": "aerys_dragonstone"
+    },
+    {
+      "id": "u5",
+      "kind": "current",
+      "partnerIds": [
+        "daemion",
+        "daemion_wife"
+      ],
+      "line": 16,
+      "anchorPersonId": "daemion"
+    },
+    {
+      "id": "u6",
+      "kind": "current",
+      "partnerIds": [
+        "aerion_dragonstone",
+        "valaena_velaryon"
+      ],
+      "line": 18,
+      "anchorPersonId": "aerion_dragonstone"
+    },
+    {
+      "id": "u7",
+      "kind": "current",
+      "partnerIds": [
+        "aegon1",
+        "visenya"
+      ],
+      "line": 21,
+      "anchorPersonId": "aegon1"
+    },
+    {
+      "id": "u8",
+      "kind": "current",
+      "partnerIds": [
+        "maegor1",
+        "ceryse_hightower"
+      ],
+      "line": 23,
+      "anchorPersonId": "maegor1"
+    },
+    {
+      "id": "u9",
+      "kind": "current",
+      "partnerIds": [
+        "maegor1",
+        "alys_harroway"
+      ],
+      "line": 24,
+      "anchorPersonId": "maegor1"
+    },
+    {
+      "id": "u10",
+      "kind": "current",
+      "partnerIds": [
+        "maegor1",
+        "tyanna"
+      ],
+      "line": 25,
+      "anchorPersonId": "maegor1"
+    },
+    {
+      "id": "u11",
+      "kind": "current",
+      "partnerIds": [
+        "maegor1",
+        "elinor_costayne"
+      ],
+      "line": 26,
+      "anchorPersonId": "maegor1"
+    },
+    {
+      "id": "u12",
+      "kind": "current",
+      "partnerIds": [
+        "maegor1",
+        "jeyne_westerling"
+      ],
+      "line": 27,
+      "anchorPersonId": "maegor1"
+    },
+    {
+      "id": "u13",
+      "kind": "current",
+      "partnerIds": [
+        "maegor1",
+        "rhaena_daughter_aenys"
+      ],
+      "line": 28,
+      "anchorPersonId": "maegor1"
+    },
+    {
+      "id": "u14",
+      "kind": "current",
+      "partnerIds": [
+        "aegon1",
+        "rhaenys_conqueror"
+      ],
+      "line": 29,
+      "anchorPersonId": "aegon1"
+    },
+    {
+      "id": "u15",
+      "kind": "current",
+      "partnerIds": [
+        "aenys1",
+        "alyssa_velaryon"
+      ],
+      "line": 31,
+      "anchorPersonId": "aenys1"
+    },
+    {
+      "id": "u16",
+      "kind": "current",
+      "partnerIds": [
+        "rhaena_daughter_aenys",
+        "aegon_uncrowned"
+      ],
+      "line": 33,
+      "anchorPersonId": "rhaena_daughter_aenys"
+    },
+    {
+      "id": "u17",
+      "kind": "current",
+      "partnerIds": [
+        "rhaena_daughter_aenys",
+        "maegor1"
+      ],
+      "line": 36,
+      "anchorPersonId": "rhaena_daughter_aenys"
+    },
+    {
+      "id": "u18",
+      "kind": "current",
+      "partnerIds": [
+        "jaehaerys1",
+        "alysanne"
+      ],
+      "line": 40,
+      "anchorPersonId": "jaehaerys1"
+    },
+    {
+      "id": "u19",
+      "kind": "current",
+      "partnerIds": [
+        "aemon_son_jaehaerys",
+        "jocelyn_baratheon"
+      ],
+      "line": 44,
+      "anchorPersonId": "aemon_son_jaehaerys"
+    },
+    {
+      "id": "u20",
+      "kind": "current",
+      "partnerIds": [
+        "rhaenys_queen_who_never_was",
+        "corlys_velaryon"
+      ],
+      "line": 46,
+      "anchorPersonId": "rhaenys_queen_who_never_was"
+    },
+    {
+      "id": "u21",
+      "kind": "current",
+      "partnerIds": [
+        "laena_velaryon",
+        "daemon"
+      ],
+      "line": 48,
+      "anchorPersonId": "laena_velaryon"
+    },
+    {
+      "id": "u22",
+      "kind": "current",
+      "partnerIds": [
+        "laenor_velaryon",
+        "rhaenyra"
+      ],
+      "line": 52,
+      "anchorPersonId": "laenor_velaryon"
+    },
+    {
+      "id": "u23",
+      "kind": "current",
+      "partnerIds": [
+        "baelon_son_jaehaerys",
+        "alyssa_targaryen"
+      ],
+      "line": 57,
+      "anchorPersonId": "baelon_son_jaehaerys"
+    },
+    {
+      "id": "u24",
+      "kind": "current",
+      "partnerIds": [
+        "viserys1",
+        "aemma_arryn"
+      ],
+      "line": 59,
+      "anchorPersonId": "viserys1"
+    },
+    {
+      "id": "u25",
+      "kind": "current",
+      "partnerIds": [
+        "rhaenyra",
+        "laenor_velaryon"
+      ],
+      "line": 61,
+      "anchorPersonId": "rhaenyra"
+    },
+    {
+      "id": "u26",
+      "kind": "current",
+      "partnerIds": [
+        "rhaenyra",
+        "daemon"
+      ],
+      "line": 65,
+      "anchorPersonId": "rhaenyra"
+    },
+    {
+      "id": "u27",
+      "kind": "current",
+      "partnerIds": [
+        "viserys1",
+        "alicent_hightower"
+      ],
+      "line": 69,
+      "anchorPersonId": "viserys1"
+    },
+    {
+      "id": "u28",
+      "kind": "current",
+      "partnerIds": [
+        "aegon2",
+        "helaena"
+      ],
+      "line": 71,
+      "anchorPersonId": "aegon2"
+    },
+    {
+      "id": "u29",
+      "kind": "current",
+      "partnerIds": [
+        "daemon",
+        "rhea_royce"
+      ],
+      "line": 79,
+      "anchorPersonId": "daemon"
+    },
+    {
+      "id": "u30",
+      "kind": "current",
+      "partnerIds": [
+        "daemon",
+        "laena_velaryon"
+      ],
+      "line": 80,
+      "anchorPersonId": "daemon"
+    },
+    {
+      "id": "u31",
+      "kind": "current",
+      "partnerIds": [
+        "daemon",
+        "rhaenyra"
+      ],
+      "line": 83,
+      "anchorPersonId": "daemon"
+    },
+    {
+      "id": "u32",
+      "kind": "current",
+      "partnerIds": [
+        "aegon3",
+        "jaehaera"
+      ],
+      "line": 100,
+      "anchorPersonId": "aegon3"
+    },
+    {
+      "id": "u33",
+      "kind": "current",
+      "partnerIds": [
+        "aegon3",
+        "daenaera_velaryon"
+      ],
+      "line": 101,
+      "anchorPersonId": "aegon3"
+    },
+    {
+      "id": "u34",
+      "kind": "current",
+      "partnerIds": [
+        "baelor1",
+        "daena"
+      ],
+      "line": 104,
+      "anchorPersonId": "baelor1"
+    },
+    {
+      "id": "u35",
+      "kind": "current",
+      "partnerIds": [
+        "daena",
+        "aegon4"
+      ],
+      "line": 106,
+      "anchorPersonId": "daena"
+    },
+    {
+      "id": "u36",
+      "kind": "current",
+      "partnerIds": [
+        "daemon_blackfyre",
+        "rohanne_tyrosh"
+      ],
+      "line": 108,
+      "anchorPersonId": "daemon_blackfyre"
+    },
+    {
+      "id": "u37",
+      "kind": "current",
+      "partnerIds": [
+        "elaena_daughter_aegon3",
+        "ossifer_plumm"
+      ],
+      "line": 115,
+      "anchorPersonId": "elaena_daughter_aegon3"
+    },
+    {
+      "id": "u38",
+      "kind": "current",
+      "partnerIds": [
+        "elaena_daughter_aegon3",
+        "ronnel_penrose"
+      ],
+      "line": 116,
+      "anchorPersonId": "elaena_daughter_aegon3"
+    },
+    {
+      "id": "u39",
+      "kind": "current",
+      "partnerIds": [
+        "elaena_daughter_aegon3",
+        "michael_manwoody"
+      ],
+      "line": 118,
+      "anchorPersonId": "elaena_daughter_aegon3"
+    },
+    {
+      "id": "u40",
+      "kind": "current",
+      "partnerIds": [
+        "viserys2",
+        "larra_rogare"
+      ],
+      "line": 123,
+      "anchorPersonId": "viserys2"
+    },
+    {
+      "id": "u41",
+      "kind": "current",
+      "partnerIds": [
+        "aegon4",
+        "naerys"
+      ],
+      "line": 125,
+      "anchorPersonId": "aegon4"
+    },
+    {
+      "id": "u42",
+      "kind": "current",
+      "partnerIds": [
+        "daeron2",
+        "mariah_martell"
+      ],
+      "line": 127,
+      "anchorPersonId": "daeron2"
+    },
+    {
+      "id": "u43",
+      "kind": "current",
+      "partnerIds": [
+        "baelor_breakspear",
+        "jena_dondarrion"
+      ],
+      "line": 129,
+      "anchorPersonId": "baelor_breakspear"
+    },
+    {
+      "id": "u44",
+      "kind": "current",
+      "partnerIds": [
+        "aerys1",
+        "aelinor_penrose"
+      ],
+      "line": 133,
+      "anchorPersonId": "aerys1"
+    },
+    {
+      "id": "u45",
+      "kind": "current",
+      "partnerIds": [
+        "rhaegel",
+        "alys_arryn"
+      ],
+      "line": 135,
+      "anchorPersonId": "rhaegel"
+    },
+    {
+      "id": "u46",
+      "kind": "current",
+      "partnerIds": [
+        "daenora",
+        "aerion_brightflame"
+      ],
+      "line": 139,
+      "anchorPersonId": "daenora"
+    },
+    {
+      "id": "u47",
+      "kind": "current",
+      "partnerIds": [
+        "maekar1",
+        "dyanna_dayne"
+      ],
+      "line": 142,
+      "anchorPersonId": "maekar1"
+    },
+    {
+      "id": "u48",
+      "kind": "current",
+      "partnerIds": [
+        "aerion_brightflame",
+        "daenora"
+      ],
+      "line": 145,
+      "anchorPersonId": "aerion_brightflame"
+    },
+    {
+      "id": "u49",
+      "kind": "current",
+      "partnerIds": [
+        "aegon5",
+        "betha_blackwood"
+      ],
+      "line": 149,
+      "anchorPersonId": "aegon5"
+    },
+    {
+      "id": "u50",
+      "kind": "current",
+      "partnerIds": [
+        "duncan_small",
+        "jenny_oldstones"
+      ],
+      "line": 151,
+      "anchorPersonId": "duncan_small"
+    },
+    {
+      "id": "u51",
+      "kind": "current",
+      "partnerIds": [
+        "jaehaerys2",
+        "shaera"
+      ],
+      "line": 153,
+      "anchorPersonId": "jaehaerys2"
+    },
+    {
+      "id": "u52",
+      "kind": "current",
+      "partnerIds": [
+        "aerys2",
+        "rhaella"
+      ],
+      "line": 155,
+      "anchorPersonId": "aerys2"
+    },
+    {
+      "id": "u53",
+      "kind": "current",
+      "partnerIds": [
+        "rhaegar",
+        "elia_martell"
+      ],
+      "line": 157,
+      "anchorPersonId": "rhaegar"
+    },
+    {
+      "id": "u54",
+      "kind": "current",
+      "partnerIds": [
+        "rhaegar",
+        "lyanna_stark"
+      ],
+      "line": 160,
+      "anchorPersonId": "rhaegar"
+    },
+    {
+      "id": "u55",
+      "kind": "current",
+      "partnerIds": [
+        "daenerys_stormborn",
+        "khal_drogo"
+      ],
+      "line": 168,
+      "anchorPersonId": "daenerys_stormborn"
+    },
+    {
+      "id": "u56",
+      "kind": "current",
+      "partnerIds": [
+        "rhaelle",
+        "ormund_baratheon"
+      ],
+      "line": 173,
+      "anchorPersonId": "rhaelle"
+    },
+    {
+      "id": "u57",
+      "kind": "current",
+      "partnerIds": [
+        "steffon_baratheon",
+        "cassana_estermont"
+      ],
+      "line": 175,
+      "anchorPersonId": "steffon_baratheon"
+    },
+    {
+      "id": "u58",
+      "kind": "current",
+      "partnerIds": [
+        "daenerys_daughter_aegon4",
+        "maron_martell"
+      ],
+      "line": 182,
+      "anchorPersonId": "daenerys_daughter_aegon4"
+    },
+    {
+      "id": "u59",
+      "kind": "current",
+      "partnerIds": [
+        "aegon4",
+        "melissa_blackwood"
+      ],
+      "line": 183,
+      "anchorPersonId": "aegon4"
+    },
+    {
+      "id": "u60",
+      "kind": "current",
+      "partnerIds": [
+        "aegon4",
+        "barba_bracken"
+      ],
+      "line": 187,
+      "anchorPersonId": "aegon4"
+    },
+    {
+      "id": "u61",
+      "kind": "current",
+      "partnerIds": [
+        "aegon4",
+        "serenei_lys"
+      ],
+      "line": 189,
+      "anchorPersonId": "aegon4"
+    },
+    {
+      "id": "u62",
+      "kind": "current",
+      "partnerIds": [
+        "aegon4",
+        "daena"
+      ],
+      "line": 191,
+      "anchorPersonId": "aegon4"
+    }
+  ],
+  "childRelations": [
+    {
+      "id": "c1",
+      "unionId": "u1",
+      "childId": "gaemon",
+      "kind": "biological",
+      "line": 6
+    },
+    {
+      "id": "c2",
+      "unionId": "u2",
+      "childId": "aegon_dragonstone_1",
+      "kind": "biological",
+      "line": 8
+    },
+    {
+      "id": "c3",
+      "unionId": "u3",
+      "childId": "maegon",
+      "kind": "biological",
+      "line": 10
+    },
+    {
+      "id": "c4",
+      "unionId": "u3",
+      "childId": "aerys_dragonstone",
+      "kind": "biological",
+      "line": 11
+    },
+    {
+      "id": "c5",
+      "unionId": "u4",
+      "childId": "aelyx",
+      "kind": "biological",
+      "line": 13
+    },
+    {
+      "id": "c6",
+      "unionId": "u4",
+      "childId": "baelon_dragonstone",
+      "kind": "biological",
+      "line": 14
+    },
+    {
+      "id": "c7",
+      "unionId": "u4",
+      "childId": "daemion",
+      "kind": "biological",
+      "line": 15
+    },
+    {
+      "id": "c8",
+      "unionId": "u5",
+      "childId": "aerion_dragonstone",
+      "kind": "biological",
+      "line": 17
+    },
+    {
+      "id": "c9",
+      "unionId": "u6",
+      "childId": "visenya",
+      "kind": "biological",
+      "line": 19
+    },
+    {
+      "id": "c10",
+      "unionId": "u6",
+      "childId": "aegon1",
+      "kind": "biological",
+      "line": 20
+    },
+    {
+      "id": "c11",
+      "unionId": "u7",
+      "childId": "maegor1",
+      "kind": "biological",
+      "line": 22
+    },
+    {
+      "id": "c12",
+      "unionId": "u14",
+      "childId": "aenys1",
+      "kind": "biological",
+      "line": 30
+    },
+    {
+      "id": "c13",
+      "unionId": "u15",
+      "childId": "rhaena_daughter_aenys",
+      "kind": "biological",
+      "line": 32
+    },
+    {
+      "id": "c14",
+      "unionId": "u16",
+      "childId": "aerea",
+      "kind": "biological",
+      "line": 34
+    },
+    {
+      "id": "c15",
+      "unionId": "u16",
+      "childId": "rhaella_daughter_aegon",
+      "kind": "biological",
+      "line": 35
+    },
+    {
+      "id": "c16",
+      "unionId": "u15",
+      "childId": "aegon_uncrowned",
+      "kind": "biological",
+      "line": 37
+    },
+    {
+      "id": "c17",
+      "unionId": "u15",
+      "childId": "viserys_son_aenys",
+      "kind": "biological",
+      "line": 38
+    },
+    {
+      "id": "c18",
+      "unionId": "u15",
+      "childId": "jaehaerys1",
+      "kind": "biological",
+      "line": 39
+    },
+    {
+      "id": "c19",
+      "unionId": "u18",
+      "childId": "aegon_son_jaehaerys",
+      "kind": "biological",
+      "line": 41
+    },
+    {
+      "id": "c20",
+      "unionId": "u18",
+      "childId": "daenerys_daughter_jaehaerys",
+      "kind": "biological",
+      "line": 42
+    },
+    {
+      "id": "c21",
+      "unionId": "u18",
+      "childId": "aemon_son_jaehaerys",
+      "kind": "biological",
+      "line": 43
+    },
+    {
+      "id": "c22",
+      "unionId": "u19",
+      "childId": "rhaenys_queen_who_never_was",
+      "kind": "biological",
+      "line": 45
+    },
+    {
+      "id": "c23",
+      "unionId": "u20",
+      "childId": "laena_velaryon",
+      "kind": "biological",
+      "line": 47
+    },
+    {
+      "id": "c24",
+      "unionId": "u21",
+      "childId": "baela",
+      "kind": "biological",
+      "line": 49
+    },
+    {
+      "id": "c25",
+      "unionId": "u21",
+      "childId": "rhaena_daughter_daemon",
+      "kind": "biological",
+      "line": 50
+    },
+    {
+      "id": "c26",
+      "unionId": "u20",
+      "childId": "laenor_velaryon",
+      "kind": "biological",
+      "line": 51
+    },
+    {
+      "id": "c27",
+      "unionId": "u22",
+      "childId": "jacaerys",
+      "kind": "biological",
+      "line": 53
+    },
+    {
+      "id": "c28",
+      "unionId": "u22",
+      "childId": "lucerys",
+      "kind": "biological",
+      "line": 54
+    },
+    {
+      "id": "c29",
+      "unionId": "u22",
+      "childId": "joffrey_velaryon",
+      "kind": "biological",
+      "line": 55
+    },
+    {
+      "id": "c30",
+      "unionId": "u18",
+      "childId": "baelon_son_jaehaerys",
+      "kind": "biological",
+      "line": 56
+    },
+    {
+      "id": "c31",
+      "unionId": "u23",
+      "childId": "viserys1",
+      "kind": "biological",
+      "line": 58
+    },
+    {
+      "id": "c32",
+      "unionId": "u24",
+      "childId": "rhaenyra",
+      "kind": "biological",
+      "line": 60
+    },
+    {
+      "id": "c33",
+      "unionId": "u25",
+      "childId": "jacaerys",
+      "kind": "biological",
+      "line": 62
+    },
+    {
+      "id": "c34",
+      "unionId": "u25",
+      "childId": "lucerys",
+      "kind": "biological",
+      "line": 63
+    },
+    {
+      "id": "c35",
+      "unionId": "u25",
+      "childId": "joffrey_velaryon",
+      "kind": "biological",
+      "line": 64
+    },
+    {
+      "id": "c36",
+      "unionId": "u26",
+      "childId": "visenya_daughter_rhaenyra",
+      "kind": "biological",
+      "line": 66
+    },
+    {
+      "id": "c37",
+      "unionId": "u26",
+      "childId": "aegon3",
+      "kind": "biological",
+      "line": 67
+    },
+    {
+      "id": "c38",
+      "unionId": "u26",
+      "childId": "viserys2",
+      "kind": "biological",
+      "line": 68
+    },
+    {
+      "id": "c39",
+      "unionId": "u27",
+      "childId": "aegon2",
+      "kind": "biological",
+      "line": 70
+    },
+    {
+      "id": "c40",
+      "unionId": "u28",
+      "childId": "jaehaerys_son_aegon2",
+      "kind": "biological",
+      "line": 72
+    },
+    {
+      "id": "c41",
+      "unionId": "u28",
+      "childId": "jaehaera",
+      "kind": "biological",
+      "line": 73
+    },
+    {
+      "id": "c42",
+      "unionId": "u28",
+      "childId": "maelor",
+      "kind": "biological",
+      "line": 74
+    },
+    {
+      "id": "c43",
+      "unionId": "u27",
+      "childId": "helaena",
+      "kind": "biological",
+      "line": 75
+    },
+    {
+      "id": "c44",
+      "unionId": "u27",
+      "childId": "aemond",
+      "kind": "biological",
+      "line": 76
+    },
+    {
+      "id": "c45",
+      "unionId": "u27",
+      "childId": "daeron_daring",
+      "kind": "biological",
+      "line": 77
+    },
+    {
+      "id": "c46",
+      "unionId": "u23",
+      "childId": "daemon",
+      "kind": "biological",
+      "line": 78
+    },
+    {
+      "id": "c47",
+      "unionId": "u30",
+      "childId": "baela",
+      "kind": "biological",
+      "line": 81
+    },
+    {
+      "id": "c48",
+      "unionId": "u30",
+      "childId": "rhaena_daughter_daemon",
+      "kind": "biological",
+      "line": 82
+    },
+    {
+      "id": "c49",
+      "unionId": "u31",
+      "childId": "visenya_daughter_rhaenyra",
+      "kind": "biological",
+      "line": 84
+    },
+    {
+      "id": "c50",
+      "unionId": "u31",
+      "childId": "aegon3",
+      "kind": "biological",
+      "line": 85
+    },
+    {
+      "id": "c51",
+      "unionId": "u31",
+      "childId": "viserys2",
+      "kind": "biological",
+      "line": 86
+    },
+    {
+      "id": "c52",
+      "unionId": "u23",
+      "childId": "aegon_son_baelon",
+      "kind": "biological",
+      "line": 87
+    },
+    {
+      "id": "c53",
+      "unionId": "u18",
+      "childId": "alyssa_targaryen",
+      "kind": "biological",
+      "line": 88
+    },
+    {
+      "id": "c54",
+      "unionId": "u18",
+      "childId": "maegelle",
+      "kind": "biological",
+      "line": 89
+    },
+    {
+      "id": "c55",
+      "unionId": "u18",
+      "childId": "vaegon",
+      "kind": "biological",
+      "line": 90
+    },
+    {
+      "id": "c56",
+      "unionId": "u18",
+      "childId": "daella",
+      "kind": "biological",
+      "line": 91
+    },
+    {
+      "id": "c57",
+      "unionId": "u18",
+      "childId": "saera",
+      "kind": "biological",
+      "line": 92
+    },
+    {
+      "id": "c58",
+      "unionId": "u18",
+      "childId": "viserra",
+      "kind": "biological",
+      "line": 93
+    },
+    {
+      "id": "c59",
+      "unionId": "u18",
+      "childId": "gaemon_son_jaehaerys",
+      "kind": "biological",
+      "line": 94
+    },
+    {
+      "id": "c60",
+      "unionId": "u18",
+      "childId": "valerion",
+      "kind": "biological",
+      "line": 95
+    },
+    {
+      "id": "c61",
+      "unionId": "u18",
+      "childId": "gael",
+      "kind": "biological",
+      "line": 96
+    },
+    {
+      "id": "c62",
+      "unionId": "u15",
+      "childId": "alysanne",
+      "kind": "biological",
+      "line": 97
+    },
+    {
+      "id": "c63",
+      "unionId": "u33",
+      "childId": "daeron1",
+      "kind": "biological",
+      "line": 102
+    },
+    {
+      "id": "c64",
+      "unionId": "u33",
+      "childId": "baelor1",
+      "kind": "biological",
+      "line": 103
+    },
+    {
+      "id": "c65",
+      "unionId": "u33",
+      "childId": "daena",
+      "kind": "biological",
+      "line": 105
+    },
+    {
+      "id": "c66",
+      "unionId": "u35",
+      "childId": "daemon_blackfyre",
+      "kind": "biological",
+      "line": 107
+    },
+    {
+      "id": "c67",
+      "unionId": "u36",
+      "childId": "aegon_blackfyre",
+      "kind": "biological",
+      "line": 109
+    },
+    {
+      "id": "c68",
+      "unionId": "u36",
+      "childId": "aemon_blackfyre",
+      "kind": "biological",
+      "line": 110
+    },
+    {
+      "id": "c69",
+      "unionId": "u36",
+      "childId": "haegon_blackfyre",
+      "kind": "biological",
+      "line": 111
+    },
+    {
+      "id": "c70",
+      "unionId": "u36",
+      "childId": "daemon2_blackfyre",
+      "kind": "biological",
+      "line": 112
+    },
+    {
+      "id": "c71",
+      "unionId": "u33",
+      "childId": "rhaena_daughter_aegon3",
+      "kind": "biological",
+      "line": 113
+    },
+    {
+      "id": "c72",
+      "unionId": "u33",
+      "childId": "elaena_daughter_aegon3",
+      "kind": "biological",
+      "line": 114
+    },
+    {
+      "id": "c73",
+      "unionId": "u38",
+      "childId": "robin_penrose",
+      "kind": "biological",
+      "line": 117
+    },
+    {
+      "id": "c74",
+      "unionId": "u39",
+      "childId": "jeyne_manwoody",
+      "kind": "biological",
+      "line": 119
+    },
+    {
+      "id": "c75",
+      "unionId": "u39",
+      "childId": "denys_manwoody",
+      "kind": "biological",
+      "line": 120
+    },
+    {
+      "id": "c76",
+      "unionId": "u40",
+      "childId": "aegon4",
+      "kind": "biological",
+      "line": 124
+    },
+    {
+      "id": "c77",
+      "unionId": "u41",
+      "childId": "daeron2",
+      "kind": "biological",
+      "line": 126
+    },
+    {
+      "id": "c78",
+      "unionId": "u42",
+      "childId": "baelor_breakspear",
+      "kind": "biological",
+      "line": 128
+    },
+    {
+      "id": "c79",
+      "unionId": "u43",
+      "childId": "valarr",
+      "kind": "biological",
+      "line": 130
+    },
+    {
+      "id": "c80",
+      "unionId": "u43",
+      "childId": "matarys",
+      "kind": "biological",
+      "line": 131
+    },
+    {
+      "id": "c81",
+      "unionId": "u42",
+      "childId": "aerys1",
+      "kind": "biological",
+      "line": 132
+    },
+    {
+      "id": "c82",
+      "unionId": "u42",
+      "childId": "rhaegel",
+      "kind": "biological",
+      "line": 134
+    },
+    {
+      "id": "c83",
+      "unionId": "u45",
+      "childId": "aelor",
+      "kind": "biological",
+      "line": 136
+    },
+    {
+      "id": "c84",
+      "unionId": "u45",
+      "childId": "aelora",
+      "kind": "biological",
+      "line": 137
+    },
+    {
+      "id": "c85",
+      "unionId": "u45",
+      "childId": "daenora",
+      "kind": "biological",
+      "line": 138
+    },
+    {
+      "id": "c86",
+      "unionId": "u46",
+      "childId": "maegor_son_aerion",
+      "kind": "biological",
+      "line": 140
+    },
+    {
+      "id": "c87",
+      "unionId": "u42",
+      "childId": "maekar1",
+      "kind": "biological",
+      "line": 141
+    },
+    {
+      "id": "c88",
+      "unionId": "u47",
+      "childId": "daeron_son_maekar",
+      "kind": "biological",
+      "line": 143
+    },
+    {
+      "id": "c89",
+      "unionId": "u47",
+      "childId": "aerion_brightflame",
+      "kind": "biological",
+      "line": 144
+    },
+    {
+      "id": "c90",
+      "unionId": "u48",
+      "childId": "maegor_son_aerion",
+      "kind": "biological",
+      "line": 146
+    },
+    {
+      "id": "c91",
+      "unionId": "u47",
+      "childId": "aemon_maester",
+      "kind": "biological",
+      "line": 147
+    },
+    {
+      "id": "c92",
+      "unionId": "u47",
+      "childId": "aegon5",
+      "kind": "biological",
+      "line": 148
+    },
+    {
+      "id": "c93",
+      "unionId": "u49",
+      "childId": "duncan_small",
+      "kind": "biological",
+      "line": 150
+    },
+    {
+      "id": "c94",
+      "unionId": "u49",
+      "childId": "jaehaerys2",
+      "kind": "biological",
+      "line": 152
+    },
+    {
+      "id": "c95",
+      "unionId": "u51",
+      "childId": "aerys2",
+      "kind": "biological",
+      "line": 154
+    },
+    {
+      "id": "c96",
+      "unionId": "u52",
+      "childId": "rhaegar",
+      "kind": "biological",
+      "line": 156
+    },
+    {
+      "id": "c97",
+      "unionId": "u53",
+      "childId": "rhaenys_daughter_rhaegar",
+      "kind": "biological",
+      "line": 158
+    },
+    {
+      "id": "c98",
+      "unionId": "u53",
+      "childId": "aegon_son_rhaegar",
+      "kind": "biological",
+      "line": 159
+    },
+    {
+      "id": "c99",
+      "unionId": "u54",
+      "childId": "jon_snow",
+      "kind": "biological",
+      "line": 161
+    },
+    {
+      "id": "c100",
+      "unionId": "u52",
+      "childId": "shaena",
+      "kind": "biological",
+      "line": 162
+    },
+    {
+      "id": "c101",
+      "unionId": "u52",
+      "childId": "daeron_son_aerys2",
+      "kind": "biological",
+      "line": 163
+    },
+    {
+      "id": "c102",
+      "unionId": "u52",
+      "childId": "aegon_son_aerys2",
+      "kind": "biological",
+      "line": 164
+    },
+    {
+      "id": "c103",
+      "unionId": "u52",
+      "childId": "jaehaerys_son_aerys2",
+      "kind": "biological",
+      "line": 165
+    },
+    {
+      "id": "c104",
+      "unionId": "u52",
+      "childId": "viserys3",
+      "kind": "biological",
+      "line": 166
+    },
+    {
+      "id": "c105",
+      "unionId": "u52",
+      "childId": "daenerys_stormborn",
+      "kind": "biological",
+      "line": 167
+    },
+    {
+      "id": "c106",
+      "unionId": "u55",
+      "childId": "rhaego",
+      "kind": "biological",
+      "line": 169
+    },
+    {
+      "id": "c107",
+      "unionId": "u49",
+      "childId": "shaera",
+      "kind": "biological",
+      "line": 170
+    },
+    {
+      "id": "c108",
+      "unionId": "u49",
+      "childId": "daeron_son_aegon5",
+      "kind": "biological",
+      "line": 171
+    },
+    {
+      "id": "c109",
+      "unionId": "u49",
+      "childId": "rhaelle",
+      "kind": "biological",
+      "line": 172
+    },
+    {
+      "id": "c110",
+      "unionId": "u56",
+      "childId": "steffon_baratheon",
+      "kind": "biological",
+      "line": 174
+    },
+    {
+      "id": "c111",
+      "unionId": "u57",
+      "childId": "robert_baratheon",
+      "kind": "biological",
+      "line": 176
+    },
+    {
+      "id": "c112",
+      "unionId": "u57",
+      "childId": "stannis_baratheon",
+      "kind": "biological",
+      "line": 177
+    },
+    {
+      "id": "c113",
+      "unionId": "u57",
+      "childId": "renly_baratheon",
+      "kind": "biological",
+      "line": 178
+    },
+    {
+      "id": "c114",
+      "unionId": "u47",
+      "childId": "daella_daughter_maekar",
+      "kind": "biological",
+      "line": 179
+    },
+    {
+      "id": "c115",
+      "unionId": "u47",
+      "childId": "rhae_daughter_maekar",
+      "kind": "biological",
+      "line": 180
+    },
+    {
+      "id": "c116",
+      "unionId": "u41",
+      "childId": "daenerys_daughter_aegon4",
+      "kind": "biological",
+      "line": 181
+    },
+    {
+      "id": "c117",
+      "unionId": "u59",
+      "childId": "mya_rivers",
+      "kind": "biological",
+      "line": 184
+    },
+    {
+      "id": "c118",
+      "unionId": "u59",
+      "childId": "gwenys_rivers",
+      "kind": "biological",
+      "line": 185
+    },
+    {
+      "id": "c119",
+      "unionId": "u59",
+      "childId": "brynden_rivers",
+      "kind": "biological",
+      "line": 186
+    },
+    {
+      "id": "c120",
+      "unionId": "u60",
+      "childId": "aegor_rivers",
+      "kind": "biological",
+      "line": 188
+    },
+    {
+      "id": "c121",
+      "unionId": "u61",
+      "childId": "shiera_seastar",
+      "kind": "biological",
+      "line": 190
+    },
+    {
+      "id": "c122",
+      "unionId": "u62",
+      "childId": "daemon_blackfyre",
+      "kind": "biological",
+      "line": 192
+    },
+    {
+      "id": "c123",
+      "unionId": "u40",
+      "childId": "aemon_dragonknight",
+      "kind": "biological",
+      "line": 193
+    },
+    {
+      "id": "c124",
+      "unionId": "u40",
+      "childId": "naerys",
+      "kind": "biological",
+      "line": 194
+    }
+  ],
+  "roots": [
+    {
+      "kind": "person",
+      "personId": "aenar",
+      "line": 4,
+      "incomingRelationKind": "biological",
+      "unions": [
+        {
+          "kind": "union",
+          "unionId": "u1",
+          "line": 5,
+          "children": [
+            {
+              "kind": "person",
+              "personId": "gaemon",
+              "line": 6,
+              "incomingRelationKind": "biological",
+              "unions": [
+                {
+                  "kind": "union",
+                  "unionId": "u2",
+                  "line": 7,
+                  "children": [
+                    {
+                      "kind": "person",
+                      "personId": "aegon_dragonstone_1",
+                      "line": 8,
+                      "incomingRelationKind": "biological",
+                      "unions": [
+                        {
+                          "kind": "union",
+                          "unionId": "u3",
+                          "line": 9,
+                          "children": [
+                            {
+                              "kind": "person",
+                              "personId": "maegon",
+                              "line": 10,
+                              "incomingRelationKind": "biological",
+                              "unions": []
+                            },
+                            {
+                              "kind": "person",
+                              "personId": "aerys_dragonstone",
+                              "line": 11,
+                              "incomingRelationKind": "biological",
+                              "unions": [
+                                {
+                                  "kind": "union",
+                                  "unionId": "u4",
+                                  "line": 12,
+                                  "children": [
+                                    {
+                                      "kind": "person",
+                                      "personId": "aelyx",
+                                      "line": 13,
+                                      "incomingRelationKind": "biological",
+                                      "unions": []
+                                    },
+                                    {
+                                      "kind": "person",
+                                      "personId": "baelon_dragonstone",
+                                      "line": 14,
+                                      "incomingRelationKind": "biological",
+                                      "unions": []
+                                    },
+                                    {
+                                      "kind": "person",
+                                      "personId": "daemion",
+                                      "line": 15,
+                                      "incomingRelationKind": "biological",
+                                      "unions": [
+                                        {
+                                          "kind": "union",
+                                          "unionId": "u5",
+                                          "line": 16,
+                                          "children": [
+                                            {
+                                              "kind": "person",
+                                              "personId": "aerion_dragonstone",
+                                              "line": 17,
+                                              "incomingRelationKind": "biological",
+                                              "unions": [
+                                                {
+                                                  "kind": "union",
+                                                  "unionId": "u6",
+                                                  "line": 18,
+                                                  "children": [
+                                                    {
+                                                      "kind": "person",
+                                                      "personId": "visenya",
+                                                      "line": 19,
+                                                      "incomingRelationKind": "biological",
+                                                      "unions": []
+                                                    },
+                                                    {
+                                                      "kind": "person",
+                                                      "personId": "aegon1",
+                                                      "line": 20,
+                                                      "incomingRelationKind": "biological",
+                                                      "unions": [
+                                                        {
+                                                          "kind": "union",
+                                                          "unionId": "u7",
+                                                          "line": 21,
+                                                          "children": [
+                                                            {
+                                                              "kind": "person",
+                                                              "personId": "maegor1",
+                                                              "line": 22,
+                                                              "incomingRelationKind": "biological",
+                                                              "unions": [
+                                                                {
+                                                                  "kind": "union",
+                                                                  "unionId": "u8",
+                                                                  "line": 23,
+                                                                  "children": []
+                                                                },
+                                                                {
+                                                                  "kind": "union",
+                                                                  "unionId": "u9",
+                                                                  "line": 24,
+                                                                  "children": []
+                                                                },
+                                                                {
+                                                                  "kind": "union",
+                                                                  "unionId": "u10",
+                                                                  "line": 25,
+                                                                  "children": []
+                                                                },
+                                                                {
+                                                                  "kind": "union",
+                                                                  "unionId": "u11",
+                                                                  "line": 26,
+                                                                  "children": []
+                                                                },
+                                                                {
+                                                                  "kind": "union",
+                                                                  "unionId": "u12",
+                                                                  "line": 27,
+                                                                  "children": []
+                                                                },
+                                                                {
+                                                                  "kind": "union",
+                                                                  "unionId": "u13",
+                                                                  "line": 28,
+                                                                  "children": []
+                                                                }
+                                                              ]
+                                                            }
+                                                          ]
+                                                        },
+                                                        {
+                                                          "kind": "union",
+                                                          "unionId": "u14",
+                                                          "line": 29,
+                                                          "children": [
+                                                            {
+                                                              "kind": "person",
+                                                              "personId": "aenys1",
+                                                              "line": 30,
+                                                              "incomingRelationKind": "biological",
+                                                              "unions": [
+                                                                {
+                                                                  "kind": "union",
+                                                                  "unionId": "u15",
+                                                                  "line": 31,
+                                                                  "children": [
+                                                                    {
+                                                                      "kind": "person",
+                                                                      "personId": "rhaena_daughter_aenys",
+                                                                      "line": 32,
+                                                                      "incomingRelationKind": "biological",
+                                                                      "unions": [
+                                                                        {
+                                                                          "kind": "union",
+                                                                          "unionId": "u16",
+                                                                          "line": 33,
+                                                                          "children": [
+                                                                            {
+                                                                              "kind": "person",
+                                                                              "personId": "aerea",
+                                                                              "line": 34,
+                                                                              "incomingRelationKind": "biological",
+                                                                              "unions": []
+                                                                            },
+                                                                            {
+                                                                              "kind": "person",
+                                                                              "personId": "rhaella_daughter_aegon",
+                                                                              "line": 35,
+                                                                              "incomingRelationKind": "biological",
+                                                                              "unions": []
+                                                                            }
+                                                                          ]
+                                                                        },
+                                                                        {
+                                                                          "kind": "union",
+                                                                          "unionId": "u17",
+                                                                          "line": 36,
+                                                                          "children": []
+                                                                        }
+                                                                      ]
+                                                                    },
+                                                                    {
+                                                                      "kind": "person",
+                                                                      "personId": "aegon_uncrowned",
+                                                                      "line": 37,
+                                                                      "incomingRelationKind": "biological",
+                                                                      "unions": []
+                                                                    },
+                                                                    {
+                                                                      "kind": "person",
+                                                                      "personId": "viserys_son_aenys",
+                                                                      "line": 38,
+                                                                      "incomingRelationKind": "biological",
+                                                                      "unions": []
+                                                                    },
+                                                                    {
+                                                                      "kind": "person",
+                                                                      "personId": "jaehaerys1",
+                                                                      "line": 39,
+                                                                      "incomingRelationKind": "biological",
+                                                                      "unions": [
+                                                                        {
+                                                                          "kind": "union",
+                                                                          "unionId": "u18",
+                                                                          "line": 40,
+                                                                          "children": [
+                                                                            {
+                                                                              "kind": "person",
+                                                                              "personId": "aegon_son_jaehaerys",
+                                                                              "line": 41,
+                                                                              "incomingRelationKind": "biological",
+                                                                              "unions": []
+                                                                            },
+                                                                            {
+                                                                              "kind": "person",
+                                                                              "personId": "daenerys_daughter_jaehaerys",
+                                                                              "line": 42,
+                                                                              "incomingRelationKind": "biological",
+                                                                              "unions": []
+                                                                            },
+                                                                            {
+                                                                              "kind": "person",
+                                                                              "personId": "aemon_son_jaehaerys",
+                                                                              "line": 43,
+                                                                              "incomingRelationKind": "biological",
+                                                                              "unions": [
+                                                                                {
+                                                                                  "kind": "union",
+                                                                                  "unionId": "u19",
+                                                                                  "line": 44,
+                                                                                  "children": [
+                                                                                    {
+                                                                                      "kind": "person",
+                                                                                      "personId": "rhaenys_queen_who_never_was",
+                                                                                      "line": 45,
+                                                                                      "incomingRelationKind": "biological",
+                                                                                      "unions": [
+                                                                                        {
+                                                                                          "kind": "union",
+                                                                                          "unionId": "u20",
+                                                                                          "line": 46,
+                                                                                          "children": [
+                                                                                            {
+                                                                                              "kind": "person",
+                                                                                              "personId": "laena_velaryon",
+                                                                                              "line": 47,
+                                                                                              "incomingRelationKind": "biological",
+                                                                                              "unions": [
+                                                                                                {
+                                                                                                  "kind": "union",
+                                                                                                  "unionId": "u21",
+                                                                                                  "line": 48,
+                                                                                                  "children": [
+                                                                                                    {
+                                                                                                      "kind": "person",
+                                                                                                      "personId": "baela",
+                                                                                                      "line": 49,
+                                                                                                      "incomingRelationKind": "biological",
+                                                                                                      "unions": []
+                                                                                                    },
+                                                                                                    {
+                                                                                                      "kind": "person",
+                                                                                                      "personId": "rhaena_daughter_daemon",
+                                                                                                      "line": 50,
+                                                                                                      "incomingRelationKind": "biological",
+                                                                                                      "unions": []
+                                                                                                    }
+                                                                                                  ]
+                                                                                                }
+                                                                                              ]
+                                                                                            },
+                                                                                            {
+                                                                                              "kind": "person",
+                                                                                              "personId": "laenor_velaryon",
+                                                                                              "line": 51,
+                                                                                              "incomingRelationKind": "biological",
+                                                                                              "unions": [
+                                                                                                {
+                                                                                                  "kind": "union",
+                                                                                                  "unionId": "u22",
+                                                                                                  "line": 52,
+                                                                                                  "children": [
+                                                                                                    {
+                                                                                                      "kind": "person",
+                                                                                                      "personId": "jacaerys",
+                                                                                                      "line": 53,
+                                                                                                      "incomingRelationKind": "biological",
+                                                                                                      "unions": []
+                                                                                                    },
+                                                                                                    {
+                                                                                                      "kind": "person",
+                                                                                                      "personId": "lucerys",
+                                                                                                      "line": 54,
+                                                                                                      "incomingRelationKind": "biological",
+                                                                                                      "unions": []
+                                                                                                    },
+                                                                                                    {
+                                                                                                      "kind": "person",
+                                                                                                      "personId": "joffrey_velaryon",
+                                                                                                      "line": 55,
+                                                                                                      "incomingRelationKind": "biological",
+                                                                                                      "unions": []
+                                                                                                    }
+                                                                                                  ]
+                                                                                                }
+                                                                                              ]
+                                                                                            }
+                                                                                          ]
+                                                                                        }
+                                                                                      ]
+                                                                                    }
+                                                                                  ]
+                                                                                }
+                                                                              ]
+                                                                            },
+                                                                            {
+                                                                              "kind": "person",
+                                                                              "personId": "baelon_son_jaehaerys",
+                                                                              "line": 56,
+                                                                              "incomingRelationKind": "biological",
+                                                                              "unions": [
+                                                                                {
+                                                                                  "kind": "union",
+                                                                                  "unionId": "u23",
+                                                                                  "line": 57,
+                                                                                  "children": [
+                                                                                    {
+                                                                                      "kind": "person",
+                                                                                      "personId": "viserys1",
+                                                                                      "line": 58,
+                                                                                      "incomingRelationKind": "biological",
+                                                                                      "unions": [
+                                                                                        {
+                                                                                          "kind": "union",
+                                                                                          "unionId": "u24",
+                                                                                          "line": 59,
+                                                                                          "children": [
+                                                                                            {
+                                                                                              "kind": "person",
+                                                                                              "personId": "rhaenyra",
+                                                                                              "line": 60,
+                                                                                              "incomingRelationKind": "biological",
+                                                                                              "unions": [
+                                                                                                {
+                                                                                                  "kind": "union",
+                                                                                                  "unionId": "u25",
+                                                                                                  "line": 61,
+                                                                                                  "children": [
+                                                                                                    {
+                                                                                                      "kind": "person",
+                                                                                                      "personId": "jacaerys",
+                                                                                                      "line": 62,
+                                                                                                      "incomingRelationKind": "biological",
+                                                                                                      "unions": []
+                                                                                                    },
+                                                                                                    {
+                                                                                                      "kind": "person",
+                                                                                                      "personId": "lucerys",
+                                                                                                      "line": 63,
+                                                                                                      "incomingRelationKind": "biological",
+                                                                                                      "unions": []
+                                                                                                    },
+                                                                                                    {
+                                                                                                      "kind": "person",
+                                                                                                      "personId": "joffrey_velaryon",
+                                                                                                      "line": 64,
+                                                                                                      "incomingRelationKind": "biological",
+                                                                                                      "unions": []
+                                                                                                    }
+                                                                                                  ]
+                                                                                                },
+                                                                                                {
+                                                                                                  "kind": "union",
+                                                                                                  "unionId": "u26",
+                                                                                                  "line": 65,
+                                                                                                  "children": [
+                                                                                                    {
+                                                                                                      "kind": "person",
+                                                                                                      "personId": "visenya_daughter_rhaenyra",
+                                                                                                      "line": 66,
+                                                                                                      "incomingRelationKind": "biological",
+                                                                                                      "unions": []
+                                                                                                    },
+                                                                                                    {
+                                                                                                      "kind": "person",
+                                                                                                      "personId": "aegon3",
+                                                                                                      "line": 67,
+                                                                                                      "incomingRelationKind": "biological",
+                                                                                                      "unions": []
+                                                                                                    },
+                                                                                                    {
+                                                                                                      "kind": "person",
+                                                                                                      "personId": "viserys2",
+                                                                                                      "line": 68,
+                                                                                                      "incomingRelationKind": "biological",
+                                                                                                      "unions": []
+                                                                                                    }
+                                                                                                  ]
+                                                                                                }
+                                                                                              ]
+                                                                                            }
+                                                                                          ]
+                                                                                        },
+                                                                                        {
+                                                                                          "kind": "union",
+                                                                                          "unionId": "u27",
+                                                                                          "line": 69,
+                                                                                          "children": [
+                                                                                            {
+                                                                                              "kind": "person",
+                                                                                              "personId": "aegon2",
+                                                                                              "line": 70,
+                                                                                              "incomingRelationKind": "biological",
+                                                                                              "unions": [
+                                                                                                {
+                                                                                                  "kind": "union",
+                                                                                                  "unionId": "u28",
+                                                                                                  "line": 71,
+                                                                                                  "children": [
+                                                                                                    {
+                                                                                                      "kind": "person",
+                                                                                                      "personId": "jaehaerys_son_aegon2",
+                                                                                                      "line": 72,
+                                                                                                      "incomingRelationKind": "biological",
+                                                                                                      "unions": []
+                                                                                                    },
+                                                                                                    {
+                                                                                                      "kind": "person",
+                                                                                                      "personId": "jaehaera",
+                                                                                                      "line": 73,
+                                                                                                      "incomingRelationKind": "biological",
+                                                                                                      "unions": []
+                                                                                                    },
+                                                                                                    {
+                                                                                                      "kind": "person",
+                                                                                                      "personId": "maelor",
+                                                                                                      "line": 74,
+                                                                                                      "incomingRelationKind": "biological",
+                                                                                                      "unions": []
+                                                                                                    }
+                                                                                                  ]
+                                                                                                }
+                                                                                              ]
+                                                                                            },
+                                                                                            {
+                                                                                              "kind": "person",
+                                                                                              "personId": "helaena",
+                                                                                              "line": 75,
+                                                                                              "incomingRelationKind": "biological",
+                                                                                              "unions": []
+                                                                                            },
+                                                                                            {
+                                                                                              "kind": "person",
+                                                                                              "personId": "aemond",
+                                                                                              "line": 76,
+                                                                                              "incomingRelationKind": "biological",
+                                                                                              "unions": []
+                                                                                            },
+                                                                                            {
+                                                                                              "kind": "person",
+                                                                                              "personId": "daeron_daring",
+                                                                                              "line": 77,
+                                                                                              "incomingRelationKind": "biological",
+                                                                                              "unions": []
+                                                                                            }
+                                                                                          ]
+                                                                                        }
+                                                                                      ]
+                                                                                    },
+                                                                                    {
+                                                                                      "kind": "person",
+                                                                                      "personId": "daemon",
+                                                                                      "line": 78,
+                                                                                      "incomingRelationKind": "biological",
+                                                                                      "unions": [
+                                                                                        {
+                                                                                          "kind": "union",
+                                                                                          "unionId": "u29",
+                                                                                          "line": 79,
+                                                                                          "children": []
+                                                                                        },
+                                                                                        {
+                                                                                          "kind": "union",
+                                                                                          "unionId": "u30",
+                                                                                          "line": 80,
+                                                                                          "children": [
+                                                                                            {
+                                                                                              "kind": "person",
+                                                                                              "personId": "baela",
+                                                                                              "line": 81,
+                                                                                              "incomingRelationKind": "biological",
+                                                                                              "unions": []
+                                                                                            },
+                                                                                            {
+                                                                                              "kind": "person",
+                                                                                              "personId": "rhaena_daughter_daemon",
+                                                                                              "line": 82,
+                                                                                              "incomingRelationKind": "biological",
+                                                                                              "unions": []
+                                                                                            }
+                                                                                          ]
+                                                                                        },
+                                                                                        {
+                                                                                          "kind": "union",
+                                                                                          "unionId": "u31",
+                                                                                          "line": 83,
+                                                                                          "children": [
+                                                                                            {
+                                                                                              "kind": "person",
+                                                                                              "personId": "visenya_daughter_rhaenyra",
+                                                                                              "line": 84,
+                                                                                              "incomingRelationKind": "biological",
+                                                                                              "unions": []
+                                                                                            },
+                                                                                            {
+                                                                                              "kind": "person",
+                                                                                              "personId": "aegon3",
+                                                                                              "line": 85,
+                                                                                              "incomingRelationKind": "biological",
+                                                                                              "unions": []
+                                                                                            },
+                                                                                            {
+                                                                                              "kind": "person",
+                                                                                              "personId": "viserys2",
+                                                                                              "line": 86,
+                                                                                              "incomingRelationKind": "biological",
+                                                                                              "unions": []
+                                                                                            }
+                                                                                          ]
+                                                                                        }
+                                                                                      ]
+                                                                                    },
+                                                                                    {
+                                                                                      "kind": "person",
+                                                                                      "personId": "aegon_son_baelon",
+                                                                                      "line": 87,
+                                                                                      "incomingRelationKind": "biological",
+                                                                                      "unions": []
+                                                                                    }
+                                                                                  ]
+                                                                                }
+                                                                              ]
+                                                                            },
+                                                                            {
+                                                                              "kind": "person",
+                                                                              "personId": "alyssa_targaryen",
+                                                                              "line": 88,
+                                                                              "incomingRelationKind": "biological",
+                                                                              "unions": []
+                                                                            },
+                                                                            {
+                                                                              "kind": "person",
+                                                                              "personId": "maegelle",
+                                                                              "line": 89,
+                                                                              "incomingRelationKind": "biological",
+                                                                              "unions": []
+                                                                            },
+                                                                            {
+                                                                              "kind": "person",
+                                                                              "personId": "vaegon",
+                                                                              "line": 90,
+                                                                              "incomingRelationKind": "biological",
+                                                                              "unions": []
+                                                                            },
+                                                                            {
+                                                                              "kind": "person",
+                                                                              "personId": "daella",
+                                                                              "line": 91,
+                                                                              "incomingRelationKind": "biological",
+                                                                              "unions": []
+                                                                            },
+                                                                            {
+                                                                              "kind": "person",
+                                                                              "personId": "saera",
+                                                                              "line": 92,
+                                                                              "incomingRelationKind": "biological",
+                                                                              "unions": []
+                                                                            },
+                                                                            {
+                                                                              "kind": "person",
+                                                                              "personId": "viserra",
+                                                                              "line": 93,
+                                                                              "incomingRelationKind": "biological",
+                                                                              "unions": []
+                                                                            },
+                                                                            {
+                                                                              "kind": "person",
+                                                                              "personId": "gaemon_son_jaehaerys",
+                                                                              "line": 94,
+                                                                              "incomingRelationKind": "biological",
+                                                                              "unions": []
+                                                                            },
+                                                                            {
+                                                                              "kind": "person",
+                                                                              "personId": "valerion",
+                                                                              "line": 95,
+                                                                              "incomingRelationKind": "biological",
+                                                                              "unions": []
+                                                                            },
+                                                                            {
+                                                                              "kind": "person",
+                                                                              "personId": "gael",
+                                                                              "line": 96,
+                                                                              "incomingRelationKind": "biological",
+                                                                              "unions": []
+                                                                            }
+                                                                          ]
+                                                                        }
+                                                                      ]
+                                                                    },
+                                                                    {
+                                                                      "kind": "person",
+                                                                      "personId": "alysanne",
+                                                                      "line": 97,
+                                                                      "incomingRelationKind": "biological",
+                                                                      "unions": []
+                                                                    }
+                                                                  ]
+                                                                }
+                                                              ]
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "person",
+      "personId": "aegon3",
+      "line": 99,
+      "incomingRelationKind": "biological",
+      "unions": [
+        {
+          "kind": "union",
+          "unionId": "u32",
+          "line": 100,
+          "children": []
+        },
+        {
+          "kind": "union",
+          "unionId": "u33",
+          "line": 101,
+          "children": [
+            {
+              "kind": "person",
+              "personId": "daeron1",
+              "line": 102,
+              "incomingRelationKind": "biological",
+              "unions": []
+            },
+            {
+              "kind": "person",
+              "personId": "baelor1",
+              "line": 103,
+              "incomingRelationKind": "biological",
+              "unions": [
+                {
+                  "kind": "union",
+                  "unionId": "u34",
+                  "line": 104,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "kind": "person",
+              "personId": "daena",
+              "line": 105,
+              "incomingRelationKind": "biological",
+              "unions": [
+                {
+                  "kind": "union",
+                  "unionId": "u35",
+                  "line": 106,
+                  "children": [
+                    {
+                      "kind": "person",
+                      "personId": "daemon_blackfyre",
+                      "line": 107,
+                      "incomingRelationKind": "biological",
+                      "unions": [
+                        {
+                          "kind": "union",
+                          "unionId": "u36",
+                          "line": 108,
+                          "children": [
+                            {
+                              "kind": "person",
+                              "personId": "aegon_blackfyre",
+                              "line": 109,
+                              "incomingRelationKind": "biological",
+                              "unions": []
+                            },
+                            {
+                              "kind": "person",
+                              "personId": "aemon_blackfyre",
+                              "line": 110,
+                              "incomingRelationKind": "biological",
+                              "unions": []
+                            },
+                            {
+                              "kind": "person",
+                              "personId": "haegon_blackfyre",
+                              "line": 111,
+                              "incomingRelationKind": "biological",
+                              "unions": []
+                            },
+                            {
+                              "kind": "person",
+                              "personId": "daemon2_blackfyre",
+                              "line": 112,
+                              "incomingRelationKind": "biological",
+                              "unions": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "person",
+              "personId": "rhaena_daughter_aegon3",
+              "line": 113,
+              "incomingRelationKind": "biological",
+              "unions": []
+            },
+            {
+              "kind": "person",
+              "personId": "elaena_daughter_aegon3",
+              "line": 114,
+              "incomingRelationKind": "biological",
+              "unions": [
+                {
+                  "kind": "union",
+                  "unionId": "u37",
+                  "line": 115,
+                  "children": []
+                },
+                {
+                  "kind": "union",
+                  "unionId": "u38",
+                  "line": 116,
+                  "children": [
+                    {
+                      "kind": "person",
+                      "personId": "robin_penrose",
+                      "line": 117,
+                      "incomingRelationKind": "biological",
+                      "unions": []
+                    }
+                  ]
+                },
+                {
+                  "kind": "union",
+                  "unionId": "u39",
+                  "line": 118,
+                  "children": [
+                    {
+                      "kind": "person",
+                      "personId": "jeyne_manwoody",
+                      "line": 119,
+                      "incomingRelationKind": "biological",
+                      "unions": []
+                    },
+                    {
+                      "kind": "person",
+                      "personId": "denys_manwoody",
+                      "line": 120,
+                      "incomingRelationKind": "biological",
+                      "unions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "person",
+      "personId": "viserys2",
+      "line": 122,
+      "incomingRelationKind": "biological",
+      "unions": [
+        {
+          "kind": "union",
+          "unionId": "u40",
+          "line": 123,
+          "children": [
+            {
+              "kind": "person",
+              "personId": "aegon4",
+              "line": 124,
+              "incomingRelationKind": "biological",
+              "unions": [
+                {
+                  "kind": "union",
+                  "unionId": "u41",
+                  "line": 125,
+                  "children": [
+                    {
+                      "kind": "person",
+                      "personId": "daeron2",
+                      "line": 126,
+                      "incomingRelationKind": "biological",
+                      "unions": [
+                        {
+                          "kind": "union",
+                          "unionId": "u42",
+                          "line": 127,
+                          "children": [
+                            {
+                              "kind": "person",
+                              "personId": "baelor_breakspear",
+                              "line": 128,
+                              "incomingRelationKind": "biological",
+                              "unions": [
+                                {
+                                  "kind": "union",
+                                  "unionId": "u43",
+                                  "line": 129,
+                                  "children": [
+                                    {
+                                      "kind": "person",
+                                      "personId": "valarr",
+                                      "line": 130,
+                                      "incomingRelationKind": "biological",
+                                      "unions": []
+                                    },
+                                    {
+                                      "kind": "person",
+                                      "personId": "matarys",
+                                      "line": 131,
+                                      "incomingRelationKind": "biological",
+                                      "unions": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "person",
+                              "personId": "aerys1",
+                              "line": 132,
+                              "incomingRelationKind": "biological",
+                              "unions": [
+                                {
+                                  "kind": "union",
+                                  "unionId": "u44",
+                                  "line": 133,
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "person",
+                              "personId": "rhaegel",
+                              "line": 134,
+                              "incomingRelationKind": "biological",
+                              "unions": [
+                                {
+                                  "kind": "union",
+                                  "unionId": "u45",
+                                  "line": 135,
+                                  "children": [
+                                    {
+                                      "kind": "person",
+                                      "personId": "aelor",
+                                      "line": 136,
+                                      "incomingRelationKind": "biological",
+                                      "unions": []
+                                    },
+                                    {
+                                      "kind": "person",
+                                      "personId": "aelora",
+                                      "line": 137,
+                                      "incomingRelationKind": "biological",
+                                      "unions": []
+                                    },
+                                    {
+                                      "kind": "person",
+                                      "personId": "daenora",
+                                      "line": 138,
+                                      "incomingRelationKind": "biological",
+                                      "unions": [
+                                        {
+                                          "kind": "union",
+                                          "unionId": "u46",
+                                          "line": 139,
+                                          "children": [
+                                            {
+                                              "kind": "person",
+                                              "personId": "maegor_son_aerion",
+                                              "line": 140,
+                                              "incomingRelationKind": "biological",
+                                              "unions": []
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "person",
+                              "personId": "maekar1",
+                              "line": 141,
+                              "incomingRelationKind": "biological",
+                              "unions": [
+                                {
+                                  "kind": "union",
+                                  "unionId": "u47",
+                                  "line": 142,
+                                  "children": [
+                                    {
+                                      "kind": "person",
+                                      "personId": "daeron_son_maekar",
+                                      "line": 143,
+                                      "incomingRelationKind": "biological",
+                                      "unions": []
+                                    },
+                                    {
+                                      "kind": "person",
+                                      "personId": "aerion_brightflame",
+                                      "line": 144,
+                                      "incomingRelationKind": "biological",
+                                      "unions": [
+                                        {
+                                          "kind": "union",
+                                          "unionId": "u48",
+                                          "line": 145,
+                                          "children": [
+                                            {
+                                              "kind": "person",
+                                              "personId": "maegor_son_aerion",
+                                              "line": 146,
+                                              "incomingRelationKind": "biological",
+                                              "unions": []
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "kind": "person",
+                                      "personId": "aemon_maester",
+                                      "line": 147,
+                                      "incomingRelationKind": "biological",
+                                      "unions": []
+                                    },
+                                    {
+                                      "kind": "person",
+                                      "personId": "aegon5",
+                                      "line": 148,
+                                      "incomingRelationKind": "biological",
+                                      "unions": [
+                                        {
+                                          "kind": "union",
+                                          "unionId": "u49",
+                                          "line": 149,
+                                          "children": [
+                                            {
+                                              "kind": "person",
+                                              "personId": "duncan_small",
+                                              "line": 150,
+                                              "incomingRelationKind": "biological",
+                                              "unions": [
+                                                {
+                                                  "kind": "union",
+                                                  "unionId": "u50",
+                                                  "line": 151,
+                                                  "children": []
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "kind": "person",
+                                              "personId": "jaehaerys2",
+                                              "line": 152,
+                                              "incomingRelationKind": "biological",
+                                              "unions": [
+                                                {
+                                                  "kind": "union",
+                                                  "unionId": "u51",
+                                                  "line": 153,
+                                                  "children": [
+                                                    {
+                                                      "kind": "person",
+                                                      "personId": "aerys2",
+                                                      "line": 154,
+                                                      "incomingRelationKind": "biological",
+                                                      "unions": [
+                                                        {
+                                                          "kind": "union",
+                                                          "unionId": "u52",
+                                                          "line": 155,
+                                                          "children": [
+                                                            {
+                                                              "kind": "person",
+                                                              "personId": "rhaegar",
+                                                              "line": 156,
+                                                              "incomingRelationKind": "biological",
+                                                              "unions": [
+                                                                {
+                                                                  "kind": "union",
+                                                                  "unionId": "u53",
+                                                                  "line": 157,
+                                                                  "children": [
+                                                                    {
+                                                                      "kind": "person",
+                                                                      "personId": "rhaenys_daughter_rhaegar",
+                                                                      "line": 158,
+                                                                      "incomingRelationKind": "biological",
+                                                                      "unions": []
+                                                                    },
+                                                                    {
+                                                                      "kind": "person",
+                                                                      "personId": "aegon_son_rhaegar",
+                                                                      "line": 159,
+                                                                      "incomingRelationKind": "biological",
+                                                                      "unions": []
+                                                                    }
+                                                                  ]
+                                                                },
+                                                                {
+                                                                  "kind": "union",
+                                                                  "unionId": "u54",
+                                                                  "line": 160,
+                                                                  "children": [
+                                                                    {
+                                                                      "kind": "person",
+                                                                      "personId": "jon_snow",
+                                                                      "line": 161,
+                                                                      "incomingRelationKind": "biological",
+                                                                      "unions": []
+                                                                    }
+                                                                  ]
+                                                                }
+                                                              ]
+                                                            },
+                                                            {
+                                                              "kind": "person",
+                                                              "personId": "shaena",
+                                                              "line": 162,
+                                                              "incomingRelationKind": "biological",
+                                                              "unions": []
+                                                            },
+                                                            {
+                                                              "kind": "person",
+                                                              "personId": "daeron_son_aerys2",
+                                                              "line": 163,
+                                                              "incomingRelationKind": "biological",
+                                                              "unions": []
+                                                            },
+                                                            {
+                                                              "kind": "person",
+                                                              "personId": "aegon_son_aerys2",
+                                                              "line": 164,
+                                                              "incomingRelationKind": "biological",
+                                                              "unions": []
+                                                            },
+                                                            {
+                                                              "kind": "person",
+                                                              "personId": "jaehaerys_son_aerys2",
+                                                              "line": 165,
+                                                              "incomingRelationKind": "biological",
+                                                              "unions": []
+                                                            },
+                                                            {
+                                                              "kind": "person",
+                                                              "personId": "viserys3",
+                                                              "line": 166,
+                                                              "incomingRelationKind": "biological",
+                                                              "unions": []
+                                                            },
+                                                            {
+                                                              "kind": "person",
+                                                              "personId": "daenerys_stormborn",
+                                                              "line": 167,
+                                                              "incomingRelationKind": "biological",
+                                                              "unions": [
+                                                                {
+                                                                  "kind": "union",
+                                                                  "unionId": "u55",
+                                                                  "line": 168,
+                                                                  "children": [
+                                                                    {
+                                                                      "kind": "person",
+                                                                      "personId": "rhaego",
+                                                                      "line": 169,
+                                                                      "incomingRelationKind": "biological",
+                                                                      "unions": []
+                                                                    }
+                                                                  ]
+                                                                }
+                                                              ]
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "kind": "person",
+                                              "personId": "shaera",
+                                              "line": 170,
+                                              "incomingRelationKind": "biological",
+                                              "unions": []
+                                            },
+                                            {
+                                              "kind": "person",
+                                              "personId": "daeron_son_aegon5",
+                                              "line": 171,
+                                              "incomingRelationKind": "biological",
+                                              "unions": []
+                                            },
+                                            {
+                                              "kind": "person",
+                                              "personId": "rhaelle",
+                                              "line": 172,
+                                              "incomingRelationKind": "biological",
+                                              "unions": [
+                                                {
+                                                  "kind": "union",
+                                                  "unionId": "u56",
+                                                  "line": 173,
+                                                  "children": [
+                                                    {
+                                                      "kind": "person",
+                                                      "personId": "steffon_baratheon",
+                                                      "line": 174,
+                                                      "incomingRelationKind": "biological",
+                                                      "unions": [
+                                                        {
+                                                          "kind": "union",
+                                                          "unionId": "u57",
+                                                          "line": 175,
+                                                          "children": [
+                                                            {
+                                                              "kind": "person",
+                                                              "personId": "robert_baratheon",
+                                                              "line": 176,
+                                                              "incomingRelationKind": "biological",
+                                                              "unions": []
+                                                            },
+                                                            {
+                                                              "kind": "person",
+                                                              "personId": "stannis_baratheon",
+                                                              "line": 177,
+                                                              "incomingRelationKind": "biological",
+                                                              "unions": []
+                                                            },
+                                                            {
+                                                              "kind": "person",
+                                                              "personId": "renly_baratheon",
+                                                              "line": 178,
+                                                              "incomingRelationKind": "biological",
+                                                              "unions": []
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "kind": "person",
+                                      "personId": "daella_daughter_maekar",
+                                      "line": 179,
+                                      "incomingRelationKind": "biological",
+                                      "unions": []
+                                    },
+                                    {
+                                      "kind": "person",
+                                      "personId": "rhae_daughter_maekar",
+                                      "line": 180,
+                                      "incomingRelationKind": "biological",
+                                      "unions": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "person",
+                      "personId": "daenerys_daughter_aegon4",
+                      "line": 181,
+                      "incomingRelationKind": "biological",
+                      "unions": [
+                        {
+                          "kind": "union",
+                          "unionId": "u58",
+                          "line": 182,
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "union",
+                  "unionId": "u59",
+                  "line": 183,
+                  "children": [
+                    {
+                      "kind": "person",
+                      "personId": "mya_rivers",
+                      "line": 184,
+                      "incomingRelationKind": "biological",
+                      "unions": []
+                    },
+                    {
+                      "kind": "person",
+                      "personId": "gwenys_rivers",
+                      "line": 185,
+                      "incomingRelationKind": "biological",
+                      "unions": []
+                    },
+                    {
+                      "kind": "person",
+                      "personId": "brynden_rivers",
+                      "line": 186,
+                      "incomingRelationKind": "biological",
+                      "unions": []
+                    }
+                  ]
+                },
+                {
+                  "kind": "union",
+                  "unionId": "u60",
+                  "line": 187,
+                  "children": [
+                    {
+                      "kind": "person",
+                      "personId": "aegor_rivers",
+                      "line": 188,
+                      "incomingRelationKind": "biological",
+                      "unions": []
+                    }
+                  ]
+                },
+                {
+                  "kind": "union",
+                  "unionId": "u61",
+                  "line": 189,
+                  "children": [
+                    {
+                      "kind": "person",
+                      "personId": "shiera_seastar",
+                      "line": 190,
+                      "incomingRelationKind": "biological",
+                      "unions": []
+                    }
+                  ]
+                },
+                {
+                  "kind": "union",
+                  "unionId": "u62",
+                  "line": 191,
+                  "children": [
+                    {
+                      "kind": "person",
+                      "personId": "daemon_blackfyre",
+                      "line": 192,
+                      "incomingRelationKind": "biological",
+                      "unions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "person",
+              "personId": "aemon_dragonknight",
+              "line": 193,
+              "incomingRelationKind": "biological",
+              "unions": []
+            },
+            {
+              "kind": "person",
+              "personId": "naerys",
+              "line": 194,
+              "incomingRelationKind": "biological",
+              "unions": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

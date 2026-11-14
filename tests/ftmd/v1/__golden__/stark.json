@@ -1,0 +1,1716 @@
+{
+  "version": 1,
+  "title": "House Stark",
+  "persons": [
+    {
+      "id": "brandon_builder",
+      "explicitId": "brandon_builder",
+      "displayName": "Brandon Stark",
+      "name": "Brandon",
+      "surname": "Stark",
+      "birthDate": "Age of Heroes",
+      "nickname": "Bran the Builder",
+      "tags": [
+        "m:legend"
+      ],
+      "raw": "Brandon Stark @brandon_builder \"Bran the Builder\" [m:legend] (Age of Heroes)"
+    },
+    {
+      "id": "brandon_builder_consort",
+      "explicitId": "brandon_builder_consort",
+      "displayName": "Unknown Consort",
+      "name": "Unknown",
+      "surname": "Consort",
+      "tags": [],
+      "raw": "Unknown Consort @brandon_builder_consort"
+    },
+    {
+      "id": "stark_kings_winter",
+      "explicitId": "stark_kings_winter",
+      "displayName": "Stark Kings of Winter",
+      "name": "Stark Kings of",
+      "surname": "Winter",
+      "info": "Ancient Stark line, many generations omitted",
+      "tags": [
+        "m:line"
+      ],
+      "raw": "Stark Kings of Winter @stark_kings_winter [m:line] {Ancient Stark line, many generations omitted}"
+    },
+    {
+      "id": "theon_stark",
+      "explicitId": "theon_stark",
+      "displayName": "Theon Stark",
+      "name": "Theon",
+      "surname": "Stark",
+      "birthDate": "?-?",
+      "nickname": "The Hungry Wolf",
+      "tags": [
+        "v"
+      ],
+      "raw": "Theon Stark @theon_stark \"The Hungry Wolf\" [v] (?-?)"
+    },
+    {
+      "id": "brandon_shipwright",
+      "explicitId": "brandon_shipwright",
+      "displayName": "Brandon Stark",
+      "name": "Brandon",
+      "surname": "Stark",
+      "birthDate": "?-?",
+      "nickname": "The Shipwright",
+      "tags": [],
+      "raw": "Brandon Stark @brandon_shipwright \"The Shipwright\" (?-?)"
+    },
+    {
+      "id": "shipwright_consort",
+      "explicitId": "shipwright_consort",
+      "displayName": "Unknown Consort",
+      "name": "Unknown",
+      "surname": "Consort",
+      "tags": [],
+      "raw": "Unknown Consort @shipwright_consort"
+    },
+    {
+      "id": "brandon_sailor",
+      "explicitId": "brandon_sailor",
+      "displayName": "Brandon Stark",
+      "name": "Brandon",
+      "surname": "Stark",
+      "birthDate": "?-?",
+      "nickname": "The Burner",
+      "tags": [],
+      "raw": "Brandon Stark @brandon_sailor \"The Burner\" (?-?)"
+    },
+    {
+      "id": "torrhen_stark",
+      "explicitId": "torrhen_stark",
+      "displayName": "Torrhen Stark",
+      "name": "Torrhen",
+      "surname": "Stark",
+      "birthDate": "?-?",
+      "nickname": "The King Who Knelt",
+      "tags": [
+        "v"
+      ],
+      "raw": "Torrhen Stark @torrhen_stark \"The King Who Knelt\" [v] (?-?)"
+    },
+    {
+      "id": "torrhen_queen",
+      "explicitId": "torrhen_queen",
+      "displayName": "Unknown Queen",
+      "name": "Unknown",
+      "surname": "Queen",
+      "tags": [],
+      "raw": "Unknown Queen @torrhen_queen"
+    },
+    {
+      "id": "stark_lords_winterfell",
+      "explicitId": "stark_lords_winterfell",
+      "displayName": "Stark Lords of Winterfell",
+      "name": "Stark Lords of",
+      "surname": "Winterfell",
+      "info": "Post-conquest Stark line",
+      "tags": [
+        "m:line"
+      ],
+      "raw": "Stark Lords of Winterfell @stark_lords_winterfell [m:line] {Post-conquest Stark line}"
+    },
+    {
+      "id": "cregan_stark",
+      "explicitId": "cregan_stark",
+      "displayName": "Cregan Stark",
+      "name": "Cregan",
+      "surname": "Stark",
+      "birthDate": "108-?",
+      "nickname": "The Old Man of the North",
+      "tags": [
+        "v"
+      ],
+      "raw": "Cregan Stark @cregan_stark \"The Old Man of the North\" [v] (108-?)"
+    },
+    {
+      "id": "arra_norrey",
+      "explicitId": "arra_norrey",
+      "displayName": "Arra Norrey",
+      "name": "Arra",
+      "surname": "Norrey",
+      "tags": [],
+      "raw": "Arra Norrey @arra_norrey"
+    },
+    {
+      "id": "rickon_son_cregan",
+      "explicitId": "rickon_son_cregan",
+      "displayName": "Rickon Stark",
+      "name": "Rickon",
+      "surname": "Stark",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Rickon Stark @rickon_son_cregan (?-?)"
+    },
+    {
+      "id": "jeyne_manderly",
+      "explicitId": "jeyne_manderly",
+      "displayName": "Jeyne Manderly",
+      "name": "Jeyne",
+      "surname": "Manderly",
+      "tags": [],
+      "raw": "Jeyne Manderly @jeyne_manderly"
+    },
+    {
+      "id": "sansa_daughter_rickon",
+      "explicitId": "sansa_daughter_rickon",
+      "displayName": "Sansa Stark",
+      "name": "Sansa",
+      "surname": "Stark",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Sansa Stark @sansa_daughter_rickon (?-?)"
+    },
+    {
+      "id": "serena_stark",
+      "explicitId": "serena_stark",
+      "displayName": "Serena Stark",
+      "name": "Serena",
+      "surname": "Stark",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Serena Stark @serena_stark (?-?)"
+    },
+    {
+      "id": "jonnel_stark",
+      "explicitId": "jonnel_stark",
+      "displayName": "Jonnel Stark",
+      "name": "Jonnel",
+      "surname": "Stark",
+      "birthDate": "?-?",
+      "nickname": "One-Eye",
+      "tags": [
+        "v"
+      ],
+      "raw": "Jonnel Stark @jonnel_stark \"One-Eye\" [v] (?-?)"
+    },
+    {
+      "id": "edric_stark",
+      "explicitId": "edric_stark",
+      "displayName": "Edric Stark",
+      "name": "Edric",
+      "surname": "Stark",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Edric Stark @edric_stark (?-?)"
+    },
+    {
+      "id": "barthogan_stark",
+      "explicitId": "barthogan_stark",
+      "displayName": "Barthogan Stark",
+      "name": "Barthogan",
+      "surname": "Stark",
+      "birthDate": "?-?",
+      "nickname": "Barth Blacksword",
+      "tags": [
+        "v"
+      ],
+      "raw": "Barthogan Stark @barthogan_stark \"Barth Blacksword\" [v] (?-?)"
+    },
+    {
+      "id": "brandon_son_rickon",
+      "explicitId": "brandon_son_rickon",
+      "displayName": "Brandon Stark",
+      "name": "Brandon",
+      "surname": "Stark",
+      "birthDate": "?-?",
+      "tags": [
+        "v"
+      ],
+      "raw": "Brandon Stark @brandon_son_rickon [v] (?-?)"
+    },
+    {
+      "id": "alysanne_blackwood",
+      "explicitId": "alysanne_blackwood",
+      "displayName": "Alysanne Blackwood",
+      "name": "Alysanne",
+      "surname": "Blackwood",
+      "nickname": "Black Aly",
+      "tags": [],
+      "raw": "Alysanne Blackwood @alysanne_blackwood \"Black Aly\""
+    },
+    {
+      "id": "sarra_stark",
+      "explicitId": "sarra_stark",
+      "displayName": "Sarra Stark",
+      "name": "Sarra",
+      "surname": "Stark",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Sarra Stark @sarra_stark (?-?)"
+    },
+    {
+      "id": "alys_stark",
+      "explicitId": "alys_stark",
+      "displayName": "Alys Stark",
+      "name": "Alys",
+      "surname": "Stark",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Alys Stark @alys_stark (?-?)"
+    },
+    {
+      "id": "raya_stark",
+      "explicitId": "raya_stark",
+      "displayName": "Raya Stark",
+      "name": "Raya",
+      "surname": "Stark",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Raya Stark @raya_stark (?-?)"
+    },
+    {
+      "id": "mariah_stark",
+      "explicitId": "mariah_stark",
+      "displayName": "Mariah Stark",
+      "name": "Mariah",
+      "surname": "Stark",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Mariah Stark @mariah_stark (?-?)"
+    },
+    {
+      "id": "lynara_stark",
+      "explicitId": "lynara_stark",
+      "displayName": "Lynara Stark",
+      "name": "Lynara",
+      "surname": "Stark",
+      "tags": [],
+      "raw": "Lynara Stark @lynara_stark"
+    },
+    {
+      "id": "artos_stark",
+      "explicitId": "artos_stark",
+      "displayName": "Artos Stark",
+      "name": "Artos",
+      "surname": "Stark",
+      "birthDate": "?-?",
+      "nickname": "The Implacable",
+      "tags": [],
+      "raw": "Artos Stark @artos_stark \"The Implacable\" (?-?)"
+    },
+    {
+      "id": "lysara_karstark",
+      "explicitId": "lysara_karstark",
+      "displayName": "Lysara Karstark",
+      "name": "Lysara",
+      "surname": "Karstark",
+      "tags": [],
+      "raw": "Lysara Karstark @lysara_karstark"
+    },
+    {
+      "id": "brandon_son_artos",
+      "explicitId": "brandon_son_artos",
+      "displayName": "Brandon Stark",
+      "name": "Brandon",
+      "surname": "Stark",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Brandon Stark @brandon_son_artos (?-?)"
+    },
+    {
+      "id": "benjen_son_artos",
+      "explicitId": "benjen_son_artos",
+      "displayName": "Benjen Stark",
+      "name": "Benjen",
+      "surname": "Stark",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Benjen Stark @benjen_son_artos (?-?)"
+    },
+    {
+      "id": "beron_stark",
+      "explicitId": "beron_stark",
+      "displayName": "Beron Stark",
+      "name": "Beron",
+      "surname": "Stark",
+      "birthDate": "?-?",
+      "tags": [
+        "v"
+      ],
+      "raw": "Beron Stark @beron_stark [v] (?-?)"
+    },
+    {
+      "id": "lorra_royce",
+      "explicitId": "lorra_royce",
+      "displayName": "Lorra Royce",
+      "name": "Lorra",
+      "surname": "Royce",
+      "tags": [],
+      "raw": "Lorra Royce @lorra_royce"
+    },
+    {
+      "id": "donnor_stark",
+      "explicitId": "donnor_stark",
+      "displayName": "Donnor Stark",
+      "name": "Donnor",
+      "surname": "Stark",
+      "birthDate": "?-?",
+      "tags": [
+        "v"
+      ],
+      "raw": "Donnor Stark @donnor_stark [v] (?-?)"
+    },
+    {
+      "id": "willam_stark",
+      "explicitId": "willam_stark",
+      "displayName": "Willam Stark",
+      "name": "Willam",
+      "surname": "Stark",
+      "birthDate": "?-226 AC",
+      "tags": [
+        "v"
+      ],
+      "raw": "Willam Stark @willam_stark [v] (?-226 AC)"
+    },
+    {
+      "id": "melantha_blackwood",
+      "explicitId": "melantha_blackwood",
+      "displayName": "Melantha Blackwood",
+      "name": "Melantha",
+      "surname": "Blackwood",
+      "tags": [],
+      "raw": "Melantha Blackwood @melantha_blackwood"
+    },
+    {
+      "id": "edwyle_stark",
+      "explicitId": "edwyle_stark",
+      "displayName": "Edwyle Stark",
+      "name": "Edwyle",
+      "surname": "Stark",
+      "birthDate": "?-?",
+      "tags": [
+        "v"
+      ],
+      "raw": "Edwyle Stark @edwyle_stark [v] (?-?)"
+    },
+    {
+      "id": "marna_locke",
+      "explicitId": "marna_locke",
+      "displayName": "Marna Locke",
+      "name": "Marna",
+      "surname": "Locke",
+      "tags": [],
+      "raw": "Marna Locke @marna_locke"
+    },
+    {
+      "id": "rickard_stark",
+      "explicitId": "rickard_stark",
+      "displayName": "Rickard Stark",
+      "name": "Rickard",
+      "surname": "Stark",
+      "birthDate": "?-282 AC",
+      "tags": [
+        "v"
+      ],
+      "raw": "Rickard Stark @rickard_stark [v] (?-282 AC)"
+    },
+    {
+      "id": "lyarra_stark",
+      "explicitId": "lyarra_stark",
+      "displayName": "Lyarra Stark",
+      "name": "Lyarra",
+      "surname": "Stark",
+      "tags": [],
+      "raw": "Lyarra Stark @lyarra_stark"
+    },
+    {
+      "id": "brandon_son_rickard",
+      "explicitId": "brandon_son_rickard",
+      "displayName": "Brandon Stark",
+      "name": "Brandon",
+      "surname": "Stark",
+      "birthDate": "262-282 AC",
+      "nickname": "The Wild Wolf",
+      "tags": [
+        "m:heir"
+      ],
+      "raw": "Brandon Stark @brandon_son_rickard \"The Wild Wolf\" [m:heir] (262-282 AC)"
+    },
+    {
+      "id": "catelyn_tully",
+      "explicitId": "catelyn_tully",
+      "displayName": "Catelyn Tully",
+      "name": "Catelyn",
+      "surname": "Tully",
+      "birthDate": "264-300 AC",
+      "tags": [],
+      "raw": "Catelyn Tully @catelyn_tully (264-300 AC)"
+    },
+    {
+      "id": "eddard_stark",
+      "explicitId": "eddard_stark",
+      "displayName": "Eddard Stark",
+      "name": "Eddard",
+      "surname": "Stark",
+      "birthDate": "263-299 AC",
+      "nickname": "Ned",
+      "tags": [
+        "v"
+      ],
+      "raw": "Eddard Stark @eddard_stark \"Ned\" [v] (263-299 AC)"
+    },
+    {
+      "id": "robb_stark",
+      "explicitId": "robb_stark",
+      "displayName": "Robb Stark",
+      "name": "Robb",
+      "surname": "Stark",
+      "birthDate": "283-299 AC",
+      "nickname": "The Young Wolf",
+      "tags": [
+        "v"
+      ],
+      "raw": "Robb Stark @robb_stark \"The Young Wolf\" [v] (283-299 AC)"
+    },
+    {
+      "id": "talisa_maegyr",
+      "explicitId": "talisa_maegyr",
+      "displayName": "Talisa Maegyr",
+      "name": "Talisa",
+      "surname": "Maegyr",
+      "birthDate": "?-299 AC",
+      "info": "show canon",
+      "tags": [],
+      "raw": "Talisa Maegyr @talisa_maegyr (?-299 AC) {show canon}"
+    },
+    {
+      "id": "jeyne_westerling",
+      "explicitId": "jeyne_westerling",
+      "displayName": "Jeyne Westerling",
+      "name": "Jeyne",
+      "surname": "Westerling",
+      "info": "book canon",
+      "tags": [],
+      "raw": "Jeyne Westerling @jeyne_westerling {book canon}"
+    },
+    {
+      "id": "sansa_stark",
+      "explicitId": "sansa_stark",
+      "displayName": "Sansa Stark",
+      "name": "Sansa",
+      "surname": "Stark",
+      "birthDate": "286 AC",
+      "tags": [
+        "v"
+      ],
+      "raw": "Sansa Stark @sansa_stark [v] (286 AC)"
+    },
+    {
+      "id": "tyrion_lannister",
+      "explicitId": "tyrion_lannister",
+      "displayName": "Tyrion Lannister",
+      "name": "Tyrion",
+      "surname": "Lannister",
+      "birthDate": "273 AC",
+      "tags": [],
+      "raw": "Tyrion Lannister @tyrion_lannister (273 AC)"
+    },
+    {
+      "id": "ramsay_bolton",
+      "explicitId": "ramsay_bolton",
+      "displayName": "Ramsay Bolton",
+      "name": "Ramsay",
+      "surname": "Bolton",
+      "birthDate": "282-303 AC",
+      "info": "show canon",
+      "tags": [],
+      "raw": "Ramsay Bolton @ramsay_bolton (282-303 AC) {show canon}"
+    },
+    {
+      "id": "arya_stark",
+      "explicitId": "arya_stark",
+      "displayName": "Arya Stark",
+      "name": "Arya",
+      "surname": "Stark",
+      "birthDate": "289 AC",
+      "tags": [],
+      "raw": "Arya Stark @arya_stark (289 AC)"
+    },
+    {
+      "id": "bran_stark",
+      "explicitId": "bran_stark",
+      "displayName": "Bran Stark",
+      "name": "Bran",
+      "surname": "Stark",
+      "birthDate": "290 AC",
+      "nickname": "Bran the Broken",
+      "tags": [
+        "v"
+      ],
+      "raw": "Bran Stark @bran_stark \"Bran the Broken\" [v] (290 AC)"
+    },
+    {
+      "id": "rickon_stark",
+      "explicitId": "rickon_stark",
+      "displayName": "Rickon Stark",
+      "name": "Rickon",
+      "surname": "Stark",
+      "birthDate": "295-303 AC",
+      "tags": [],
+      "raw": "Rickon Stark @rickon_stark (295-303 AC)"
+    },
+    {
+      "id": "jon_snow",
+      "explicitId": "jon_snow",
+      "displayName": "Jon Snow",
+      "name": "Jon",
+      "surname": "Snow",
+      "birthDate": "283 AC",
+      "nickname": "Raised as Ned's son",
+      "tags": [
+        "m:secret",
+        "m:claimant"
+      ],
+      "raw": "Jon Snow @jon_snow \"Raised as Ned's son\" [m:secret] (283 AC)"
+    },
+    {
+      "id": "lyanna_stark",
+      "explicitId": "lyanna_stark",
+      "displayName": "Lyanna Stark",
+      "name": "Lyanna",
+      "surname": "Stark",
+      "birthDate": "266-283 AC",
+      "nickname": "The She-Wolf",
+      "tags": [],
+      "raw": "Lyanna Stark @lyanna_stark \"The She-Wolf\" (266-283 AC)"
+    },
+    {
+      "id": "rhaegar_targaryen",
+      "explicitId": "rhaegar_targaryen",
+      "displayName": "Rhaegar Targaryen",
+      "name": "Rhaegar",
+      "surname": "Targaryen",
+      "birthDate": "259-283 AC",
+      "nickname": "The Last Dragon",
+      "tags": [
+        "m:secret"
+      ],
+      "raw": "Rhaegar Targaryen @rhaegar_targaryen \"The Last Dragon\" [m:secret] (259-283 AC)"
+    },
+    {
+      "id": "ygritte",
+      "explicitId": "ygritte",
+      "displayName": "Ygritte",
+      "name": "Ygritte",
+      "surname": "",
+      "birthDate": "?-300 AC",
+      "tags": [],
+      "raw": "Ygritte @ygritte (?-300 AC)"
+    },
+    {
+      "id": "daenerys_stormborn",
+      "explicitId": "daenerys_stormborn",
+      "displayName": "Daenerys Targaryen",
+      "name": "Daenerys",
+      "surname": "Targaryen",
+      "birthDate": "284 AC",
+      "nickname": "Stormborn",
+      "info": "show canon",
+      "tags": [
+        "m:claimant"
+      ],
+      "raw": "Daenerys Targaryen @daenerys_stormborn \"Stormborn\" [m:claimant] (284 AC) {show canon}"
+    },
+    {
+      "id": "benjen_stark",
+      "explicitId": "benjen_stark",
+      "displayName": "Benjen Stark",
+      "name": "Benjen",
+      "surname": "Stark",
+      "birthDate": "267-303 AC",
+      "nickname": "First Ranger",
+      "tags": [],
+      "raw": "Benjen Stark @benjen_stark \"First Ranger\" (267-303 AC)"
+    },
+    {
+      "id": "rodrik_son_beron",
+      "explicitId": "rodrik_son_beron",
+      "displayName": "Rodrik Stark",
+      "name": "Rodrik",
+      "surname": "Stark",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Rodrik Stark @rodrik_son_beron (?-?)"
+    },
+    {
+      "id": "arrana_stark",
+      "explicitId": "arrana_stark",
+      "displayName": "Arrana Stark",
+      "name": "Arrana",
+      "surname": "Stark",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Arrana Stark @arrana_stark (?-?)"
+    },
+    {
+      "id": "aregelle_stark",
+      "explicitId": "aregelle_stark",
+      "displayName": "Aregelle Stark",
+      "name": "Aregelle",
+      "surname": "Stark",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Aregelle Stark @aregelle_stark (?-?)"
+    }
+  ],
+  "unions": [
+    {
+      "id": "u1",
+      "kind": "current",
+      "partnerIds": [
+        "brandon_builder",
+        "brandon_builder_consort"
+      ],
+      "line": 5,
+      "anchorPersonId": "brandon_builder"
+    },
+    {
+      "id": "implicit-stark_kings_winter-theon_stark-7",
+      "kind": "current",
+      "partnerIds": [
+        "stark_kings_winter"
+      ],
+      "line": 7,
+      "anchorPersonId": "stark_kings_winter"
+    },
+    {
+      "id": "implicit-stark_kings_winter-brandon_shipwright-8",
+      "kind": "current",
+      "partnerIds": [
+        "stark_kings_winter"
+      ],
+      "line": 8,
+      "anchorPersonId": "stark_kings_winter"
+    },
+    {
+      "id": "u4",
+      "kind": "current",
+      "partnerIds": [
+        "brandon_shipwright",
+        "shipwright_consort"
+      ],
+      "line": 9,
+      "anchorPersonId": "brandon_shipwright"
+    },
+    {
+      "id": "implicit-stark_kings_winter-torrhen_stark-11",
+      "kind": "current",
+      "partnerIds": [
+        "stark_kings_winter"
+      ],
+      "line": 11,
+      "anchorPersonId": "stark_kings_winter"
+    },
+    {
+      "id": "u6",
+      "kind": "current",
+      "partnerIds": [
+        "torrhen_stark",
+        "torrhen_queen"
+      ],
+      "line": 12,
+      "anchorPersonId": "torrhen_stark"
+    },
+    {
+      "id": "implicit-stark_lords_winterfell-cregan_stark-14",
+      "kind": "current",
+      "partnerIds": [
+        "stark_lords_winterfell"
+      ],
+      "line": 14,
+      "anchorPersonId": "stark_lords_winterfell"
+    },
+    {
+      "id": "u8",
+      "kind": "current",
+      "partnerIds": [
+        "cregan_stark",
+        "arra_norrey"
+      ],
+      "line": 15,
+      "anchorPersonId": "cregan_stark"
+    },
+    {
+      "id": "u9",
+      "kind": "current",
+      "partnerIds": [
+        "rickon_son_cregan",
+        "jeyne_manderly"
+      ],
+      "line": 17,
+      "anchorPersonId": "rickon_son_cregan"
+    },
+    {
+      "id": "u10",
+      "kind": "current",
+      "partnerIds": [
+        "jonnel_stark",
+        "sansa_daughter_rickon"
+      ],
+      "line": 21,
+      "anchorPersonId": "jonnel_stark"
+    },
+    {
+      "id": "u11",
+      "kind": "current",
+      "partnerIds": [
+        "edric_stark",
+        "serena_stark"
+      ],
+      "line": 23,
+      "anchorPersonId": "edric_stark"
+    },
+    {
+      "id": "u12",
+      "kind": "current",
+      "partnerIds": [
+        "cregan_stark",
+        "alysanne_blackwood"
+      ],
+      "line": 26,
+      "anchorPersonId": "cregan_stark"
+    },
+    {
+      "id": "u13",
+      "kind": "current",
+      "partnerIds": [
+        "cregan_stark",
+        "lynara_stark"
+      ],
+      "line": 31,
+      "anchorPersonId": "cregan_stark"
+    },
+    {
+      "id": "u14",
+      "kind": "current",
+      "partnerIds": [
+        "artos_stark",
+        "lysara_karstark"
+      ],
+      "line": 33,
+      "anchorPersonId": "artos_stark"
+    },
+    {
+      "id": "u15",
+      "kind": "current",
+      "partnerIds": [
+        "beron_stark",
+        "lorra_royce"
+      ],
+      "line": 37,
+      "anchorPersonId": "beron_stark"
+    },
+    {
+      "id": "u16",
+      "kind": "current",
+      "partnerIds": [
+        "willam_stark",
+        "melantha_blackwood"
+      ],
+      "line": 40,
+      "anchorPersonId": "willam_stark"
+    },
+    {
+      "id": "u17",
+      "kind": "current",
+      "partnerIds": [
+        "edwyle_stark",
+        "marna_locke"
+      ],
+      "line": 42,
+      "anchorPersonId": "edwyle_stark"
+    },
+    {
+      "id": "u18",
+      "kind": "current",
+      "partnerIds": [
+        "rickard_stark",
+        "lyarra_stark"
+      ],
+      "line": 44,
+      "anchorPersonId": "rickard_stark"
+    },
+    {
+      "id": "u19",
+      "kind": "current",
+      "partnerIds": [
+        "brandon_son_rickard",
+        "catelyn_tully"
+      ],
+      "line": 46,
+      "anchorPersonId": "brandon_son_rickard"
+    },
+    {
+      "id": "u20",
+      "kind": "current",
+      "partnerIds": [
+        "eddard_stark",
+        "catelyn_tully"
+      ],
+      "line": 48,
+      "anchorPersonId": "eddard_stark"
+    },
+    {
+      "id": "u21",
+      "kind": "current",
+      "partnerIds": [
+        "robb_stark",
+        "talisa_maegyr"
+      ],
+      "line": 50,
+      "anchorPersonId": "robb_stark"
+    },
+    {
+      "id": "u22",
+      "kind": "current",
+      "partnerIds": [
+        "robb_stark",
+        "jeyne_westerling"
+      ],
+      "line": 51,
+      "anchorPersonId": "robb_stark"
+    },
+    {
+      "id": "u23",
+      "kind": "former",
+      "partnerIds": [
+        "sansa_stark",
+        "tyrion_lannister"
+      ],
+      "line": 53,
+      "anchorPersonId": "sansa_stark"
+    },
+    {
+      "id": "u24",
+      "kind": "former",
+      "partnerIds": [
+        "sansa_stark",
+        "ramsay_bolton"
+      ],
+      "line": 54,
+      "anchorPersonId": "sansa_stark"
+    },
+    {
+      "id": "implicit-eddard_stark-jon_snow-58",
+      "kind": "current",
+      "partnerIds": [
+        "eddard_stark"
+      ],
+      "line": 58,
+      "anchorPersonId": "eddard_stark"
+    },
+    {
+      "id": "u26",
+      "kind": "current",
+      "partnerIds": [
+        "lyanna_stark",
+        "rhaegar_targaryen"
+      ],
+      "line": 60,
+      "anchorPersonId": "lyanna_stark"
+    },
+    {
+      "id": "u27",
+      "kind": "current",
+      "partnerIds": [
+        "jon_snow",
+        "ygritte"
+      ],
+      "line": 62,
+      "anchorPersonId": "jon_snow"
+    },
+    {
+      "id": "u28",
+      "kind": "current",
+      "partnerIds": [
+        "jon_snow",
+        "daenerys_stormborn"
+      ],
+      "line": 63,
+      "anchorPersonId": "jon_snow"
+    }
+  ],
+  "childRelations": [
+    {
+      "id": "c1",
+      "unionId": "u1",
+      "childId": "stark_kings_winter",
+      "kind": "biological",
+      "line": 6
+    },
+    {
+      "id": "c2",
+      "parentId": "stark_kings_winter",
+      "childId": "theon_stark",
+      "kind": "biological",
+      "line": 7
+    },
+    {
+      "id": "c3",
+      "parentId": "stark_kings_winter",
+      "childId": "brandon_shipwright",
+      "kind": "biological",
+      "line": 8
+    },
+    {
+      "id": "c4",
+      "unionId": "u4",
+      "childId": "brandon_sailor",
+      "kind": "biological",
+      "line": 10
+    },
+    {
+      "id": "c5",
+      "parentId": "stark_kings_winter",
+      "childId": "torrhen_stark",
+      "kind": "biological",
+      "line": 11
+    },
+    {
+      "id": "c6",
+      "unionId": "u6",
+      "childId": "stark_lords_winterfell",
+      "kind": "biological",
+      "line": 13
+    },
+    {
+      "id": "c7",
+      "parentId": "stark_lords_winterfell",
+      "childId": "cregan_stark",
+      "kind": "biological",
+      "line": 14
+    },
+    {
+      "id": "c8",
+      "unionId": "u8",
+      "childId": "rickon_son_cregan",
+      "kind": "biological",
+      "line": 16
+    },
+    {
+      "id": "c9",
+      "unionId": "u9",
+      "childId": "sansa_daughter_rickon",
+      "kind": "biological",
+      "line": 18
+    },
+    {
+      "id": "c10",
+      "unionId": "u9",
+      "childId": "serena_stark",
+      "kind": "biological",
+      "line": 19
+    },
+    {
+      "id": "c11",
+      "unionId": "u9",
+      "childId": "jonnel_stark",
+      "kind": "biological",
+      "line": 20
+    },
+    {
+      "id": "c12",
+      "unionId": "u9",
+      "childId": "edric_stark",
+      "kind": "biological",
+      "line": 22
+    },
+    {
+      "id": "c13",
+      "unionId": "u9",
+      "childId": "barthogan_stark",
+      "kind": "biological",
+      "line": 24
+    },
+    {
+      "id": "c14",
+      "unionId": "u9",
+      "childId": "brandon_son_rickon",
+      "kind": "biological",
+      "line": 25
+    },
+    {
+      "id": "c15",
+      "unionId": "u12",
+      "childId": "sarra_stark",
+      "kind": "biological",
+      "line": 27
+    },
+    {
+      "id": "c16",
+      "unionId": "u12",
+      "childId": "alys_stark",
+      "kind": "biological",
+      "line": 28
+    },
+    {
+      "id": "c17",
+      "unionId": "u12",
+      "childId": "raya_stark",
+      "kind": "biological",
+      "line": 29
+    },
+    {
+      "id": "c18",
+      "unionId": "u12",
+      "childId": "mariah_stark",
+      "kind": "biological",
+      "line": 30
+    },
+    {
+      "id": "c19",
+      "unionId": "u13",
+      "childId": "artos_stark",
+      "kind": "biological",
+      "line": 32
+    },
+    {
+      "id": "c20",
+      "unionId": "u14",
+      "childId": "brandon_son_artos",
+      "kind": "biological",
+      "line": 34
+    },
+    {
+      "id": "c21",
+      "unionId": "u14",
+      "childId": "benjen_son_artos",
+      "kind": "biological",
+      "line": 35
+    },
+    {
+      "id": "c22",
+      "unionId": "u13",
+      "childId": "beron_stark",
+      "kind": "biological",
+      "line": 36
+    },
+    {
+      "id": "c23",
+      "unionId": "u15",
+      "childId": "donnor_stark",
+      "kind": "biological",
+      "line": 38
+    },
+    {
+      "id": "c24",
+      "unionId": "u15",
+      "childId": "willam_stark",
+      "kind": "biological",
+      "line": 39
+    },
+    {
+      "id": "c25",
+      "unionId": "u16",
+      "childId": "edwyle_stark",
+      "kind": "biological",
+      "line": 41
+    },
+    {
+      "id": "c26",
+      "unionId": "u17",
+      "childId": "rickard_stark",
+      "kind": "biological",
+      "line": 43
+    },
+    {
+      "id": "c27",
+      "unionId": "u18",
+      "childId": "brandon_son_rickard",
+      "kind": "biological",
+      "line": 45
+    },
+    {
+      "id": "c28",
+      "unionId": "u18",
+      "childId": "eddard_stark",
+      "kind": "biological",
+      "line": 47
+    },
+    {
+      "id": "c29",
+      "unionId": "u20",
+      "childId": "robb_stark",
+      "kind": "biological",
+      "line": 49
+    },
+    {
+      "id": "c30",
+      "unionId": "u20",
+      "childId": "sansa_stark",
+      "kind": "biological",
+      "line": 52
+    },
+    {
+      "id": "c31",
+      "unionId": "u20",
+      "childId": "arya_stark",
+      "kind": "biological",
+      "line": 55
+    },
+    {
+      "id": "c32",
+      "unionId": "u20",
+      "childId": "bran_stark",
+      "kind": "biological",
+      "line": 56
+    },
+    {
+      "id": "c33",
+      "unionId": "u20",
+      "childId": "rickon_stark",
+      "kind": "biological",
+      "line": 57
+    },
+    {
+      "id": "c34",
+      "parentId": "eddard_stark",
+      "childId": "jon_snow",
+      "kind": "step",
+      "line": 58
+    },
+    {
+      "id": "c35",
+      "unionId": "u18",
+      "childId": "lyanna_stark",
+      "kind": "biological",
+      "line": 59
+    },
+    {
+      "id": "c36",
+      "unionId": "u26",
+      "childId": "jon_snow",
+      "kind": "biological",
+      "line": 61
+    },
+    {
+      "id": "c37",
+      "unionId": "u18",
+      "childId": "benjen_stark",
+      "kind": "biological",
+      "line": 64
+    },
+    {
+      "id": "c38",
+      "unionId": "u15",
+      "childId": "rodrik_son_beron",
+      "kind": "biological",
+      "line": 65
+    },
+    {
+      "id": "c39",
+      "unionId": "u15",
+      "childId": "arrana_stark",
+      "kind": "biological",
+      "line": 66
+    },
+    {
+      "id": "c40",
+      "unionId": "u15",
+      "childId": "aregelle_stark",
+      "kind": "biological",
+      "line": 67
+    }
+  ],
+  "roots": [
+    {
+      "kind": "person",
+      "personId": "brandon_builder",
+      "line": 4,
+      "incomingRelationKind": "biological",
+      "unions": [
+        {
+          "kind": "union",
+          "unionId": "u1",
+          "line": 5,
+          "children": [
+            {
+              "kind": "person",
+              "personId": "stark_kings_winter",
+              "line": 6,
+              "incomingRelationKind": "biological",
+              "unions": [
+                {
+                  "kind": "union",
+                  "unionId": "implicit-stark_kings_winter-theon_stark-7",
+                  "line": 7,
+                  "children": [
+                    {
+                      "kind": "person",
+                      "personId": "theon_stark",
+                      "line": 7,
+                      "incomingRelationKind": "biological",
+                      "unions": []
+                    }
+                  ]
+                },
+                {
+                  "kind": "union",
+                  "unionId": "implicit-stark_kings_winter-brandon_shipwright-8",
+                  "line": 8,
+                  "children": [
+                    {
+                      "kind": "person",
+                      "personId": "brandon_shipwright",
+                      "line": 8,
+                      "incomingRelationKind": "biological",
+                      "unions": [
+                        {
+                          "kind": "union",
+                          "unionId": "u4",
+                          "line": 9,
+                          "children": [
+                            {
+                              "kind": "person",
+                              "personId": "brandon_sailor",
+                              "line": 10,
+                              "incomingRelationKind": "biological",
+                              "unions": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "union",
+                  "unionId": "implicit-stark_kings_winter-torrhen_stark-11",
+                  "line": 11,
+                  "children": [
+                    {
+                      "kind": "person",
+                      "personId": "torrhen_stark",
+                      "line": 11,
+                      "incomingRelationKind": "biological",
+                      "unions": [
+                        {
+                          "kind": "union",
+                          "unionId": "u6",
+                          "line": 12,
+                          "children": [
+                            {
+                              "kind": "person",
+                              "personId": "stark_lords_winterfell",
+                              "line": 13,
+                              "incomingRelationKind": "biological",
+                              "unions": [
+                                {
+                                  "kind": "union",
+                                  "unionId": "implicit-stark_lords_winterfell-cregan_stark-14",
+                                  "line": 14,
+                                  "children": [
+                                    {
+                                      "kind": "person",
+                                      "personId": "cregan_stark",
+                                      "line": 14,
+                                      "incomingRelationKind": "biological",
+                                      "unions": [
+                                        {
+                                          "kind": "union",
+                                          "unionId": "u8",
+                                          "line": 15,
+                                          "children": [
+                                            {
+                                              "kind": "person",
+                                              "personId": "rickon_son_cregan",
+                                              "line": 16,
+                                              "incomingRelationKind": "biological",
+                                              "unions": [
+                                                {
+                                                  "kind": "union",
+                                                  "unionId": "u9",
+                                                  "line": 17,
+                                                  "children": [
+                                                    {
+                                                      "kind": "person",
+                                                      "personId": "sansa_daughter_rickon",
+                                                      "line": 18,
+                                                      "incomingRelationKind": "biological",
+                                                      "unions": []
+                                                    },
+                                                    {
+                                                      "kind": "person",
+                                                      "personId": "serena_stark",
+                                                      "line": 19,
+                                                      "incomingRelationKind": "biological",
+                                                      "unions": []
+                                                    },
+                                                    {
+                                                      "kind": "person",
+                                                      "personId": "jonnel_stark",
+                                                      "line": 20,
+                                                      "incomingRelationKind": "biological",
+                                                      "unions": [
+                                                        {
+                                                          "kind": "union",
+                                                          "unionId": "u10",
+                                                          "line": 21,
+                                                          "children": []
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "kind": "person",
+                                                      "personId": "edric_stark",
+                                                      "line": 22,
+                                                      "incomingRelationKind": "biological",
+                                                      "unions": [
+                                                        {
+                                                          "kind": "union",
+                                                          "unionId": "u11",
+                                                          "line": 23,
+                                                          "children": []
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "kind": "person",
+                                                      "personId": "barthogan_stark",
+                                                      "line": 24,
+                                                      "incomingRelationKind": "biological",
+                                                      "unions": []
+                                                    },
+                                                    {
+                                                      "kind": "person",
+                                                      "personId": "brandon_son_rickon",
+                                                      "line": 25,
+                                                      "incomingRelationKind": "biological",
+                                                      "unions": []
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "kind": "union",
+                                          "unionId": "u12",
+                                          "line": 26,
+                                          "children": [
+                                            {
+                                              "kind": "person",
+                                              "personId": "sarra_stark",
+                                              "line": 27,
+                                              "incomingRelationKind": "biological",
+                                              "unions": []
+                                            },
+                                            {
+                                              "kind": "person",
+                                              "personId": "alys_stark",
+                                              "line": 28,
+                                              "incomingRelationKind": "biological",
+                                              "unions": []
+                                            },
+                                            {
+                                              "kind": "person",
+                                              "personId": "raya_stark",
+                                              "line": 29,
+                                              "incomingRelationKind": "biological",
+                                              "unions": []
+                                            },
+                                            {
+                                              "kind": "person",
+                                              "personId": "mariah_stark",
+                                              "line": 30,
+                                              "incomingRelationKind": "biological",
+                                              "unions": []
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "kind": "union",
+                                          "unionId": "u13",
+                                          "line": 31,
+                                          "children": [
+                                            {
+                                              "kind": "person",
+                                              "personId": "artos_stark",
+                                              "line": 32,
+                                              "incomingRelationKind": "biological",
+                                              "unions": [
+                                                {
+                                                  "kind": "union",
+                                                  "unionId": "u14",
+                                                  "line": 33,
+                                                  "children": [
+                                                    {
+                                                      "kind": "person",
+                                                      "personId": "brandon_son_artos",
+                                                      "line": 34,
+                                                      "incomingRelationKind": "biological",
+                                                      "unions": []
+                                                    },
+                                                    {
+                                                      "kind": "person",
+                                                      "personId": "benjen_son_artos",
+                                                      "line": 35,
+                                                      "incomingRelationKind": "biological",
+                                                      "unions": []
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "kind": "person",
+                                              "personId": "beron_stark",
+                                              "line": 36,
+                                              "incomingRelationKind": "biological",
+                                              "unions": [
+                                                {
+                                                  "kind": "union",
+                                                  "unionId": "u15",
+                                                  "line": 37,
+                                                  "children": [
+                                                    {
+                                                      "kind": "person",
+                                                      "personId": "donnor_stark",
+                                                      "line": 38,
+                                                      "incomingRelationKind": "biological",
+                                                      "unions": []
+                                                    },
+                                                    {
+                                                      "kind": "person",
+                                                      "personId": "willam_stark",
+                                                      "line": 39,
+                                                      "incomingRelationKind": "biological",
+                                                      "unions": [
+                                                        {
+                                                          "kind": "union",
+                                                          "unionId": "u16",
+                                                          "line": 40,
+                                                          "children": [
+                                                            {
+                                                              "kind": "person",
+                                                              "personId": "edwyle_stark",
+                                                              "line": 41,
+                                                              "incomingRelationKind": "biological",
+                                                              "unions": [
+                                                                {
+                                                                  "kind": "union",
+                                                                  "unionId": "u17",
+                                                                  "line": 42,
+                                                                  "children": [
+                                                                    {
+                                                                      "kind": "person",
+                                                                      "personId": "rickard_stark",
+                                                                      "line": 43,
+                                                                      "incomingRelationKind": "biological",
+                                                                      "unions": [
+                                                                        {
+                                                                          "kind": "union",
+                                                                          "unionId": "u18",
+                                                                          "line": 44,
+                                                                          "children": [
+                                                                            {
+                                                                              "kind": "person",
+                                                                              "personId": "brandon_son_rickard",
+                                                                              "line": 45,
+                                                                              "incomingRelationKind": "biological",
+                                                                              "unions": [
+                                                                                {
+                                                                                  "kind": "union",
+                                                                                  "unionId": "u19",
+                                                                                  "line": 46,
+                                                                                  "children": []
+                                                                                }
+                                                                              ]
+                                                                            },
+                                                                            {
+                                                                              "kind": "person",
+                                                                              "personId": "eddard_stark",
+                                                                              "line": 47,
+                                                                              "incomingRelationKind": "biological",
+                                                                              "unions": [
+                                                                                {
+                                                                                  "kind": "union",
+                                                                                  "unionId": "u20",
+                                                                                  "line": 48,
+                                                                                  "children": [
+                                                                                    {
+                                                                                      "kind": "person",
+                                                                                      "personId": "robb_stark",
+                                                                                      "line": 49,
+                                                                                      "incomingRelationKind": "biological",
+                                                                                      "unions": [
+                                                                                        {
+                                                                                          "kind": "union",
+                                                                                          "unionId": "u21",
+                                                                                          "line": 50,
+                                                                                          "children": []
+                                                                                        },
+                                                                                        {
+                                                                                          "kind": "union",
+                                                                                          "unionId": "u22",
+                                                                                          "line": 51,
+                                                                                          "children": []
+                                                                                        }
+                                                                                      ]
+                                                                                    },
+                                                                                    {
+                                                                                      "kind": "person",
+                                                                                      "personId": "sansa_stark",
+                                                                                      "line": 52,
+                                                                                      "incomingRelationKind": "biological",
+                                                                                      "unions": [
+                                                                                        {
+                                                                                          "kind": "union",
+                                                                                          "unionId": "u23",
+                                                                                          "line": 53,
+                                                                                          "children": []
+                                                                                        },
+                                                                                        {
+                                                                                          "kind": "union",
+                                                                                          "unionId": "u24",
+                                                                                          "line": 54,
+                                                                                          "children": []
+                                                                                        }
+                                                                                      ]
+                                                                                    },
+                                                                                    {
+                                                                                      "kind": "person",
+                                                                                      "personId": "arya_stark",
+                                                                                      "line": 55,
+                                                                                      "incomingRelationKind": "biological",
+                                                                                      "unions": []
+                                                                                    },
+                                                                                    {
+                                                                                      "kind": "person",
+                                                                                      "personId": "bran_stark",
+                                                                                      "line": 56,
+                                                                                      "incomingRelationKind": "biological",
+                                                                                      "unions": []
+                                                                                    },
+                                                                                    {
+                                                                                      "kind": "person",
+                                                                                      "personId": "rickon_stark",
+                                                                                      "line": 57,
+                                                                                      "incomingRelationKind": "biological",
+                                                                                      "unions": []
+                                                                                    }
+                                                                                  ]
+                                                                                },
+                                                                                {
+                                                                                  "kind": "union",
+                                                                                  "unionId": "implicit-eddard_stark-jon_snow-58",
+                                                                                  "line": 58,
+                                                                                  "children": [
+                                                                                    {
+                                                                                      "kind": "person",
+                                                                                      "personId": "jon_snow",
+                                                                                      "line": 58,
+                                                                                      "incomingRelationKind": "step",
+                                                                                      "unions": []
+                                                                                    }
+                                                                                  ]
+                                                                                }
+                                                                              ]
+                                                                            },
+                                                                            {
+                                                                              "kind": "person",
+                                                                              "personId": "lyanna_stark",
+                                                                              "line": 59,
+                                                                              "incomingRelationKind": "biological",
+                                                                              "unions": [
+                                                                                {
+                                                                                  "kind": "union",
+                                                                                  "unionId": "u26",
+                                                                                  "line": 60,
+                                                                                  "children": [
+                                                                                    {
+                                                                                      "kind": "person",
+                                                                                      "personId": "jon_snow",
+                                                                                      "line": 61,
+                                                                                      "incomingRelationKind": "biological",
+                                                                                      "unions": [
+                                                                                        {
+                                                                                          "kind": "union",
+                                                                                          "unionId": "u27",
+                                                                                          "line": 62,
+                                                                                          "children": []
+                                                                                        },
+                                                                                        {
+                                                                                          "kind": "union",
+                                                                                          "unionId": "u28",
+                                                                                          "line": 63,
+                                                                                          "children": []
+                                                                                        }
+                                                                                      ]
+                                                                                    }
+                                                                                  ]
+                                                                                }
+                                                                              ]
+                                                                            },
+                                                                            {
+                                                                              "kind": "person",
+                                                                              "personId": "benjen_stark",
+                                                                              "line": 64,
+                                                                              "incomingRelationKind": "biological",
+                                                                              "unions": []
+                                                                            }
+                                                                          ]
+                                                                        }
+                                                                      ]
+                                                                    }
+                                                                  ]
+                                                                }
+                                                              ]
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "kind": "person",
+                                                      "personId": "rodrik_son_beron",
+                                                      "line": 65,
+                                                      "incomingRelationKind": "biological",
+                                                      "unions": []
+                                                    },
+                                                    {
+                                                      "kind": "person",
+                                                      "personId": "arrana_stark",
+                                                      "line": 66,
+                                                      "incomingRelationKind": "biological",
+                                                      "unions": []
+                                                    },
+                                                    {
+                                                      "kind": "person",
+                                                      "personId": "aregelle_stark",
+                                                      "line": 67,
+                                                      "incomingRelationKind": "biological",
+                                                      "unions": []
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,401 @@
+{
+  "version": 1,
+  "title": "The Addams Family — Compact Portrait Tree",
+  "persons": [
+    {
+      "id": "grandmama_addams",
+      "explicitId": "grandmama_addams",
+      "displayName": "Grandmama Addams",
+      "name": "Grandmama",
+      "surname": "Addams",
+      "nickname": "Grandmama",
+      "tags": [
+        "m:matriarch"
+      ],
+      "raw": "Grandmama Addams @grandmama_addams \"Grandmama\" [m:matriarch]"
+    },
+    {
+      "id": "unknown_addams",
+      "explicitId": "unknown_addams",
+      "displayName": "Unknown Addams",
+      "name": "Unknown",
+      "surname": "Addams",
+      "tags": [],
+      "raw": "Unknown Addams @unknown_addams"
+    },
+    {
+      "id": "gomez_addams",
+      "explicitId": "gomez_addams",
+      "displayName": "Gomez Addams",
+      "name": "Gomez",
+      "surname": "Addams",
+      "nickname": "Gomez",
+      "tags": [
+        "v"
+      ],
+      "raw": "Gomez Addams @gomez_addams \"Gomez\" [v]"
+    },
+    {
+      "id": "morticia_addams",
+      "explicitId": "morticia_addams",
+      "displayName": "Morticia Frump",
+      "name": "Morticia",
+      "surname": "Frump",
+      "nickname": "Morticia",
+      "tags": [
+        "v"
+      ],
+      "raw": "Morticia Frump @morticia_addams \"Morticia\" [v]"
+    },
+    {
+      "id": "wednesday_addams",
+      "explicitId": "wednesday_addams",
+      "displayName": "Wednesday Addams",
+      "name": "Wednesday",
+      "surname": "Addams",
+      "nickname": "Wednesday",
+      "tags": [],
+      "raw": "Wednesday Addams @wednesday_addams \"Wednesday\""
+    },
+    {
+      "id": "pugsley_addams",
+      "explicitId": "pugsley_addams",
+      "displayName": "Pugsley Addams",
+      "name": "Pugsley",
+      "surname": "Addams",
+      "nickname": "Pugsley",
+      "tags": [],
+      "raw": "Pugsley Addams @pugsley_addams \"Pugsley\""
+    },
+    {
+      "id": "pubert_addams",
+      "explicitId": "pubert_addams",
+      "displayName": "Pubert Addams",
+      "name": "Pubert",
+      "surname": "Addams",
+      "nickname": "Pubert",
+      "info": "Addams Family Values",
+      "tags": [],
+      "raw": "Pubert Addams @pubert_addams \"Pubert\" {Addams Family Values}"
+    },
+    {
+      "id": "thing",
+      "explicitId": "thing",
+      "displayName": "Thing",
+      "name": "Thing",
+      "surname": "",
+      "nickname": "Thing",
+      "info": "Household companion",
+      "tags": [],
+      "raw": "Thing @thing \"Thing\" {Household companion}"
+    },
+    {
+      "id": "lurch",
+      "explicitId": "lurch",
+      "displayName": "Lurch",
+      "name": "Lurch",
+      "surname": "",
+      "nickname": "Lurch",
+      "info": "Butler",
+      "tags": [],
+      "raw": "Lurch @lurch \"Lurch\" {Butler}"
+    },
+    {
+      "id": "uncle_fester",
+      "explicitId": "uncle_fester",
+      "displayName": "Uncle Fester",
+      "name": "Uncle",
+      "surname": "Fester",
+      "nickname": "Fester",
+      "tags": [],
+      "raw": "Uncle Fester @uncle_fester \"Fester\""
+    },
+    {
+      "id": "cousin_itt",
+      "explicitId": "cousin_itt",
+      "displayName": "Cousin Itt",
+      "name": "Cousin",
+      "surname": "Itt",
+      "nickname": "Cousin Itt",
+      "tags": [],
+      "raw": "Cousin Itt @cousin_itt \"Cousin Itt\""
+    },
+    {
+      "id": "hester_frump",
+      "explicitId": "hester_frump",
+      "displayName": "Hester Frump",
+      "name": "Hester",
+      "surname": "Frump",
+      "nickname": "Granny Frump",
+      "tags": [
+        "m:frump"
+      ],
+      "raw": "Hester Frump @hester_frump \"Granny Frump\" [m:frump]"
+    },
+    {
+      "id": "unknown_frump",
+      "explicitId": "unknown_frump",
+      "displayName": "Unknown Frump",
+      "name": "Unknown",
+      "surname": "Frump",
+      "tags": [],
+      "raw": "Unknown Frump @unknown_frump"
+    },
+    {
+      "id": "ophelia_frump",
+      "explicitId": "ophelia_frump",
+      "displayName": "Ophelia Frump",
+      "name": "Ophelia",
+      "surname": "Frump",
+      "nickname": "Ophelia",
+      "tags": [],
+      "raw": "Ophelia Frump @ophelia_frump \"Ophelia\""
+    }
+  ],
+  "unions": [
+    {
+      "id": "u1",
+      "kind": "current",
+      "partnerIds": [
+        "grandmama_addams",
+        "unknown_addams"
+      ],
+      "line": 5,
+      "anchorPersonId": "grandmama_addams"
+    },
+    {
+      "id": "u2",
+      "kind": "current",
+      "partnerIds": [
+        "gomez_addams",
+        "morticia_addams"
+      ],
+      "line": 7,
+      "anchorPersonId": "gomez_addams"
+    },
+    {
+      "id": "implicit-gomez_addams-thing-11",
+      "kind": "current",
+      "partnerIds": [
+        "gomez_addams"
+      ],
+      "line": 11,
+      "anchorPersonId": "gomez_addams"
+    },
+    {
+      "id": "implicit-gomez_addams-lurch-12",
+      "kind": "current",
+      "partnerIds": [
+        "gomez_addams"
+      ],
+      "line": 12,
+      "anchorPersonId": "gomez_addams"
+    },
+    {
+      "id": "u5",
+      "kind": "current",
+      "partnerIds": [
+        "hester_frump",
+        "unknown_frump"
+      ],
+      "line": 16,
+      "anchorPersonId": "hester_frump"
+    }
+  ],
+  "childRelations": [
+    {
+      "id": "c1",
+      "unionId": "u1",
+      "childId": "gomez_addams",
+      "kind": "biological",
+      "line": 6
+    },
+    {
+      "id": "c2",
+      "unionId": "u2",
+      "childId": "wednesday_addams",
+      "kind": "biological",
+      "line": 8
+    },
+    {
+      "id": "c3",
+      "unionId": "u2",
+      "childId": "pugsley_addams",
+      "kind": "biological",
+      "line": 9
+    },
+    {
+      "id": "c4",
+      "unionId": "u2",
+      "childId": "pubert_addams",
+      "kind": "biological",
+      "line": 10
+    },
+    {
+      "id": "c5",
+      "parentId": "gomez_addams",
+      "childId": "thing",
+      "kind": "step",
+      "line": 11
+    },
+    {
+      "id": "c6",
+      "parentId": "gomez_addams",
+      "childId": "lurch",
+      "kind": "step",
+      "line": 12
+    },
+    {
+      "id": "c7",
+      "unionId": "u1",
+      "childId": "uncle_fester",
+      "kind": "biological",
+      "line": 13
+    },
+    {
+      "id": "c8",
+      "unionId": "u1",
+      "childId": "cousin_itt",
+      "kind": "biological",
+      "line": 14
+    },
+    {
+      "id": "c9",
+      "unionId": "u5",
+      "childId": "morticia_addams",
+      "kind": "biological",
+      "line": 17
+    },
+    {
+      "id": "c10",
+      "unionId": "u5",
+      "childId": "ophelia_frump",
+      "kind": "biological",
+      "line": 18
+    }
+  ],
+  "roots": [
+    {
+      "kind": "person",
+      "personId": "grandmama_addams",
+      "line": 4,
+      "incomingRelationKind": "biological",
+      "unions": [
+        {
+          "kind": "union",
+          "unionId": "u1",
+          "line": 5,
+          "children": [
+            {
+              "kind": "person",
+              "personId": "gomez_addams",
+              "line": 6,
+              "incomingRelationKind": "biological",
+              "unions": [
+                {
+                  "kind": "union",
+                  "unionId": "u2",
+                  "line": 7,
+                  "children": [
+                    {
+                      "kind": "person",
+                      "personId": "wednesday_addams",
+                      "line": 8,
+                      "incomingRelationKind": "biological",
+                      "unions": []
+                    },
+                    {
+                      "kind": "person",
+                      "personId": "pugsley_addams",
+                      "line": 9,
+                      "incomingRelationKind": "biological",
+                      "unions": []
+                    },
+                    {
+                      "kind": "person",
+                      "personId": "pubert_addams",
+                      "line": 10,
+                      "incomingRelationKind": "biological",
+                      "unions": []
+                    }
+                  ]
+                },
+                {
+                  "kind": "union",
+                  "unionId": "implicit-gomez_addams-thing-11",
+                  "line": 11,
+                  "children": [
+                    {
+                      "kind": "person",
+                      "personId": "thing",
+                      "line": 11,
+                      "incomingRelationKind": "step",
+                      "unions": []
+                    }
+                  ]
+                },
+                {
+                  "kind": "union",
+                  "unionId": "implicit-gomez_addams-lurch-12",
+                  "line": 12,
+                  "children": [
+                    {
+                      "kind": "person",
+                      "personId": "lurch",
+                      "line": 12,
+                      "incomingRelationKind": "step",
+                      "unions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "person",
+              "personId": "uncle_fester",
+              "line": 13,
+              "incomingRelationKind": "biological",
+              "unions": []
+            },
+            {
+              "kind": "person",
+              "personId": "cousin_itt",
+              "line": 14,
+              "incomingRelationKind": "biological",
+              "unions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "person",
+      "personId": "hester_frump",
+      "line": 15,
+      "incomingRelationKind": "biological",
+      "unions": [
+        {
+          "kind": "union",
+          "unionId": "u5",
+          "line": 16,
+          "children": [
+            {
+              "kind": "person",
+              "personId": "morticia_addams",
+              "line": 17,
+              "incomingRelationKind": "biological",
+              "unions": []
+            },
+            {
+              "kind": "person",
+              "personId": "ophelia_frump",
+              "line": 18,
+              "incomingRelationKind": "biological",
+              "unions": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

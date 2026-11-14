@@ -1,0 +1,1998 @@
+{
+  "version": 1,
+  "title": "Ottoman Dynasty Family Tree",
+  "persons": [
+    {
+      "id": "osman1",
+      "explicitId": "osman1",
+      "displayName": "Osman Gazi",
+      "name": "Osman",
+      "surname": "Gazi",
+      "birthDate": "1258",
+      "deathDate": "1324",
+      "nickname": "Osman I",
+      "tags": [
+        "v"
+      ],
+      "raw": "Osman Gazi @osman1 \"Osman I\" [v] (1258-1324)"
+    },
+    {
+      "id": "malhun_hatun",
+      "explicitId": "malhun_hatun",
+      "displayName": "Malhun Hatun",
+      "name": "Malhun",
+      "surname": "Hatun",
+      "tags": [],
+      "raw": "Malhun Hatun @malhun_hatun"
+    },
+    {
+      "id": "orhan1",
+      "explicitId": "orhan1",
+      "displayName": "Orhan Gazi",
+      "name": "Orhan",
+      "surname": "Gazi",
+      "birthDate": "1281",
+      "deathDate": "1362",
+      "nickname": "Orhan I",
+      "tags": [
+        "v"
+      ],
+      "raw": "Orhan Gazi @orhan1 \"Orhan I\" [v] (1281-1362)"
+    },
+    {
+      "id": "nilufer_hatun",
+      "explicitId": "nilufer_hatun",
+      "displayName": "Nilüfer Hatun",
+      "name": "Nilüfer",
+      "surname": "Hatun",
+      "tags": [],
+      "raw": "Nilüfer Hatun @nilufer_hatun"
+    },
+    {
+      "id": "murad1",
+      "explicitId": "murad1",
+      "displayName": "Murad Hüdavendigâr",
+      "name": "Murad",
+      "surname": "Hüdavendigâr",
+      "birthDate": "1326",
+      "deathDate": "1389",
+      "nickname": "Murad I",
+      "tags": [
+        "v"
+      ],
+      "raw": "Murad Hüdavendigâr @murad1 \"Murad I\" [v] (1326-1389)"
+    },
+    {
+      "id": "gulcicek_hatun",
+      "explicitId": "gulcicek_hatun",
+      "displayName": "Gülçiçek Hatun",
+      "name": "Gülçiçek",
+      "surname": "Hatun",
+      "tags": [],
+      "raw": "Gülçiçek Hatun @gulcicek_hatun"
+    },
+    {
+      "id": "bayezid1",
+      "explicitId": "bayezid1",
+      "displayName": "Bayezid Yıldırım",
+      "name": "Bayezid",
+      "surname": "Yıldırım",
+      "birthDate": "1360",
+      "deathDate": "1403",
+      "nickname": "Bayezid I",
+      "tags": [
+        "v"
+      ],
+      "raw": "Bayezid Yıldırım @bayezid1 \"Bayezid I\" [v] (1360-1403)"
+    },
+    {
+      "id": "devlet_hatun",
+      "explicitId": "devlet_hatun",
+      "displayName": "Devlet Hatun",
+      "name": "Devlet",
+      "surname": "Hatun",
+      "tags": [],
+      "raw": "Devlet Hatun @devlet_hatun"
+    },
+    {
+      "id": "mehmed1",
+      "explicitId": "mehmed1",
+      "displayName": "Mehmed Çelebi",
+      "name": "Mehmed",
+      "surname": "Çelebi",
+      "birthDate": "1389",
+      "deathDate": "1421",
+      "nickname": "Mehmed I",
+      "tags": [
+        "v"
+      ],
+      "raw": "Mehmed Çelebi @mehmed1 \"Mehmed I\" [v] (1389-1421)"
+    },
+    {
+      "id": "emine_hatun",
+      "explicitId": "emine_hatun",
+      "displayName": "Emine Hatun",
+      "name": "Emine",
+      "surname": "Hatun",
+      "tags": [],
+      "raw": "Emine Hatun @emine_hatun"
+    },
+    {
+      "id": "murad2",
+      "explicitId": "murad2",
+      "displayName": "Murad II",
+      "name": "Murad",
+      "surname": "II",
+      "birthDate": "1404",
+      "deathDate": "1451",
+      "nickname": "Murad II",
+      "tags": [
+        "v"
+      ],
+      "raw": "Murad II @murad2 \"Murad II\" [v] (1404-1451)"
+    },
+    {
+      "id": "huma_hatun",
+      "explicitId": "huma_hatun",
+      "displayName": "Hüma Hatun",
+      "name": "Hüma",
+      "surname": "Hatun",
+      "tags": [],
+      "raw": "Hüma Hatun @huma_hatun"
+    },
+    {
+      "id": "mehmed2",
+      "explicitId": "mehmed2",
+      "displayName": "Mehmed Fatih",
+      "name": "Mehmed",
+      "surname": "Fatih",
+      "birthDate": "1432",
+      "deathDate": "1481",
+      "nickname": "Mehmed II",
+      "tags": [
+        "v"
+      ],
+      "raw": "Mehmed Fatih @mehmed2 \"Mehmed II\" [v] (1432-1481)"
+    },
+    {
+      "id": "gulbahar_hatun_1",
+      "explicitId": "gulbahar_hatun_1",
+      "displayName": "Gülbahar Hatun",
+      "name": "Gülbahar",
+      "surname": "Hatun",
+      "tags": [],
+      "raw": "Gülbahar Hatun @gulbahar_hatun_1"
+    },
+    {
+      "id": "bayezid2",
+      "explicitId": "bayezid2",
+      "displayName": "Bayezid II",
+      "name": "Bayezid",
+      "surname": "II",
+      "birthDate": "1447",
+      "deathDate": "1512",
+      "nickname": "Bayezid II",
+      "tags": [
+        "v"
+      ],
+      "raw": "Bayezid II @bayezid2 \"Bayezid II\" [v] (1447-1512)"
+    },
+    {
+      "id": "gulbahar_hatun_2",
+      "explicitId": "gulbahar_hatun_2",
+      "displayName": "Gülbahar Hatun",
+      "name": "Gülbahar",
+      "surname": "Hatun",
+      "tags": [],
+      "raw": "Gülbahar Hatun @gulbahar_hatun_2"
+    },
+    {
+      "id": "selim1",
+      "explicitId": "selim1",
+      "displayName": "Selim Yavuz",
+      "name": "Selim",
+      "surname": "Yavuz",
+      "birthDate": "1470",
+      "deathDate": "1520",
+      "nickname": "Selim I",
+      "tags": [
+        "v"
+      ],
+      "raw": "Selim Yavuz @selim1 \"Selim I\" [v] (1470-1520)"
+    },
+    {
+      "id": "hafsa_sultan",
+      "explicitId": "hafsa_sultan",
+      "displayName": "Hafsa Sultan",
+      "name": "Hafsa",
+      "surname": "Sultan",
+      "tags": [],
+      "raw": "Hafsa Sultan @hafsa_sultan"
+    },
+    {
+      "id": "suleyman1",
+      "explicitId": "suleyman1",
+      "displayName": "Süleyman Kanuni",
+      "name": "Süleyman",
+      "surname": "Kanuni",
+      "birthDate": "1494",
+      "deathDate": "1566",
+      "nickname": "Süleyman I",
+      "tags": [
+        "v"
+      ],
+      "raw": "Süleyman Kanuni @suleyman1 \"Süleyman I\" [v] (1494-1566)"
+    },
+    {
+      "id": "hurrem_sultan",
+      "explicitId": "hurrem_sultan",
+      "displayName": "Hürrem Sultan",
+      "name": "Hürrem",
+      "surname": "Sultan",
+      "tags": [],
+      "raw": "Hürrem Sultan @hurrem_sultan"
+    },
+    {
+      "id": "mihrimah_sultan",
+      "explicitId": "mihrimah_sultan",
+      "displayName": "Mihrimah Sultan",
+      "name": "Mihrimah",
+      "surname": "Sultan",
+      "birthDate": "1522",
+      "deathDate": "1578",
+      "tags": [],
+      "raw": "Mihrimah Sultan @mihrimah_sultan (1522-1578)"
+    },
+    {
+      "id": "selim2",
+      "explicitId": "selim2",
+      "displayName": "Selim II",
+      "name": "Selim",
+      "surname": "II",
+      "birthDate": "1524",
+      "deathDate": "1574",
+      "nickname": "Selim II",
+      "tags": [
+        "v"
+      ],
+      "raw": "Selim II @selim2 \"Selim II\" [v] (1524-1574)"
+    },
+    {
+      "id": "nurbanu_sultan",
+      "explicitId": "nurbanu_sultan",
+      "displayName": "Nurbanu Sultan",
+      "name": "Nurbanu",
+      "surname": "Sultan",
+      "tags": [],
+      "raw": "Nurbanu Sultan @nurbanu_sultan"
+    },
+    {
+      "id": "murad3",
+      "explicitId": "murad3",
+      "displayName": "Murad III",
+      "name": "Murad",
+      "surname": "III",
+      "birthDate": "1546",
+      "deathDate": "1595",
+      "nickname": "Murad III",
+      "tags": [
+        "v"
+      ],
+      "raw": "Murad III @murad3 \"Murad III\" [v] (1546-1595)"
+    },
+    {
+      "id": "safiye_sultan",
+      "explicitId": "safiye_sultan",
+      "displayName": "Safiye Sultan",
+      "name": "Safiye",
+      "surname": "Sultan",
+      "tags": [],
+      "raw": "Safiye Sultan @safiye_sultan"
+    },
+    {
+      "id": "mehmed3",
+      "explicitId": "mehmed3",
+      "displayName": "Mehmed III",
+      "name": "Mehmed",
+      "surname": "III",
+      "birthDate": "1566",
+      "deathDate": "1603",
+      "nickname": "Mehmed III",
+      "tags": [
+        "v"
+      ],
+      "raw": "Mehmed III @mehmed3 \"Mehmed III\" [v] (1566-1603)"
+    },
+    {
+      "id": "handan_sultan",
+      "explicitId": "handan_sultan",
+      "displayName": "Handan Sultan",
+      "name": "Handan",
+      "surname": "Sultan",
+      "tags": [],
+      "raw": "Handan Sultan @handan_sultan"
+    },
+    {
+      "id": "ahmed1",
+      "explicitId": "ahmed1",
+      "displayName": "Ahmed I",
+      "name": "Ahmed",
+      "surname": "I",
+      "birthDate": "1590",
+      "deathDate": "1617",
+      "nickname": "Ahmed I",
+      "tags": [
+        "v"
+      ],
+      "raw": "Ahmed I @ahmed1 \"Ahmed I\" [v] (1590-1617)"
+    },
+    {
+      "id": "mahfiruz_hatun",
+      "explicitId": "mahfiruz_hatun",
+      "displayName": "Mahfiruz Hatun",
+      "name": "Mahfiruz",
+      "surname": "Hatun",
+      "tags": [],
+      "raw": "Mahfiruz Hatun @mahfiruz_hatun"
+    },
+    {
+      "id": "osman2",
+      "explicitId": "osman2",
+      "displayName": "Osman II",
+      "name": "Osman",
+      "surname": "II",
+      "birthDate": "1604",
+      "deathDate": "1622",
+      "nickname": "Osman II",
+      "tags": [
+        "v"
+      ],
+      "raw": "Osman II @osman2 \"Osman II\" [v] (1604-1622)"
+    },
+    {
+      "id": "kosem_sultan",
+      "explicitId": "kosem_sultan",
+      "displayName": "Kösem Sultan",
+      "name": "Kösem",
+      "surname": "Sultan",
+      "tags": [],
+      "raw": "Kösem Sultan @kosem_sultan"
+    },
+    {
+      "id": "murad4",
+      "explicitId": "murad4",
+      "displayName": "Murad IV",
+      "name": "Murad",
+      "surname": "IV",
+      "birthDate": "1612",
+      "deathDate": "1640",
+      "nickname": "Murad IV",
+      "tags": [
+        "v"
+      ],
+      "raw": "Murad IV @murad4 \"Murad IV\" [v] (1612-1640)"
+    },
+    {
+      "id": "ibrahim1",
+      "explicitId": "ibrahim1",
+      "displayName": "İbrahim",
+      "name": "İbrahim",
+      "surname": "",
+      "birthDate": "1615",
+      "deathDate": "1648",
+      "nickname": "İbrahim I",
+      "tags": [
+        "v"
+      ],
+      "raw": "İbrahim @ibrahim1 \"İbrahim I\" [v] (1615-1648)"
+    },
+    {
+      "id": "turhan_sultan",
+      "explicitId": "turhan_sultan",
+      "displayName": "Turhan Sultan",
+      "name": "Turhan",
+      "surname": "Sultan",
+      "tags": [],
+      "raw": "Turhan Sultan @turhan_sultan"
+    },
+    {
+      "id": "mehmed4",
+      "explicitId": "mehmed4",
+      "displayName": "Mehmed IV",
+      "name": "Mehmed",
+      "surname": "IV",
+      "birthDate": "1642",
+      "deathDate": "1693",
+      "nickname": "Mehmed IV",
+      "tags": [
+        "v"
+      ],
+      "raw": "Mehmed IV @mehmed4 \"Mehmed IV\" [v] (1642-1693)"
+    },
+    {
+      "id": "rabia_gulnus",
+      "explicitId": "rabia_gulnus",
+      "displayName": "Rabia Gülnuş Sultan",
+      "name": "Rabia Gülnuş",
+      "surname": "Sultan",
+      "tags": [],
+      "raw": "Rabia Gülnuş Sultan @rabia_gulnus"
+    },
+    {
+      "id": "mustafa2",
+      "explicitId": "mustafa2",
+      "displayName": "Mustafa II",
+      "name": "Mustafa",
+      "surname": "II",
+      "birthDate": "1664",
+      "deathDate": "1703",
+      "nickname": "Mustafa II",
+      "tags": [
+        "v"
+      ],
+      "raw": "Mustafa II @mustafa2 \"Mustafa II\" [v] (1664-1703)"
+    },
+    {
+      "id": "saliha_sultan",
+      "explicitId": "saliha_sultan",
+      "displayName": "Saliha Sultan",
+      "name": "Saliha",
+      "surname": "Sultan",
+      "tags": [],
+      "raw": "Saliha Sultan @saliha_sultan"
+    },
+    {
+      "id": "mahmud1",
+      "explicitId": "mahmud1",
+      "displayName": "Mahmud I",
+      "name": "Mahmud",
+      "surname": "I",
+      "birthDate": "1696",
+      "deathDate": "1754",
+      "nickname": "Mahmud I",
+      "tags": [
+        "v"
+      ],
+      "raw": "Mahmud I @mahmud1 \"Mahmud I\" [v] (1696-1754)"
+    },
+    {
+      "id": "sehsuvar_sultan",
+      "explicitId": "sehsuvar_sultan",
+      "displayName": "Şehsuvar Sultan",
+      "name": "Şehsuvar",
+      "surname": "Sultan",
+      "tags": [],
+      "raw": "Şehsuvar Sultan @sehsuvar_sultan"
+    },
+    {
+      "id": "osman3",
+      "explicitId": "osman3",
+      "displayName": "Osman III",
+      "name": "Osman",
+      "surname": "III",
+      "birthDate": "1699",
+      "deathDate": "1757",
+      "nickname": "Osman III",
+      "tags": [
+        "v"
+      ],
+      "raw": "Osman III @osman3 \"Osman III\" [v] (1699-1757)"
+    },
+    {
+      "id": "ahmed3",
+      "explicitId": "ahmed3",
+      "displayName": "Ahmed III",
+      "name": "Ahmed",
+      "surname": "III",
+      "birthDate": "1673",
+      "deathDate": "1736",
+      "nickname": "Ahmed III",
+      "tags": [
+        "v"
+      ],
+      "raw": "Ahmed III @ahmed3 \"Ahmed III\" [v] (1673-1736)"
+    },
+    {
+      "id": "mihrisah_kadin_1",
+      "explicitId": "mihrisah_kadin_1",
+      "displayName": "Mihrişah Kadın",
+      "name": "Mihrişah",
+      "surname": "Kadın",
+      "tags": [],
+      "raw": "Mihrişah Kadın @mihrisah_kadin_1"
+    },
+    {
+      "id": "mustafa3",
+      "explicitId": "mustafa3",
+      "displayName": "Mustafa III",
+      "name": "Mustafa",
+      "surname": "III",
+      "birthDate": "1717",
+      "deathDate": "1774",
+      "nickname": "Mustafa III",
+      "tags": [
+        "v"
+      ],
+      "raw": "Mustafa III @mustafa3 \"Mustafa III\" [v] (1717-1774)"
+    },
+    {
+      "id": "mihrisah_sultan_2",
+      "explicitId": "mihrisah_sultan_2",
+      "displayName": "Mihrişah Sultan",
+      "name": "Mihrişah",
+      "surname": "Sultan",
+      "tags": [],
+      "raw": "Mihrişah Sultan @mihrisah_sultan_2"
+    },
+    {
+      "id": "selim3",
+      "explicitId": "selim3",
+      "displayName": "Selim III",
+      "name": "Selim",
+      "surname": "III",
+      "birthDate": "1761",
+      "deathDate": "1808",
+      "nickname": "Selim III",
+      "tags": [
+        "v"
+      ],
+      "raw": "Selim III @selim3 \"Selim III\" [v] (1761-1808)"
+    },
+    {
+      "id": "rabia_sermi",
+      "explicitId": "rabia_sermi",
+      "displayName": "Rabia Şermi Kadın",
+      "name": "Rabia Şermi",
+      "surname": "Kadın",
+      "tags": [],
+      "raw": "Rabia Şermi Kadın @rabia_sermi"
+    },
+    {
+      "id": "abdulhamid1",
+      "explicitId": "abdulhamid1",
+      "displayName": "Abdülhamid I",
+      "name": "Abdülhamid",
+      "surname": "I",
+      "birthDate": "1725",
+      "deathDate": "1789",
+      "nickname": "Abdülhamid I",
+      "tags": [
+        "v"
+      ],
+      "raw": "Abdülhamid I @abdulhamid1 \"Abdülhamid I\" [v] (1725-1789)"
+    },
+    {
+      "id": "sineperver_sultan",
+      "explicitId": "sineperver_sultan",
+      "displayName": "Sineperver Sultan",
+      "name": "Sineperver",
+      "surname": "Sultan",
+      "tags": [],
+      "raw": "Sineperver Sultan @sineperver_sultan"
+    },
+    {
+      "id": "mustafa4",
+      "explicitId": "mustafa4",
+      "displayName": "Mustafa IV",
+      "name": "Mustafa",
+      "surname": "IV",
+      "birthDate": "1779",
+      "deathDate": "1808",
+      "nickname": "Mustafa IV",
+      "tags": [
+        "v"
+      ],
+      "raw": "Mustafa IV @mustafa4 \"Mustafa IV\" [v] (1779-1808)"
+    },
+    {
+      "id": "naksidil_sultan",
+      "explicitId": "naksidil_sultan",
+      "displayName": "Nakşidil Sultan",
+      "name": "Nakşidil",
+      "surname": "Sultan",
+      "tags": [],
+      "raw": "Nakşidil Sultan @naksidil_sultan"
+    },
+    {
+      "id": "mahmud2",
+      "explicitId": "mahmud2",
+      "displayName": "Mahmud II",
+      "name": "Mahmud",
+      "surname": "II",
+      "birthDate": "1785",
+      "deathDate": "1839",
+      "nickname": "Mahmud II",
+      "tags": [
+        "v"
+      ],
+      "raw": "Mahmud II @mahmud2 \"Mahmud II\" [v] (1785-1839)"
+    },
+    {
+      "id": "bezmialem_sultan",
+      "explicitId": "bezmialem_sultan",
+      "displayName": "Bezmiâlem Sultan",
+      "name": "Bezmiâlem",
+      "surname": "Sultan",
+      "tags": [],
+      "raw": "Bezmiâlem Sultan @bezmialem_sultan"
+    },
+    {
+      "id": "abdulmecid1",
+      "explicitId": "abdulmecid1",
+      "displayName": "Abdülmecid I",
+      "name": "Abdülmecid",
+      "surname": "I",
+      "birthDate": "1823",
+      "deathDate": "1861",
+      "nickname": "Abdülmecid I",
+      "tags": [
+        "v"
+      ],
+      "raw": "Abdülmecid I @abdulmecid1 \"Abdülmecid I\" [v] (1823-1861)"
+    },
+    {
+      "id": "sevkefza_kadin",
+      "explicitId": "sevkefza_kadin",
+      "displayName": "Şevkefza Kadın",
+      "name": "Şevkefza",
+      "surname": "Kadın",
+      "tags": [],
+      "raw": "Şevkefza Kadın @sevkefza_kadin"
+    },
+    {
+      "id": "murad5",
+      "explicitId": "murad5",
+      "displayName": "Murad V",
+      "name": "Murad",
+      "surname": "V",
+      "birthDate": "1840",
+      "deathDate": "1904",
+      "nickname": "Murad V",
+      "tags": [
+        "v"
+      ],
+      "raw": "Murad V @murad5 \"Murad V\" [v] (1840-1904)"
+    },
+    {
+      "id": "tirimujgan_kadin",
+      "explicitId": "tirimujgan_kadin",
+      "displayName": "Tirimüjgan Kadın",
+      "name": "Tirimüjgan",
+      "surname": "Kadın",
+      "tags": [],
+      "raw": "Tirimüjgan Kadın @tirimujgan_kadin"
+    },
+    {
+      "id": "abdulhamid2",
+      "explicitId": "abdulhamid2",
+      "displayName": "Abdülhamid II",
+      "name": "Abdülhamid",
+      "surname": "II",
+      "birthDate": "1842",
+      "deathDate": "1918",
+      "nickname": "Abdülhamid II",
+      "tags": [
+        "v"
+      ],
+      "raw": "Abdülhamid II @abdulhamid2 \"Abdülhamid II\" [v] (1842-1918)"
+    },
+    {
+      "id": "gulcemal_kadin",
+      "explicitId": "gulcemal_kadin",
+      "displayName": "Gülcemal Kadın",
+      "name": "Gülcemal",
+      "surname": "Kadın",
+      "tags": [],
+      "raw": "Gülcemal Kadın @gulcemal_kadin"
+    },
+    {
+      "id": "mehmed5",
+      "explicitId": "mehmed5",
+      "displayName": "Mehmed V Reşad",
+      "name": "Mehmed V",
+      "surname": "Reşad",
+      "birthDate": "1844",
+      "deathDate": "1918",
+      "nickname": "Mehmed V",
+      "tags": [
+        "v"
+      ],
+      "raw": "Mehmed V Reşad @mehmed5 \"Mehmed V\" [v] (1844-1918)"
+    },
+    {
+      "id": "gulustu_hanim",
+      "explicitId": "gulustu_hanim",
+      "displayName": "Gülüstü Hanım",
+      "name": "Gülüstü",
+      "surname": "Hanım",
+      "tags": [],
+      "raw": "Gülüstü Hanım @gulustu_hanim"
+    },
+    {
+      "id": "mehmed6",
+      "explicitId": "mehmed6",
+      "displayName": "Mehmed VI Vahideddin",
+      "name": "Mehmed VI",
+      "surname": "Vahideddin",
+      "birthDate": "1861",
+      "deathDate": "1926",
+      "nickname": "Mehmed VI",
+      "tags": [
+        "v"
+      ],
+      "raw": "Mehmed VI Vahideddin @mehmed6 \"Mehmed VI\" [v] (1861-1926)"
+    },
+    {
+      "id": "pertevniyal_sultan",
+      "explicitId": "pertevniyal_sultan",
+      "displayName": "Pertevniyal Sultan",
+      "name": "Pertevniyal",
+      "surname": "Sultan",
+      "tags": [],
+      "raw": "Pertevniyal Sultan @pertevniyal_sultan"
+    },
+    {
+      "id": "abdulaziz",
+      "explicitId": "abdulaziz",
+      "displayName": "Abdülaziz",
+      "name": "Abdülaziz",
+      "surname": "",
+      "birthDate": "1830",
+      "deathDate": "1876",
+      "nickname": "Abdülaziz",
+      "tags": [
+        "v"
+      ],
+      "raw": "Abdülaziz @abdulaziz \"Abdülaziz\" [v] (1830-1876)"
+    },
+    {
+      "id": "hayranidil_kadin",
+      "explicitId": "hayranidil_kadin",
+      "displayName": "Hayranıdil Kadın",
+      "name": "Hayranıdil",
+      "surname": "Kadın",
+      "tags": [],
+      "raw": "Hayranıdil Kadın @hayranidil_kadin"
+    },
+    {
+      "id": "abdulmecid2",
+      "explicitId": "abdulmecid2",
+      "displayName": "Abdülmecid II",
+      "name": "Abdülmecid",
+      "surname": "II",
+      "birthDate": "1868",
+      "deathDate": "1944",
+      "nickname": "Last Caliph",
+      "tags": [
+        "v"
+      ],
+      "raw": "Abdülmecid II @abdulmecid2 \"Last Caliph\" [v] (1868-1944)"
+    },
+    {
+      "id": "saliha_dilasub",
+      "explicitId": "saliha_dilasub",
+      "displayName": "Saliha Dilaşub Sultan",
+      "name": "Saliha Dilaşub",
+      "surname": "Sultan",
+      "tags": [],
+      "raw": "Saliha Dilaşub Sultan @saliha_dilasub"
+    },
+    {
+      "id": "suleyman2",
+      "explicitId": "suleyman2",
+      "displayName": "Süleyman II",
+      "name": "Süleyman",
+      "surname": "II",
+      "birthDate": "1642",
+      "deathDate": "1691",
+      "nickname": "Süleyman II",
+      "tags": [
+        "v"
+      ],
+      "raw": "Süleyman II @suleyman2 \"Süleyman II\" [v] (1642-1691)"
+    },
+    {
+      "id": "hatice_muazzez",
+      "explicitId": "hatice_muazzez",
+      "displayName": "Hatice Muazzez Sultan",
+      "name": "Hatice Muazzez",
+      "surname": "Sultan",
+      "tags": [],
+      "raw": "Hatice Muazzez Sultan @hatice_muazzez"
+    },
+    {
+      "id": "ahmed2",
+      "explicitId": "ahmed2",
+      "displayName": "Ahmed II",
+      "name": "Ahmed",
+      "surname": "II",
+      "birthDate": "1643",
+      "deathDate": "1695",
+      "nickname": "Ahmed II",
+      "tags": [
+        "v"
+      ],
+      "raw": "Ahmed II @ahmed2 \"Ahmed II\" [v] (1643-1695)"
+    },
+    {
+      "id": "halime_sultan",
+      "explicitId": "halime_sultan",
+      "displayName": "Halime Sultan",
+      "name": "Halime",
+      "surname": "Sultan",
+      "tags": [],
+      "raw": "Halime Sultan @halime_sultan"
+    },
+    {
+      "id": "mustafa1",
+      "explicitId": "mustafa1",
+      "displayName": "Mustafa I",
+      "name": "Mustafa",
+      "surname": "I",
+      "birthDate": "1591",
+      "deathDate": "1639",
+      "nickname": "Mustafa I",
+      "tags": [
+        "v"
+      ],
+      "raw": "Mustafa I @mustafa1 \"Mustafa I\" [v] (1591-1639)"
+    },
+    {
+      "id": "sehzade_bayezid",
+      "explicitId": "sehzade_bayezid",
+      "displayName": "Bayezid Şehzade",
+      "name": "Bayezid",
+      "surname": "Şehzade",
+      "birthDate": "1525",
+      "deathDate": "1561",
+      "tags": [],
+      "raw": "Bayezid Şehzade @sehzade_bayezid (1525-1561)"
+    }
+  ],
+  "unions": [
+    {
+      "id": "u1",
+      "kind": "current",
+      "partnerIds": [
+        "osman1",
+        "malhun_hatun"
+      ],
+      "line": 5,
+      "anchorPersonId": "osman1"
+    },
+    {
+      "id": "u2",
+      "kind": "current",
+      "partnerIds": [
+        "orhan1",
+        "nilufer_hatun"
+      ],
+      "line": 7,
+      "anchorPersonId": "orhan1"
+    },
+    {
+      "id": "u3",
+      "kind": "current",
+      "partnerIds": [
+        "murad1",
+        "gulcicek_hatun"
+      ],
+      "line": 9,
+      "anchorPersonId": "murad1"
+    },
+    {
+      "id": "u4",
+      "kind": "current",
+      "partnerIds": [
+        "bayezid1",
+        "devlet_hatun"
+      ],
+      "line": 11,
+      "anchorPersonId": "bayezid1"
+    },
+    {
+      "id": "u5",
+      "kind": "current",
+      "partnerIds": [
+        "mehmed1",
+        "emine_hatun"
+      ],
+      "line": 13,
+      "anchorPersonId": "mehmed1"
+    },
+    {
+      "id": "u6",
+      "kind": "current",
+      "partnerIds": [
+        "murad2",
+        "huma_hatun"
+      ],
+      "line": 15,
+      "anchorPersonId": "murad2"
+    },
+    {
+      "id": "u7",
+      "kind": "current",
+      "partnerIds": [
+        "mehmed2",
+        "gulbahar_hatun_1"
+      ],
+      "line": 17,
+      "anchorPersonId": "mehmed2"
+    },
+    {
+      "id": "u8",
+      "kind": "current",
+      "partnerIds": [
+        "bayezid2",
+        "gulbahar_hatun_2"
+      ],
+      "line": 19,
+      "anchorPersonId": "bayezid2"
+    },
+    {
+      "id": "u9",
+      "kind": "current",
+      "partnerIds": [
+        "selim1",
+        "hafsa_sultan"
+      ],
+      "line": 21,
+      "anchorPersonId": "selim1"
+    },
+    {
+      "id": "u10",
+      "kind": "current",
+      "partnerIds": [
+        "suleyman1",
+        "hurrem_sultan"
+      ],
+      "line": 23,
+      "anchorPersonId": "suleyman1"
+    },
+    {
+      "id": "u11",
+      "kind": "current",
+      "partnerIds": [
+        "selim2",
+        "nurbanu_sultan"
+      ],
+      "line": 26,
+      "anchorPersonId": "selim2"
+    },
+    {
+      "id": "u12",
+      "kind": "current",
+      "partnerIds": [
+        "murad3",
+        "safiye_sultan"
+      ],
+      "line": 28,
+      "anchorPersonId": "murad3"
+    },
+    {
+      "id": "u13",
+      "kind": "current",
+      "partnerIds": [
+        "mehmed3",
+        "handan_sultan"
+      ],
+      "line": 30,
+      "anchorPersonId": "mehmed3"
+    },
+    {
+      "id": "u14",
+      "kind": "current",
+      "partnerIds": [
+        "ahmed1",
+        "mahfiruz_hatun"
+      ],
+      "line": 32,
+      "anchorPersonId": "ahmed1"
+    },
+    {
+      "id": "u15",
+      "kind": "current",
+      "partnerIds": [
+        "ahmed1",
+        "kosem_sultan"
+      ],
+      "line": 34,
+      "anchorPersonId": "ahmed1"
+    },
+    {
+      "id": "u16",
+      "kind": "current",
+      "partnerIds": [
+        "ibrahim1",
+        "turhan_sultan"
+      ],
+      "line": 37,
+      "anchorPersonId": "ibrahim1"
+    },
+    {
+      "id": "u17",
+      "kind": "current",
+      "partnerIds": [
+        "mehmed4",
+        "rabia_gulnus"
+      ],
+      "line": 39,
+      "anchorPersonId": "mehmed4"
+    },
+    {
+      "id": "u18",
+      "kind": "current",
+      "partnerIds": [
+        "mustafa2",
+        "saliha_sultan"
+      ],
+      "line": 41,
+      "anchorPersonId": "mustafa2"
+    },
+    {
+      "id": "u19",
+      "kind": "current",
+      "partnerIds": [
+        "mustafa2",
+        "sehsuvar_sultan"
+      ],
+      "line": 43,
+      "anchorPersonId": "mustafa2"
+    },
+    {
+      "id": "u20",
+      "kind": "current",
+      "partnerIds": [
+        "ahmed3",
+        "mihrisah_kadin_1"
+      ],
+      "line": 46,
+      "anchorPersonId": "ahmed3"
+    },
+    {
+      "id": "u21",
+      "kind": "current",
+      "partnerIds": [
+        "mustafa3",
+        "mihrisah_sultan_2"
+      ],
+      "line": 48,
+      "anchorPersonId": "mustafa3"
+    },
+    {
+      "id": "u22",
+      "kind": "current",
+      "partnerIds": [
+        "ahmed3",
+        "rabia_sermi"
+      ],
+      "line": 50,
+      "anchorPersonId": "ahmed3"
+    },
+    {
+      "id": "u23",
+      "kind": "current",
+      "partnerIds": [
+        "abdulhamid1",
+        "sineperver_sultan"
+      ],
+      "line": 52,
+      "anchorPersonId": "abdulhamid1"
+    },
+    {
+      "id": "u24",
+      "kind": "current",
+      "partnerIds": [
+        "abdulhamid1",
+        "naksidil_sultan"
+      ],
+      "line": 54,
+      "anchorPersonId": "abdulhamid1"
+    },
+    {
+      "id": "u25",
+      "kind": "current",
+      "partnerIds": [
+        "mahmud2",
+        "bezmialem_sultan"
+      ],
+      "line": 56,
+      "anchorPersonId": "mahmud2"
+    },
+    {
+      "id": "u26",
+      "kind": "current",
+      "partnerIds": [
+        "abdulmecid1",
+        "sevkefza_kadin"
+      ],
+      "line": 58,
+      "anchorPersonId": "abdulmecid1"
+    },
+    {
+      "id": "u27",
+      "kind": "current",
+      "partnerIds": [
+        "abdulmecid1",
+        "tirimujgan_kadin"
+      ],
+      "line": 60,
+      "anchorPersonId": "abdulmecid1"
+    },
+    {
+      "id": "u28",
+      "kind": "current",
+      "partnerIds": [
+        "abdulmecid1",
+        "gulcemal_kadin"
+      ],
+      "line": 62,
+      "anchorPersonId": "abdulmecid1"
+    },
+    {
+      "id": "u29",
+      "kind": "current",
+      "partnerIds": [
+        "abdulmecid1",
+        "gulustu_hanim"
+      ],
+      "line": 64,
+      "anchorPersonId": "abdulmecid1"
+    },
+    {
+      "id": "u30",
+      "kind": "current",
+      "partnerIds": [
+        "mahmud2",
+        "pertevniyal_sultan"
+      ],
+      "line": 66,
+      "anchorPersonId": "mahmud2"
+    },
+    {
+      "id": "u31",
+      "kind": "current",
+      "partnerIds": [
+        "abdulaziz",
+        "hayranidil_kadin"
+      ],
+      "line": 68,
+      "anchorPersonId": "abdulaziz"
+    },
+    {
+      "id": "u32",
+      "kind": "current",
+      "partnerIds": [
+        "ibrahim1",
+        "saliha_dilasub"
+      ],
+      "line": 70,
+      "anchorPersonId": "ibrahim1"
+    },
+    {
+      "id": "u33",
+      "kind": "current",
+      "partnerIds": [
+        "ibrahim1",
+        "hatice_muazzez"
+      ],
+      "line": 72,
+      "anchorPersonId": "ibrahim1"
+    },
+    {
+      "id": "u34",
+      "kind": "current",
+      "partnerIds": [
+        "mehmed3",
+        "halime_sultan"
+      ],
+      "line": 74,
+      "anchorPersonId": "mehmed3"
+    }
+  ],
+  "childRelations": [
+    {
+      "id": "c1",
+      "unionId": "u1",
+      "childId": "orhan1",
+      "kind": "biological",
+      "line": 6
+    },
+    {
+      "id": "c2",
+      "unionId": "u2",
+      "childId": "murad1",
+      "kind": "biological",
+      "line": 8
+    },
+    {
+      "id": "c3",
+      "unionId": "u3",
+      "childId": "bayezid1",
+      "kind": "biological",
+      "line": 10
+    },
+    {
+      "id": "c4",
+      "unionId": "u4",
+      "childId": "mehmed1",
+      "kind": "biological",
+      "line": 12
+    },
+    {
+      "id": "c5",
+      "unionId": "u5",
+      "childId": "murad2",
+      "kind": "biological",
+      "line": 14
+    },
+    {
+      "id": "c6",
+      "unionId": "u6",
+      "childId": "mehmed2",
+      "kind": "biological",
+      "line": 16
+    },
+    {
+      "id": "c7",
+      "unionId": "u7",
+      "childId": "bayezid2",
+      "kind": "biological",
+      "line": 18
+    },
+    {
+      "id": "c8",
+      "unionId": "u8",
+      "childId": "selim1",
+      "kind": "biological",
+      "line": 20
+    },
+    {
+      "id": "c9",
+      "unionId": "u9",
+      "childId": "suleyman1",
+      "kind": "biological",
+      "line": 22
+    },
+    {
+      "id": "c10",
+      "unionId": "u10",
+      "childId": "mihrimah_sultan",
+      "kind": "biological",
+      "line": 24
+    },
+    {
+      "id": "c11",
+      "unionId": "u10",
+      "childId": "selim2",
+      "kind": "biological",
+      "line": 25
+    },
+    {
+      "id": "c12",
+      "unionId": "u11",
+      "childId": "murad3",
+      "kind": "biological",
+      "line": 27
+    },
+    {
+      "id": "c13",
+      "unionId": "u12",
+      "childId": "mehmed3",
+      "kind": "biological",
+      "line": 29
+    },
+    {
+      "id": "c14",
+      "unionId": "u13",
+      "childId": "ahmed1",
+      "kind": "biological",
+      "line": 31
+    },
+    {
+      "id": "c15",
+      "unionId": "u14",
+      "childId": "osman2",
+      "kind": "biological",
+      "line": 33
+    },
+    {
+      "id": "c16",
+      "unionId": "u15",
+      "childId": "murad4",
+      "kind": "biological",
+      "line": 35
+    },
+    {
+      "id": "c17",
+      "unionId": "u15",
+      "childId": "ibrahim1",
+      "kind": "biological",
+      "line": 36
+    },
+    {
+      "id": "c18",
+      "unionId": "u16",
+      "childId": "mehmed4",
+      "kind": "biological",
+      "line": 38
+    },
+    {
+      "id": "c19",
+      "unionId": "u17",
+      "childId": "mustafa2",
+      "kind": "biological",
+      "line": 40
+    },
+    {
+      "id": "c20",
+      "unionId": "u18",
+      "childId": "mahmud1",
+      "kind": "biological",
+      "line": 42
+    },
+    {
+      "id": "c21",
+      "unionId": "u19",
+      "childId": "osman3",
+      "kind": "biological",
+      "line": 44
+    },
+    {
+      "id": "c22",
+      "unionId": "u17",
+      "childId": "ahmed3",
+      "kind": "biological",
+      "line": 45
+    },
+    {
+      "id": "c23",
+      "unionId": "u20",
+      "childId": "mustafa3",
+      "kind": "biological",
+      "line": 47
+    },
+    {
+      "id": "c24",
+      "unionId": "u21",
+      "childId": "selim3",
+      "kind": "biological",
+      "line": 49
+    },
+    {
+      "id": "c25",
+      "unionId": "u22",
+      "childId": "abdulhamid1",
+      "kind": "biological",
+      "line": 51
+    },
+    {
+      "id": "c26",
+      "unionId": "u23",
+      "childId": "mustafa4",
+      "kind": "biological",
+      "line": 53
+    },
+    {
+      "id": "c27",
+      "unionId": "u24",
+      "childId": "mahmud2",
+      "kind": "biological",
+      "line": 55
+    },
+    {
+      "id": "c28",
+      "unionId": "u25",
+      "childId": "abdulmecid1",
+      "kind": "biological",
+      "line": 57
+    },
+    {
+      "id": "c29",
+      "unionId": "u26",
+      "childId": "murad5",
+      "kind": "biological",
+      "line": 59
+    },
+    {
+      "id": "c30",
+      "unionId": "u27",
+      "childId": "abdulhamid2",
+      "kind": "biological",
+      "line": 61
+    },
+    {
+      "id": "c31",
+      "unionId": "u28",
+      "childId": "mehmed5",
+      "kind": "biological",
+      "line": 63
+    },
+    {
+      "id": "c32",
+      "unionId": "u29",
+      "childId": "mehmed6",
+      "kind": "biological",
+      "line": 65
+    },
+    {
+      "id": "c33",
+      "unionId": "u30",
+      "childId": "abdulaziz",
+      "kind": "biological",
+      "line": 67
+    },
+    {
+      "id": "c34",
+      "unionId": "u31",
+      "childId": "abdulmecid2",
+      "kind": "biological",
+      "line": 69
+    },
+    {
+      "id": "c35",
+      "unionId": "u32",
+      "childId": "suleyman2",
+      "kind": "biological",
+      "line": 71
+    },
+    {
+      "id": "c36",
+      "unionId": "u33",
+      "childId": "ahmed2",
+      "kind": "biological",
+      "line": 73
+    },
+    {
+      "id": "c37",
+      "unionId": "u34",
+      "childId": "mustafa1",
+      "kind": "biological",
+      "line": 75
+    },
+    {
+      "id": "c38",
+      "unionId": "u10",
+      "childId": "sehzade_bayezid",
+      "kind": "biological",
+      "line": 76
+    }
+  ],
+  "roots": [
+    {
+      "kind": "person",
+      "personId": "osman1",
+      "line": 4,
+      "incomingRelationKind": "biological",
+      "unions": [
+        {
+          "kind": "union",
+          "unionId": "u1",
+          "line": 5,
+          "children": [
+            {
+              "kind": "person",
+              "personId": "orhan1",
+              "line": 6,
+              "incomingRelationKind": "biological",
+              "unions": [
+                {
+                  "kind": "union",
+                  "unionId": "u2",
+                  "line": 7,
+                  "children": [
+                    {
+                      "kind": "person",
+                      "personId": "murad1",
+                      "line": 8,
+                      "incomingRelationKind": "biological",
+                      "unions": [
+                        {
+                          "kind": "union",
+                          "unionId": "u3",
+                          "line": 9,
+                          "children": [
+                            {
+                              "kind": "person",
+                              "personId": "bayezid1",
+                              "line": 10,
+                              "incomingRelationKind": "biological",
+                              "unions": [
+                                {
+                                  "kind": "union",
+                                  "unionId": "u4",
+                                  "line": 11,
+                                  "children": [
+                                    {
+                                      "kind": "person",
+                                      "personId": "mehmed1",
+                                      "line": 12,
+                                      "incomingRelationKind": "biological",
+                                      "unions": [
+                                        {
+                                          "kind": "union",
+                                          "unionId": "u5",
+                                          "line": 13,
+                                          "children": [
+                                            {
+                                              "kind": "person",
+                                              "personId": "murad2",
+                                              "line": 14,
+                                              "incomingRelationKind": "biological",
+                                              "unions": [
+                                                {
+                                                  "kind": "union",
+                                                  "unionId": "u6",
+                                                  "line": 15,
+                                                  "children": [
+                                                    {
+                                                      "kind": "person",
+                                                      "personId": "mehmed2",
+                                                      "line": 16,
+                                                      "incomingRelationKind": "biological",
+                                                      "unions": [
+                                                        {
+                                                          "kind": "union",
+                                                          "unionId": "u7",
+                                                          "line": 17,
+                                                          "children": [
+                                                            {
+                                                              "kind": "person",
+                                                              "personId": "bayezid2",
+                                                              "line": 18,
+                                                              "incomingRelationKind": "biological",
+                                                              "unions": [
+                                                                {
+                                                                  "kind": "union",
+                                                                  "unionId": "u8",
+                                                                  "line": 19,
+                                                                  "children": [
+                                                                    {
+                                                                      "kind": "person",
+                                                                      "personId": "selim1",
+                                                                      "line": 20,
+                                                                      "incomingRelationKind": "biological",
+                                                                      "unions": [
+                                                                        {
+                                                                          "kind": "union",
+                                                                          "unionId": "u9",
+                                                                          "line": 21,
+                                                                          "children": [
+                                                                            {
+                                                                              "kind": "person",
+                                                                              "personId": "suleyman1",
+                                                                              "line": 22,
+                                                                              "incomingRelationKind": "biological",
+                                                                              "unions": [
+                                                                                {
+                                                                                  "kind": "union",
+                                                                                  "unionId": "u10",
+                                                                                  "line": 23,
+                                                                                  "children": [
+                                                                                    {
+                                                                                      "kind": "person",
+                                                                                      "personId": "mihrimah_sultan",
+                                                                                      "line": 24,
+                                                                                      "incomingRelationKind": "biological",
+                                                                                      "unions": []
+                                                                                    },
+                                                                                    {
+                                                                                      "kind": "person",
+                                                                                      "personId": "selim2",
+                                                                                      "line": 25,
+                                                                                      "incomingRelationKind": "biological",
+                                                                                      "unions": [
+                                                                                        {
+                                                                                          "kind": "union",
+                                                                                          "unionId": "u11",
+                                                                                          "line": 26,
+                                                                                          "children": [
+                                                                                            {
+                                                                                              "kind": "person",
+                                                                                              "personId": "murad3",
+                                                                                              "line": 27,
+                                                                                              "incomingRelationKind": "biological",
+                                                                                              "unions": [
+                                                                                                {
+                                                                                                  "kind": "union",
+                                                                                                  "unionId": "u12",
+                                                                                                  "line": 28,
+                                                                                                  "children": [
+                                                                                                    {
+                                                                                                      "kind": "person",
+                                                                                                      "personId": "mehmed3",
+                                                                                                      "line": 29,
+                                                                                                      "incomingRelationKind": "biological",
+                                                                                                      "unions": [
+                                                                                                        {
+                                                                                                          "kind": "union",
+                                                                                                          "unionId": "u13",
+                                                                                                          "line": 30,
+                                                                                                          "children": [
+                                                                                                            {
+                                                                                                              "kind": "person",
+                                                                                                              "personId": "ahmed1",
+                                                                                                              "line": 31,
+                                                                                                              "incomingRelationKind": "biological",
+                                                                                                              "unions": [
+                                                                                                                {
+                                                                                                                  "kind": "union",
+                                                                                                                  "unionId": "u14",
+                                                                                                                  "line": 32,
+                                                                                                                  "children": [
+                                                                                                                    {
+                                                                                                                      "kind": "person",
+                                                                                                                      "personId": "osman2",
+                                                                                                                      "line": 33,
+                                                                                                                      "incomingRelationKind": "biological",
+                                                                                                                      "unions": []
+                                                                                                                    }
+                                                                                                                  ]
+                                                                                                                },
+                                                                                                                {
+                                                                                                                  "kind": "union",
+                                                                                                                  "unionId": "u15",
+                                                                                                                  "line": 34,
+                                                                                                                  "children": [
+                                                                                                                    {
+                                                                                                                      "kind": "person",
+                                                                                                                      "personId": "murad4",
+                                                                                                                      "line": 35,
+                                                                                                                      "incomingRelationKind": "biological",
+                                                                                                                      "unions": []
+                                                                                                                    },
+                                                                                                                    {
+                                                                                                                      "kind": "person",
+                                                                                                                      "personId": "ibrahim1",
+                                                                                                                      "line": 36,
+                                                                                                                      "incomingRelationKind": "biological",
+                                                                                                                      "unions": [
+                                                                                                                        {
+                                                                                                                          "kind": "union",
+                                                                                                                          "unionId": "u16",
+                                                                                                                          "line": 37,
+                                                                                                                          "children": [
+                                                                                                                            {
+                                                                                                                              "kind": "person",
+                                                                                                                              "personId": "mehmed4",
+                                                                                                                              "line": 38,
+                                                                                                                              "incomingRelationKind": "biological",
+                                                                                                                              "unions": [
+                                                                                                                                {
+                                                                                                                                  "kind": "union",
+                                                                                                                                  "unionId": "u17",
+                                                                                                                                  "line": 39,
+                                                                                                                                  "children": [
+                                                                                                                                    {
+                                                                                                                                      "kind": "person",
+                                                                                                                                      "personId": "mustafa2",
+                                                                                                                                      "line": 40,
+                                                                                                                                      "incomingRelationKind": "biological",
+                                                                                                                                      "unions": [
+                                                                                                                                        {
+                                                                                                                                          "kind": "union",
+                                                                                                                                          "unionId": "u18",
+                                                                                                                                          "line": 41,
+                                                                                                                                          "children": [
+                                                                                                                                            {
+                                                                                                                                              "kind": "person",
+                                                                                                                                              "personId": "mahmud1",
+                                                                                                                                              "line": 42,
+                                                                                                                                              "incomingRelationKind": "biological",
+                                                                                                                                              "unions": []
+                                                                                                                                            }
+                                                                                                                                          ]
+                                                                                                                                        },
+                                                                                                                                        {
+                                                                                                                                          "kind": "union",
+                                                                                                                                          "unionId": "u19",
+                                                                                                                                          "line": 43,
+                                                                                                                                          "children": [
+                                                                                                                                            {
+                                                                                                                                              "kind": "person",
+                                                                                                                                              "personId": "osman3",
+                                                                                                                                              "line": 44,
+                                                                                                                                              "incomingRelationKind": "biological",
+                                                                                                                                              "unions": []
+                                                                                                                                            }
+                                                                                                                                          ]
+                                                                                                                                        }
+                                                                                                                                      ]
+                                                                                                                                    },
+                                                                                                                                    {
+                                                                                                                                      "kind": "person",
+                                                                                                                                      "personId": "ahmed3",
+                                                                                                                                      "line": 45,
+                                                                                                                                      "incomingRelationKind": "biological",
+                                                                                                                                      "unions": [
+                                                                                                                                        {
+                                                                                                                                          "kind": "union",
+                                                                                                                                          "unionId": "u20",
+                                                                                                                                          "line": 46,
+                                                                                                                                          "children": [
+                                                                                                                                            {
+                                                                                                                                              "kind": "person",
+                                                                                                                                              "personId": "mustafa3",
+                                                                                                                                              "line": 47,
+                                                                                                                                              "incomingRelationKind": "biological",
+                                                                                                                                              "unions": [
+                                                                                                                                                {
+                                                                                                                                                  "kind": "union",
+                                                                                                                                                  "unionId": "u21",
+                                                                                                                                                  "line": 48,
+                                                                                                                                                  "children": [
+                                                                                                                                                    {
+                                                                                                                                                      "kind": "person",
+                                                                                                                                                      "personId": "selim3",
+                                                                                                                                                      "line": 49,
+                                                                                                                                                      "incomingRelationKind": "biological",
+                                                                                                                                                      "unions": []
+                                                                                                                                                    }
+                                                                                                                                                  ]
+                                                                                                                                                }
+                                                                                                                                              ]
+                                                                                                                                            }
+                                                                                                                                          ]
+                                                                                                                                        },
+                                                                                                                                        {
+                                                                                                                                          "kind": "union",
+                                                                                                                                          "unionId": "u22",
+                                                                                                                                          "line": 50,
+                                                                                                                                          "children": [
+                                                                                                                                            {
+                                                                                                                                              "kind": "person",
+                                                                                                                                              "personId": "abdulhamid1",
+                                                                                                                                              "line": 51,
+                                                                                                                                              "incomingRelationKind": "biological",
+                                                                                                                                              "unions": [
+                                                                                                                                                {
+                                                                                                                                                  "kind": "union",
+                                                                                                                                                  "unionId": "u23",
+                                                                                                                                                  "line": 52,
+                                                                                                                                                  "children": [
+                                                                                                                                                    {
+                                                                                                                                                      "kind": "person",
+                                                                                                                                                      "personId": "mustafa4",
+                                                                                                                                                      "line": 53,
+                                                                                                                                                      "incomingRelationKind": "biological",
+                                                                                                                                                      "unions": []
+                                                                                                                                                    }
+                                                                                                                                                  ]
+                                                                                                                                                },
+                                                                                                                                                {
+                                                                                                                                                  "kind": "union",
+                                                                                                                                                  "unionId": "u24",
+                                                                                                                                                  "line": 54,
+                                                                                                                                                  "children": [
+                                                                                                                                                    {
+                                                                                                                                                      "kind": "person",
+                                                                                                                                                      "personId": "mahmud2",
+                                                                                                                                                      "line": 55,
+                                                                                                                                                      "incomingRelationKind": "biological",
+                                                                                                                                                      "unions": [
+                                                                                                                                                        {
+                                                                                                                                                          "kind": "union",
+                                                                                                                                                          "unionId": "u25",
+                                                                                                                                                          "line": 56,
+                                                                                                                                                          "children": [
+                                                                                                                                                            {
+                                                                                                                                                              "kind": "person",
+                                                                                                                                                              "personId": "abdulmecid1",
+                                                                                                                                                              "line": 57,
+                                                                                                                                                              "incomingRelationKind": "biological",
+                                                                                                                                                              "unions": [
+                                                                                                                                                                {
+                                                                                                                                                                  "kind": "union",
+                                                                                                                                                                  "unionId": "u26",
+                                                                                                                                                                  "line": 58,
+                                                                                                                                                                  "children": [
+                                                                                                                                                                    {
+                                                                                                                                                                      "kind": "person",
+                                                                                                                                                                      "personId": "murad5",
+                                                                                                                                                                      "line": 59,
+                                                                                                                                                                      "incomingRelationKind": "biological",
+                                                                                                                                                                      "unions": []
+                                                                                                                                                                    }
+                                                                                                                                                                  ]
+                                                                                                                                                                },
+                                                                                                                                                                {
+                                                                                                                                                                  "kind": "union",
+                                                                                                                                                                  "unionId": "u27",
+                                                                                                                                                                  "line": 60,
+                                                                                                                                                                  "children": [
+                                                                                                                                                                    {
+                                                                                                                                                                      "kind": "person",
+                                                                                                                                                                      "personId": "abdulhamid2",
+                                                                                                                                                                      "line": 61,
+                                                                                                                                                                      "incomingRelationKind": "biological",
+                                                                                                                                                                      "unions": []
+                                                                                                                                                                    }
+                                                                                                                                                                  ]
+                                                                                                                                                                },
+                                                                                                                                                                {
+                                                                                                                                                                  "kind": "union",
+                                                                                                                                                                  "unionId": "u28",
+                                                                                                                                                                  "line": 62,
+                                                                                                                                                                  "children": [
+                                                                                                                                                                    {
+                                                                                                                                                                      "kind": "person",
+                                                                                                                                                                      "personId": "mehmed5",
+                                                                                                                                                                      "line": 63,
+                                                                                                                                                                      "incomingRelationKind": "biological",
+                                                                                                                                                                      "unions": []
+                                                                                                                                                                    }
+                                                                                                                                                                  ]
+                                                                                                                                                                },
+                                                                                                                                                                {
+                                                                                                                                                                  "kind": "union",
+                                                                                                                                                                  "unionId": "u29",
+                                                                                                                                                                  "line": 64,
+                                                                                                                                                                  "children": [
+                                                                                                                                                                    {
+                                                                                                                                                                      "kind": "person",
+                                                                                                                                                                      "personId": "mehmed6",
+                                                                                                                                                                      "line": 65,
+                                                                                                                                                                      "incomingRelationKind": "biological",
+                                                                                                                                                                      "unions": []
+                                                                                                                                                                    }
+                                                                                                                                                                  ]
+                                                                                                                                                                }
+                                                                                                                                                              ]
+                                                                                                                                                            }
+                                                                                                                                                          ]
+                                                                                                                                                        },
+                                                                                                                                                        {
+                                                                                                                                                          "kind": "union",
+                                                                                                                                                          "unionId": "u30",
+                                                                                                                                                          "line": 66,
+                                                                                                                                                          "children": [
+                                                                                                                                                            {
+                                                                                                                                                              "kind": "person",
+                                                                                                                                                              "personId": "abdulaziz",
+                                                                                                                                                              "line": 67,
+                                                                                                                                                              "incomingRelationKind": "biological",
+                                                                                                                                                              "unions": [
+                                                                                                                                                                {
+                                                                                                                                                                  "kind": "union",
+                                                                                                                                                                  "unionId": "u31",
+                                                                                                                                                                  "line": 68,
+                                                                                                                                                                  "children": [
+                                                                                                                                                                    {
+                                                                                                                                                                      "kind": "person",
+                                                                                                                                                                      "personId": "abdulmecid2",
+                                                                                                                                                                      "line": 69,
+                                                                                                                                                                      "incomingRelationKind": "biological",
+                                                                                                                                                                      "unions": []
+                                                                                                                                                                    }
+                                                                                                                                                                  ]
+                                                                                                                                                                }
+                                                                                                                                                              ]
+                                                                                                                                                            }
+                                                                                                                                                          ]
+                                                                                                                                                        }
+                                                                                                                                                      ]
+                                                                                                                                                    }
+                                                                                                                                                  ]
+                                                                                                                                                }
+                                                                                                                                              ]
+                                                                                                                                            }
+                                                                                                                                          ]
+                                                                                                                                        }
+                                                                                                                                      ]
+                                                                                                                                    }
+                                                                                                                                  ]
+                                                                                                                                }
+                                                                                                                              ]
+                                                                                                                            }
+                                                                                                                          ]
+                                                                                                                        },
+                                                                                                                        {
+                                                                                                                          "kind": "union",
+                                                                                                                          "unionId": "u32",
+                                                                                                                          "line": 70,
+                                                                                                                          "children": [
+                                                                                                                            {
+                                                                                                                              "kind": "person",
+                                                                                                                              "personId": "suleyman2",
+                                                                                                                              "line": 71,
+                                                                                                                              "incomingRelationKind": "biological",
+                                                                                                                              "unions": []
+                                                                                                                            }
+                                                                                                                          ]
+                                                                                                                        },
+                                                                                                                        {
+                                                                                                                          "kind": "union",
+                                                                                                                          "unionId": "u33",
+                                                                                                                          "line": 72,
+                                                                                                                          "children": [
+                                                                                                                            {
+                                                                                                                              "kind": "person",
+                                                                                                                              "personId": "ahmed2",
+                                                                                                                              "line": 73,
+                                                                                                                              "incomingRelationKind": "biological",
+                                                                                                                              "unions": []
+                                                                                                                            }
+                                                                                                                          ]
+                                                                                                                        }
+                                                                                                                      ]
+                                                                                                                    }
+                                                                                                                  ]
+                                                                                                                }
+                                                                                                              ]
+                                                                                                            }
+                                                                                                          ]
+                                                                                                        },
+                                                                                                        {
+                                                                                                          "kind": "union",
+                                                                                                          "unionId": "u34",
+                                                                                                          "line": 74,
+                                                                                                          "children": [
+                                                                                                            {
+                                                                                                              "kind": "person",
+                                                                                                              "personId": "mustafa1",
+                                                                                                              "line": 75,
+                                                                                                              "incomingRelationKind": "biological",
+                                                                                                              "unions": []
+                                                                                                            }
+                                                                                                          ]
+                                                                                                        }
+                                                                                                      ]
+                                                                                                    }
+                                                                                                  ]
+                                                                                                }
+                                                                                              ]
+                                                                                            }
+                                                                                          ]
+                                                                                        }
+                                                                                      ]
+                                                                                    },
+                                                                                    {
+                                                                                      "kind": "person",
+                                                                                      "personId": "sehzade_bayezid",
+                                                                                      "line": 76,
+                                                                                      "incomingRelationKind": "biological",
+                                                                                      "unions": []
+                                                                                    }
+                                                                                  ]
+                                                                                }
+                                                                              ]
+                                                                            }
+                                                                          ]
+                                                                        }
+                                                                      ]
+                                                                    }
+                                                                  ]
+                                                                }
+                                                              ]
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

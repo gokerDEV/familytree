@@ -1,0 +1,1644 @@
+{
+  "version": 1,
+  "title": "House Lannister",
+  "persons": [
+    {
+      "id": "lann_the_clever",
+      "explicitId": "lann_the_clever",
+      "displayName": "Lann the Clever",
+      "name": "Lann the",
+      "surname": "Clever",
+      "birthDate": "Age of Heroes",
+      "nickname": "Founder of House Lannister",
+      "tags": [
+        "m:legend"
+      ],
+      "raw": "Lann the Clever @lann_the_clever \"Founder of House Lannister\" [m:legend] (Age of Heroes)"
+    },
+    {
+      "id": "lann_consort",
+      "explicitId": "lann_consort",
+      "displayName": "Unknown Consort",
+      "name": "Unknown",
+      "surname": "Consort",
+      "tags": [],
+      "raw": "Unknown Consort @lann_consort"
+    },
+    {
+      "id": "kings_of_the_rock",
+      "explicitId": "kings_of_the_rock",
+      "displayName": "Kings of the Rock",
+      "name": "Kings of the",
+      "surname": "Rock",
+      "info": "Ancient Lannister kings, many generations omitted",
+      "tags": [
+        "m:line"
+      ],
+      "raw": "Kings of the Rock @kings_of_the_rock [m:line] {Ancient Lannister kings, many generations omitted}"
+    },
+    {
+      "id": "loreon1",
+      "explicitId": "loreon1",
+      "displayName": "Loreon I Lannister",
+      "name": "Loreon I",
+      "surname": "Lannister",
+      "birthDate": "?-?",
+      "nickname": "King of the Rock",
+      "tags": [
+        "v"
+      ],
+      "raw": "Loreon I Lannister @loreon1 \"King of the Rock\" [v] (?-?)"
+    },
+    {
+      "id": "lancel1",
+      "explicitId": "lancel1",
+      "displayName": "Lancel I Lannister",
+      "name": "Lancel I",
+      "surname": "Lannister",
+      "birthDate": "?-?",
+      "nickname": "King of the Rock",
+      "tags": [
+        "v"
+      ],
+      "raw": "Lancel I Lannister @lancel1 \"King of the Rock\" [v] (?-?)"
+    },
+    {
+      "id": "gerold_goldenhand",
+      "explicitId": "gerold_goldenhand",
+      "displayName": "Gerold Lannister",
+      "name": "Gerold",
+      "surname": "Lannister",
+      "birthDate": "?-?",
+      "nickname": "Goldenhand",
+      "tags": [
+        "v"
+      ],
+      "raw": "Gerold Lannister @gerold_goldenhand \"Goldenhand\" [v] (?-?)"
+    },
+    {
+      "id": "loren1",
+      "explicitId": "loren1",
+      "displayName": "Loren I Lannister",
+      "name": "Loren I",
+      "surname": "Lannister",
+      "birthDate": "?-?",
+      "nickname": "The Last King of the Rock",
+      "tags": [
+        "v"
+      ],
+      "raw": "Loren I Lannister @loren1 \"The Last King of the Rock\" [v] (?-?)"
+    },
+    {
+      "id": "loren1_queen",
+      "explicitId": "loren1_queen",
+      "displayName": "Unknown Queen",
+      "name": "Unknown",
+      "surname": "Queen",
+      "tags": [],
+      "raw": "Unknown Queen @loren1_queen"
+    },
+    {
+      "id": "lords_casterly_rock",
+      "explicitId": "lords_casterly_rock",
+      "displayName": "Lords of Casterly Rock",
+      "name": "Lords of Casterly",
+      "surname": "Rock",
+      "info": "Post-conquest Lannister line",
+      "tags": [
+        "m:line"
+      ],
+      "raw": "Lords of Casterly Rock @lords_casterly_rock [m:line] {Post-conquest Lannister line}"
+    },
+    {
+      "id": "damon_lannister",
+      "explicitId": "damon_lannister",
+      "displayName": "Damon Lannister",
+      "name": "Damon",
+      "surname": "Lannister",
+      "birthDate": "?-?",
+      "nickname": "The Grey Lion",
+      "tags": [
+        "v"
+      ],
+      "raw": "Damon Lannister @damon_lannister \"The Grey Lion\" [v] (?-?)"
+    },
+    {
+      "id": "damon_lady",
+      "explicitId": "damon_lady",
+      "displayName": "Unknown Lady",
+      "name": "Unknown",
+      "surname": "Lady",
+      "tags": [],
+      "raw": "Unknown Lady @damon_lady"
+    },
+    {
+      "id": "gerold_lannister",
+      "explicitId": "gerold_lannister",
+      "displayName": "Gerold Lannister",
+      "name": "Gerold",
+      "surname": "Lannister",
+      "birthDate": "?-?",
+      "nickname": "The Golden",
+      "tags": [
+        "v"
+      ],
+      "raw": "Gerold Lannister @gerold_lannister \"The Golden\" [v] (?-?)"
+    },
+    {
+      "id": "rohanne_webber",
+      "explicitId": "rohanne_webber",
+      "displayName": "Rohanne Webber",
+      "name": "Rohanne",
+      "surname": "Webber",
+      "birthDate": "?-?",
+      "nickname": "The Red Widow",
+      "tags": [],
+      "raw": "Rohanne Webber @rohanne_webber \"The Red Widow\" (?-?)"
+    },
+    {
+      "id": "tytos_lannister",
+      "explicitId": "tytos_lannister",
+      "displayName": "Tytos Lannister",
+      "name": "Tytos",
+      "surname": "Lannister",
+      "birthDate": "220-267 AC",
+      "tags": [
+        "v"
+      ],
+      "raw": "Tytos Lannister @tytos_lannister [v] (220-267 AC)"
+    },
+    {
+      "id": "jeyne_marbrand",
+      "explicitId": "jeyne_marbrand",
+      "displayName": "Jeyne Marbrand",
+      "name": "Jeyne",
+      "surname": "Marbrand",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Jeyne Marbrand @jeyne_marbrand (?-?)"
+    },
+    {
+      "id": "tywin_lannister",
+      "explicitId": "tywin_lannister",
+      "displayName": "Tywin Lannister",
+      "name": "Tywin",
+      "surname": "Lannister",
+      "birthDate": "242-300 AC",
+      "nickname": "The Old Lion",
+      "tags": [
+        "v"
+      ],
+      "raw": "Tywin Lannister @tywin_lannister \"The Old Lion\" [v] (242-300 AC)"
+    },
+    {
+      "id": "joanna_lannister",
+      "explicitId": "joanna_lannister",
+      "displayName": "Joanna Lannister",
+      "name": "Joanna",
+      "surname": "Lannister",
+      "birthDate": "?-273 AC",
+      "tags": [],
+      "raw": "Joanna Lannister @joanna_lannister (?-273 AC)"
+    },
+    {
+      "id": "cersei_lannister",
+      "explicitId": "cersei_lannister",
+      "displayName": "Cersei Lannister",
+      "name": "Cersei",
+      "surname": "Lannister",
+      "birthDate": "266 AC",
+      "tags": [
+        "v",
+        "m:secret"
+      ],
+      "raw": "Cersei Lannister @cersei_lannister [v] (266 AC)"
+    },
+    {
+      "id": "robert_baratheon",
+      "explicitId": "robert_baratheon",
+      "displayName": "Robert Baratheon",
+      "name": "Robert",
+      "surname": "Baratheon",
+      "birthDate": "262-298 AC",
+      "tags": [
+        "v"
+      ],
+      "raw": "Robert Baratheon @robert_baratheon [v] (262-298 AC)"
+    },
+    {
+      "id": "joffrey_baratheon",
+      "explicitId": "joffrey_baratheon",
+      "displayName": "Joffrey Baratheon",
+      "name": "Joffrey",
+      "surname": "Baratheon",
+      "birthDate": "286-300 AC",
+      "tags": [
+        "v",
+        "m:secret"
+      ],
+      "raw": "Joffrey Baratheon @joffrey_baratheon [v] (286-300 AC)"
+    },
+    {
+      "id": "myrcella_baratheon",
+      "explicitId": "myrcella_baratheon",
+      "displayName": "Myrcella Baratheon",
+      "name": "Myrcella",
+      "surname": "Baratheon",
+      "birthDate": "290-300 AC",
+      "tags": [
+        "m:secret"
+      ],
+      "raw": "Myrcella Baratheon @myrcella_baratheon (290-300 AC)"
+    },
+    {
+      "id": "tommen_baratheon",
+      "explicitId": "tommen_baratheon",
+      "displayName": "Tommen Baratheon",
+      "name": "Tommen",
+      "surname": "Baratheon",
+      "birthDate": "291-300 AC",
+      "tags": [
+        "v",
+        "m:secret"
+      ],
+      "raw": "Tommen Baratheon @tommen_baratheon [v] (291-300 AC)"
+    },
+    {
+      "id": "jaime_lannister",
+      "explicitId": "jaime_lannister",
+      "displayName": "Jaime Lannister",
+      "name": "Jaime",
+      "surname": "Lannister",
+      "birthDate": "266 AC",
+      "nickname": "Kingslayer",
+      "tags": [
+        "m:secret"
+      ],
+      "raw": "Jaime Lannister @jaime_lannister \"Kingslayer\" [m:secret] (266 AC)"
+    },
+    {
+      "id": "lancel_lannister",
+      "explicitId": "lancel_lannister",
+      "displayName": "Lancel Lannister",
+      "name": "Lancel",
+      "surname": "Lannister",
+      "birthDate": "282-300 AC",
+      "info": "show/political scandal",
+      "tags": [],
+      "raw": "Lancel Lannister @lancel_lannister (282-300 AC) {show/political scandal}"
+    },
+    {
+      "id": "tyrion_lannister",
+      "explicitId": "tyrion_lannister",
+      "displayName": "Tyrion Lannister",
+      "name": "Tyrion",
+      "surname": "Lannister",
+      "birthDate": "273 AC",
+      "nickname": "The Imp",
+      "tags": [
+        "m:exiled"
+      ],
+      "raw": "Tyrion Lannister @tyrion_lannister \"The Imp\" [m:exiled] (273 AC)"
+    },
+    {
+      "id": "tysha",
+      "explicitId": "tysha",
+      "displayName": "Tysha",
+      "name": "Tysha",
+      "surname": "",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Tysha @tysha (?-?)"
+    },
+    {
+      "id": "sansa_stark",
+      "explicitId": "sansa_stark",
+      "displayName": "Sansa Stark",
+      "name": "Sansa",
+      "surname": "Stark",
+      "birthDate": "286 AC",
+      "tags": [],
+      "raw": "Sansa Stark @sansa_stark (286 AC)"
+    },
+    {
+      "id": "shae",
+      "explicitId": "shae",
+      "displayName": "Shae",
+      "name": "Shae",
+      "surname": "",
+      "birthDate": "?-300 AC",
+      "info": "lover, not spouse",
+      "tags": [],
+      "raw": "Shae @shae (?-300 AC) {lover, not spouse}"
+    },
+    {
+      "id": "kevan_lannister",
+      "explicitId": "kevan_lannister",
+      "displayName": "Kevan Lannister",
+      "name": "Kevan",
+      "surname": "Lannister",
+      "birthDate": "244-300 AC",
+      "tags": [],
+      "raw": "Kevan Lannister @kevan_lannister (244-300 AC)"
+    },
+    {
+      "id": "dorna_swyft",
+      "explicitId": "dorna_swyft",
+      "displayName": "Dorna Swyft",
+      "name": "Dorna",
+      "surname": "Swyft",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Dorna Swyft @dorna_swyft (?-?)"
+    },
+    {
+      "id": "amerei_frey",
+      "explicitId": "amerei_frey",
+      "displayName": "Amerei Frey",
+      "name": "Amerei",
+      "surname": "Frey",
+      "birthDate": "?-?",
+      "nickname": "Gatehouse Ami",
+      "tags": [],
+      "raw": "Amerei Frey @amerei_frey \"Gatehouse Ami\" (?-?)"
+    },
+    {
+      "id": "willem_lannister",
+      "explicitId": "willem_lannister",
+      "displayName": "Willem Lannister",
+      "name": "Willem",
+      "surname": "Lannister",
+      "birthDate": "?-299 AC",
+      "tags": [],
+      "raw": "Willem Lannister @willem_lannister (?-299 AC)"
+    },
+    {
+      "id": "martyn_lannister",
+      "explicitId": "martyn_lannister",
+      "displayName": "Martyn Lannister",
+      "name": "Martyn",
+      "surname": "Lannister",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Martyn Lannister @martyn_lannister (?-?)"
+    },
+    {
+      "id": "janei_lannister",
+      "explicitId": "janei_lannister",
+      "displayName": "Janei Lannister",
+      "name": "Janei",
+      "surname": "Lannister",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Janei Lannister @janei_lannister (?-?)"
+    },
+    {
+      "id": "genna_lannister",
+      "explicitId": "genna_lannister",
+      "displayName": "Genna Lannister",
+      "name": "Genna",
+      "surname": "Lannister",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Genna Lannister @genna_lannister (?-?)"
+    },
+    {
+      "id": "emmon_frey",
+      "explicitId": "emmon_frey",
+      "displayName": "Emmon Frey",
+      "name": "Emmon",
+      "surname": "Frey",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Emmon Frey @emmon_frey (?-?)"
+    },
+    {
+      "id": "cleos_frey",
+      "explicitId": "cleos_frey",
+      "displayName": "Cleos Frey",
+      "name": "Cleos",
+      "surname": "Frey",
+      "birthDate": "?-299 AC",
+      "tags": [],
+      "raw": "Cleos Frey @cleos_frey (?-299 AC)"
+    },
+    {
+      "id": "jeyne_darry",
+      "explicitId": "jeyne_darry",
+      "displayName": "Jeyne Darry",
+      "name": "Jeyne",
+      "surname": "Darry",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Jeyne Darry @jeyne_darry (?-?)"
+    },
+    {
+      "id": "tywin_frey",
+      "explicitId": "tywin_frey",
+      "displayName": "Tywin Frey",
+      "name": "Tywin",
+      "surname": "Frey",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Tywin Frey @tywin_frey (?-?)"
+    },
+    {
+      "id": "willem_frey",
+      "explicitId": "willem_frey",
+      "displayName": "Willem Frey",
+      "name": "Willem",
+      "surname": "Frey",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Willem Frey @willem_frey (?-?)"
+    },
+    {
+      "id": "lyonel_frey",
+      "explicitId": "lyonel_frey",
+      "displayName": "Lyonel Frey",
+      "name": "Lyonel",
+      "surname": "Frey",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Lyonel Frey @lyonel_frey (?-?)"
+    },
+    {
+      "id": "tion_frey",
+      "explicitId": "tion_frey",
+      "displayName": "Tion Frey",
+      "name": "Tion",
+      "surname": "Frey",
+      "birthDate": "?-299 AC",
+      "tags": [],
+      "raw": "Tion Frey @tion_frey (?-299 AC)"
+    },
+    {
+      "id": "walder_frey_son_emmon",
+      "explicitId": "walder_frey_son_emmon",
+      "displayName": "Walder Frey",
+      "name": "Walder",
+      "surname": "Frey",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Walder Frey @walder_frey_son_emmon (?-?)"
+    },
+    {
+      "id": "tygett_lannister",
+      "explicitId": "tygett_lannister",
+      "displayName": "Tygett Lannister",
+      "name": "Tygett",
+      "surname": "Lannister",
+      "birthDate": "250-?",
+      "tags": [],
+      "raw": "Tygett Lannister @tygett_lannister (250-?)"
+    },
+    {
+      "id": "darlessa_marbrand",
+      "explicitId": "darlessa_marbrand",
+      "displayName": "Darlessa Marbrand",
+      "name": "Darlessa",
+      "surname": "Marbrand",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Darlessa Marbrand @darlessa_marbrand (?-?)"
+    },
+    {
+      "id": "tyrek_lannister",
+      "explicitId": "tyrek_lannister",
+      "displayName": "Tyrek Lannister",
+      "name": "Tyrek",
+      "surname": "Lannister",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Tyrek Lannister @tyrek_lannister (?-?)"
+    },
+    {
+      "id": "ermesande_hayford",
+      "explicitId": "ermesande_hayford",
+      "displayName": "Ermesande Hayford",
+      "name": "Ermesande",
+      "surname": "Hayford",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Ermesande Hayford @ermesande_hayford (?-?)"
+    },
+    {
+      "id": "gerion_lannister",
+      "explicitId": "gerion_lannister",
+      "displayName": "Gerion Lannister",
+      "name": "Gerion",
+      "surname": "Lannister",
+      "birthDate": "255-?",
+      "tags": [],
+      "raw": "Gerion Lannister @gerion_lannister (255-?)"
+    },
+    {
+      "id": "briony",
+      "explicitId": "briony",
+      "displayName": "Briony",
+      "name": "Briony",
+      "surname": "",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Briony @briony (?-?)"
+    },
+    {
+      "id": "joy_hill",
+      "explicitId": "joy_hill",
+      "displayName": "Joy Hill",
+      "name": "Joy",
+      "surname": "Hill",
+      "birthDate": "?-?",
+      "info": "bastard daughter",
+      "tags": [],
+      "raw": "Joy Hill @joy_hill (?-?) {bastard daughter}"
+    },
+    {
+      "id": "jason_lannister",
+      "explicitId": "jason_lannister",
+      "displayName": "Jason Lannister",
+      "name": "Jason",
+      "surname": "Lannister",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Jason Lannister @jason_lannister (?-?)"
+    },
+    {
+      "id": "tion_lannister",
+      "explicitId": "tion_lannister",
+      "displayName": "Tion Lannister",
+      "name": "Tion",
+      "surname": "Lannister",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Tion Lannister @tion_lannister (?-?)"
+    },
+    {
+      "id": "tywald_lannister",
+      "explicitId": "tywald_lannister",
+      "displayName": "Tywald Lannister",
+      "name": "Tywald",
+      "surname": "Lannister",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Tywald Lannister @tywald_lannister (?-?)"
+    },
+    {
+      "id": "cerelle_lannister",
+      "explicitId": "cerelle_lannister",
+      "displayName": "Cerelle Lannister",
+      "name": "Cerelle",
+      "surname": "Lannister",
+      "birthDate": "?-?",
+      "tags": [],
+      "raw": "Cerelle Lannister @cerelle_lannister (?-?)"
+    }
+  ],
+  "unions": [
+    {
+      "id": "u1",
+      "kind": "current",
+      "partnerIds": [
+        "lann_the_clever",
+        "lann_consort"
+      ],
+      "line": 5,
+      "anchorPersonId": "lann_the_clever"
+    },
+    {
+      "id": "implicit-kings_of_the_rock-loreon1-7",
+      "kind": "current",
+      "partnerIds": [
+        "kings_of_the_rock"
+      ],
+      "line": 7,
+      "anchorPersonId": "kings_of_the_rock"
+    },
+    {
+      "id": "implicit-kings_of_the_rock-lancel1-8",
+      "kind": "current",
+      "partnerIds": [
+        "kings_of_the_rock"
+      ],
+      "line": 8,
+      "anchorPersonId": "kings_of_the_rock"
+    },
+    {
+      "id": "implicit-kings_of_the_rock-gerold_goldenhand-9",
+      "kind": "current",
+      "partnerIds": [
+        "kings_of_the_rock"
+      ],
+      "line": 9,
+      "anchorPersonId": "kings_of_the_rock"
+    },
+    {
+      "id": "implicit-kings_of_the_rock-loren1-10",
+      "kind": "current",
+      "partnerIds": [
+        "kings_of_the_rock"
+      ],
+      "line": 10,
+      "anchorPersonId": "kings_of_the_rock"
+    },
+    {
+      "id": "u6",
+      "kind": "current",
+      "partnerIds": [
+        "loren1",
+        "loren1_queen"
+      ],
+      "line": 11,
+      "anchorPersonId": "loren1"
+    },
+    {
+      "id": "implicit-lords_casterly_rock-damon_lannister-13",
+      "kind": "current",
+      "partnerIds": [
+        "lords_casterly_rock"
+      ],
+      "line": 13,
+      "anchorPersonId": "lords_casterly_rock"
+    },
+    {
+      "id": "u8",
+      "kind": "current",
+      "partnerIds": [
+        "damon_lannister",
+        "damon_lady"
+      ],
+      "line": 14,
+      "anchorPersonId": "damon_lannister"
+    },
+    {
+      "id": "u9",
+      "kind": "current",
+      "partnerIds": [
+        "gerold_lannister",
+        "rohanne_webber"
+      ],
+      "line": 16,
+      "anchorPersonId": "gerold_lannister"
+    },
+    {
+      "id": "u10",
+      "kind": "current",
+      "partnerIds": [
+        "tytos_lannister",
+        "jeyne_marbrand"
+      ],
+      "line": 18,
+      "anchorPersonId": "tytos_lannister"
+    },
+    {
+      "id": "u11",
+      "kind": "current",
+      "partnerIds": [
+        "tywin_lannister",
+        "joanna_lannister"
+      ],
+      "line": 20,
+      "anchorPersonId": "tywin_lannister"
+    },
+    {
+      "id": "u12",
+      "kind": "current",
+      "partnerIds": [
+        "cersei_lannister",
+        "robert_baratheon"
+      ],
+      "line": 22,
+      "anchorPersonId": "cersei_lannister"
+    },
+    {
+      "id": "u13",
+      "kind": "current",
+      "partnerIds": [
+        "cersei_lannister",
+        "jaime_lannister"
+      ],
+      "line": 26,
+      "anchorPersonId": "cersei_lannister"
+    },
+    {
+      "id": "u14",
+      "kind": "current",
+      "partnerIds": [
+        "cersei_lannister",
+        "lancel_lannister"
+      ],
+      "line": 30,
+      "anchorPersonId": "cersei_lannister"
+    },
+    {
+      "id": "u15",
+      "kind": "current",
+      "partnerIds": [
+        "jaime_lannister",
+        "cersei_lannister"
+      ],
+      "line": 32,
+      "anchorPersonId": "jaime_lannister"
+    },
+    {
+      "id": "u16",
+      "kind": "former",
+      "partnerIds": [
+        "tyrion_lannister",
+        "tysha"
+      ],
+      "line": 37,
+      "anchorPersonId": "tyrion_lannister"
+    },
+    {
+      "id": "u17",
+      "kind": "former",
+      "partnerIds": [
+        "tyrion_lannister",
+        "sansa_stark"
+      ],
+      "line": 38,
+      "anchorPersonId": "tyrion_lannister"
+    },
+    {
+      "id": "implicit-tyrion_lannister-shae-39",
+      "kind": "current",
+      "partnerIds": [
+        "tyrion_lannister"
+      ],
+      "line": 39,
+      "anchorPersonId": "tyrion_lannister"
+    },
+    {
+      "id": "u19",
+      "kind": "current",
+      "partnerIds": [
+        "kevan_lannister",
+        "dorna_swyft"
+      ],
+      "line": 41,
+      "anchorPersonId": "kevan_lannister"
+    },
+    {
+      "id": "u20",
+      "kind": "current",
+      "partnerIds": [
+        "lancel_lannister",
+        "amerei_frey"
+      ],
+      "line": 43,
+      "anchorPersonId": "lancel_lannister"
+    },
+    {
+      "id": "u21",
+      "kind": "current",
+      "partnerIds": [
+        "genna_lannister",
+        "emmon_frey"
+      ],
+      "line": 48,
+      "anchorPersonId": "genna_lannister"
+    },
+    {
+      "id": "u22",
+      "kind": "current",
+      "partnerIds": [
+        "cleos_frey",
+        "jeyne_darry"
+      ],
+      "line": 50,
+      "anchorPersonId": "cleos_frey"
+    },
+    {
+      "id": "u23",
+      "kind": "current",
+      "partnerIds": [
+        "tygett_lannister",
+        "darlessa_marbrand"
+      ],
+      "line": 57,
+      "anchorPersonId": "tygett_lannister"
+    },
+    {
+      "id": "u24",
+      "kind": "current",
+      "partnerIds": [
+        "tyrek_lannister",
+        "ermesande_hayford"
+      ],
+      "line": 59,
+      "anchorPersonId": "tyrek_lannister"
+    },
+    {
+      "id": "u25",
+      "kind": "current",
+      "partnerIds": [
+        "gerion_lannister",
+        "briony"
+      ],
+      "line": 61,
+      "anchorPersonId": "gerion_lannister"
+    }
+  ],
+  "childRelations": [
+    {
+      "id": "c1",
+      "unionId": "u1",
+      "childId": "kings_of_the_rock",
+      "kind": "biological",
+      "line": 6
+    },
+    {
+      "id": "c2",
+      "parentId": "kings_of_the_rock",
+      "childId": "loreon1",
+      "kind": "biological",
+      "line": 7
+    },
+    {
+      "id": "c3",
+      "parentId": "kings_of_the_rock",
+      "childId": "lancel1",
+      "kind": "biological",
+      "line": 8
+    },
+    {
+      "id": "c4",
+      "parentId": "kings_of_the_rock",
+      "childId": "gerold_goldenhand",
+      "kind": "biological",
+      "line": 9
+    },
+    {
+      "id": "c5",
+      "parentId": "kings_of_the_rock",
+      "childId": "loren1",
+      "kind": "biological",
+      "line": 10
+    },
+    {
+      "id": "c6",
+      "unionId": "u6",
+      "childId": "lords_casterly_rock",
+      "kind": "biological",
+      "line": 12
+    },
+    {
+      "id": "c7",
+      "parentId": "lords_casterly_rock",
+      "childId": "damon_lannister",
+      "kind": "biological",
+      "line": 13
+    },
+    {
+      "id": "c8",
+      "unionId": "u8",
+      "childId": "gerold_lannister",
+      "kind": "biological",
+      "line": 15
+    },
+    {
+      "id": "c9",
+      "unionId": "u9",
+      "childId": "tytos_lannister",
+      "kind": "biological",
+      "line": 17
+    },
+    {
+      "id": "c10",
+      "unionId": "u10",
+      "childId": "tywin_lannister",
+      "kind": "biological",
+      "line": 19
+    },
+    {
+      "id": "c11",
+      "unionId": "u11",
+      "childId": "cersei_lannister",
+      "kind": "biological",
+      "line": 21
+    },
+    {
+      "id": "c12",
+      "unionId": "u12",
+      "childId": "joffrey_baratheon",
+      "kind": "biological",
+      "line": 23
+    },
+    {
+      "id": "c13",
+      "unionId": "u12",
+      "childId": "myrcella_baratheon",
+      "kind": "biological",
+      "line": 24
+    },
+    {
+      "id": "c14",
+      "unionId": "u12",
+      "childId": "tommen_baratheon",
+      "kind": "biological",
+      "line": 25
+    },
+    {
+      "id": "c15",
+      "unionId": "u13",
+      "childId": "joffrey_baratheon",
+      "kind": "biological",
+      "line": 27
+    },
+    {
+      "id": "c16",
+      "unionId": "u13",
+      "childId": "myrcella_baratheon",
+      "kind": "biological",
+      "line": 28
+    },
+    {
+      "id": "c17",
+      "unionId": "u13",
+      "childId": "tommen_baratheon",
+      "kind": "biological",
+      "line": 29
+    },
+    {
+      "id": "c18",
+      "unionId": "u11",
+      "childId": "jaime_lannister",
+      "kind": "biological",
+      "line": 31
+    },
+    {
+      "id": "c19",
+      "unionId": "u15",
+      "childId": "joffrey_baratheon",
+      "kind": "biological",
+      "line": 33
+    },
+    {
+      "id": "c20",
+      "unionId": "u15",
+      "childId": "myrcella_baratheon",
+      "kind": "biological",
+      "line": 34
+    },
+    {
+      "id": "c21",
+      "unionId": "u15",
+      "childId": "tommen_baratheon",
+      "kind": "biological",
+      "line": 35
+    },
+    {
+      "id": "c22",
+      "unionId": "u11",
+      "childId": "tyrion_lannister",
+      "kind": "biological",
+      "line": 36
+    },
+    {
+      "id": "c23",
+      "parentId": "tyrion_lannister",
+      "childId": "shae",
+      "kind": "step",
+      "line": 39
+    },
+    {
+      "id": "c24",
+      "unionId": "u10",
+      "childId": "kevan_lannister",
+      "kind": "biological",
+      "line": 40
+    },
+    {
+      "id": "c25",
+      "unionId": "u19",
+      "childId": "lancel_lannister",
+      "kind": "biological",
+      "line": 42
+    },
+    {
+      "id": "c26",
+      "unionId": "u19",
+      "childId": "willem_lannister",
+      "kind": "biological",
+      "line": 44
+    },
+    {
+      "id": "c27",
+      "unionId": "u19",
+      "childId": "martyn_lannister",
+      "kind": "biological",
+      "line": 45
+    },
+    {
+      "id": "c28",
+      "unionId": "u19",
+      "childId": "janei_lannister",
+      "kind": "biological",
+      "line": 46
+    },
+    {
+      "id": "c29",
+      "unionId": "u10",
+      "childId": "genna_lannister",
+      "kind": "biological",
+      "line": 47
+    },
+    {
+      "id": "c30",
+      "unionId": "u21",
+      "childId": "cleos_frey",
+      "kind": "biological",
+      "line": 49
+    },
+    {
+      "id": "c31",
+      "unionId": "u22",
+      "childId": "tywin_frey",
+      "kind": "biological",
+      "line": 51
+    },
+    {
+      "id": "c32",
+      "unionId": "u22",
+      "childId": "willem_frey",
+      "kind": "biological",
+      "line": 52
+    },
+    {
+      "id": "c33",
+      "unionId": "u21",
+      "childId": "lyonel_frey",
+      "kind": "biological",
+      "line": 53
+    },
+    {
+      "id": "c34",
+      "unionId": "u21",
+      "childId": "tion_frey",
+      "kind": "biological",
+      "line": 54
+    },
+    {
+      "id": "c35",
+      "unionId": "u21",
+      "childId": "walder_frey_son_emmon",
+      "kind": "biological",
+      "line": 55
+    },
+    {
+      "id": "c36",
+      "unionId": "u10",
+      "childId": "tygett_lannister",
+      "kind": "biological",
+      "line": 56
+    },
+    {
+      "id": "c37",
+      "unionId": "u23",
+      "childId": "tyrek_lannister",
+      "kind": "biological",
+      "line": 58
+    },
+    {
+      "id": "c38",
+      "unionId": "u10",
+      "childId": "gerion_lannister",
+      "kind": "biological",
+      "line": 60
+    },
+    {
+      "id": "c39",
+      "unionId": "u25",
+      "childId": "joy_hill",
+      "kind": "biological",
+      "line": 62
+    },
+    {
+      "id": "c40",
+      "unionId": "u9",
+      "childId": "jason_lannister",
+      "kind": "biological",
+      "line": 63
+    },
+    {
+      "id": "c41",
+      "unionId": "u9",
+      "childId": "tion_lannister",
+      "kind": "biological",
+      "line": 64
+    },
+    {
+      "id": "c42",
+      "unionId": "u9",
+      "childId": "tywald_lannister",
+      "kind": "biological",
+      "line": 65
+    },
+    {
+      "id": "c43",
+      "unionId": "u9",
+      "childId": "cerelle_lannister",
+      "kind": "biological",
+      "line": 66
+    }
+  ],
+  "roots": [
+    {
+      "kind": "person",
+      "personId": "lann_the_clever",
+      "line": 4,
+      "incomingRelationKind": "biological",
+      "unions": [
+        {
+          "kind": "union",
+          "unionId": "u1",
+          "line": 5,
+          "children": [
+            {
+              "kind": "person",
+              "personId": "kings_of_the_rock",
+              "line": 6,
+              "incomingRelationKind": "biological",
+              "unions": [
+                {
+                  "kind": "union",
+                  "unionId": "implicit-kings_of_the_rock-loreon1-7",
+                  "line": 7,
+                  "children": [
+                    {
+                      "kind": "person",
+                      "personId": "loreon1",
+                      "line": 7,
+                      "incomingRelationKind": "biological",
+                      "unions": []
+                    }
+                  ]
+                },
+                {
+                  "kind": "union",
+                  "unionId": "implicit-kings_of_the_rock-lancel1-8",
+                  "line": 8,
+                  "children": [
+                    {
+                      "kind": "person",
+                      "personId": "lancel1",
+                      "line": 8,
+                      "incomingRelationKind": "biological",
+                      "unions": []
+                    }
+                  ]
+                },
+                {
+                  "kind": "union",
+                  "unionId": "implicit-kings_of_the_rock-gerold_goldenhand-9",
+                  "line": 9,
+                  "children": [
+                    {
+                      "kind": "person",
+                      "personId": "gerold_goldenhand",
+                      "line": 9,
+                      "incomingRelationKind": "biological",
+                      "unions": []
+                    }
+                  ]
+                },
+                {
+                  "kind": "union",
+                  "unionId": "implicit-kings_of_the_rock-loren1-10",
+                  "line": 10,
+                  "children": [
+                    {
+                      "kind": "person",
+                      "personId": "loren1",
+                      "line": 10,
+                      "incomingRelationKind": "biological",
+                      "unions": [
+                        {
+                          "kind": "union",
+                          "unionId": "u6",
+                          "line": 11,
+                          "children": [
+                            {
+                              "kind": "person",
+                              "personId": "lords_casterly_rock",
+                              "line": 12,
+                              "incomingRelationKind": "biological",
+                              "unions": [
+                                {
+                                  "kind": "union",
+                                  "unionId": "implicit-lords_casterly_rock-damon_lannister-13",
+                                  "line": 13,
+                                  "children": [
+                                    {
+                                      "kind": "person",
+                                      "personId": "damon_lannister",
+                                      "line": 13,
+                                      "incomingRelationKind": "biological",
+                                      "unions": [
+                                        {
+                                          "kind": "union",
+                                          "unionId": "u8",
+                                          "line": 14,
+                                          "children": [
+                                            {
+                                              "kind": "person",
+                                              "personId": "gerold_lannister",
+                                              "line": 15,
+                                              "incomingRelationKind": "biological",
+                                              "unions": [
+                                                {
+                                                  "kind": "union",
+                                                  "unionId": "u9",
+                                                  "line": 16,
+                                                  "children": [
+                                                    {
+                                                      "kind": "person",
+                                                      "personId": "tytos_lannister",
+                                                      "line": 17,
+                                                      "incomingRelationKind": "biological",
+                                                      "unions": [
+                                                        {
+                                                          "kind": "union",
+                                                          "unionId": "u10",
+                                                          "line": 18,
+                                                          "children": [
+                                                            {
+                                                              "kind": "person",
+                                                              "personId": "tywin_lannister",
+                                                              "line": 19,
+                                                              "incomingRelationKind": "biological",
+                                                              "unions": [
+                                                                {
+                                                                  "kind": "union",
+                                                                  "unionId": "u11",
+                                                                  "line": 20,
+                                                                  "children": [
+                                                                    {
+                                                                      "kind": "person",
+                                                                      "personId": "cersei_lannister",
+                                                                      "line": 21,
+                                                                      "incomingRelationKind": "biological",
+                                                                      "unions": [
+                                                                        {
+                                                                          "kind": "union",
+                                                                          "unionId": "u12",
+                                                                          "line": 22,
+                                                                          "children": [
+                                                                            {
+                                                                              "kind": "person",
+                                                                              "personId": "joffrey_baratheon",
+                                                                              "line": 23,
+                                                                              "incomingRelationKind": "biological",
+                                                                              "unions": []
+                                                                            },
+                                                                            {
+                                                                              "kind": "person",
+                                                                              "personId": "myrcella_baratheon",
+                                                                              "line": 24,
+                                                                              "incomingRelationKind": "biological",
+                                                                              "unions": []
+                                                                            },
+                                                                            {
+                                                                              "kind": "person",
+                                                                              "personId": "tommen_baratheon",
+                                                                              "line": 25,
+                                                                              "incomingRelationKind": "biological",
+                                                                              "unions": []
+                                                                            }
+                                                                          ]
+                                                                        },
+                                                                        {
+                                                                          "kind": "union",
+                                                                          "unionId": "u13",
+                                                                          "line": 26,
+                                                                          "children": [
+                                                                            {
+                                                                              "kind": "person",
+                                                                              "personId": "joffrey_baratheon",
+                                                                              "line": 27,
+                                                                              "incomingRelationKind": "biological",
+                                                                              "unions": []
+                                                                            },
+                                                                            {
+                                                                              "kind": "person",
+                                                                              "personId": "myrcella_baratheon",
+                                                                              "line": 28,
+                                                                              "incomingRelationKind": "biological",
+                                                                              "unions": []
+                                                                            },
+                                                                            {
+                                                                              "kind": "person",
+                                                                              "personId": "tommen_baratheon",
+                                                                              "line": 29,
+                                                                              "incomingRelationKind": "biological",
+                                                                              "unions": []
+                                                                            }
+                                                                          ]
+                                                                        },
+                                                                        {
+                                                                          "kind": "union",
+                                                                          "unionId": "u14",
+                                                                          "line": 30,
+                                                                          "children": []
+                                                                        }
+                                                                      ]
+                                                                    },
+                                                                    {
+                                                                      "kind": "person",
+                                                                      "personId": "jaime_lannister",
+                                                                      "line": 31,
+                                                                      "incomingRelationKind": "biological",
+                                                                      "unions": [
+                                                                        {
+                                                                          "kind": "union",
+                                                                          "unionId": "u15",
+                                                                          "line": 32,
+                                                                          "children": [
+                                                                            {
+                                                                              "kind": "person",
+                                                                              "personId": "joffrey_baratheon",
+                                                                              "line": 33,
+                                                                              "incomingRelationKind": "biological",
+                                                                              "unions": []
+                                                                            },
+                                                                            {
+                                                                              "kind": "person",
+                                                                              "personId": "myrcella_baratheon",
+                                                                              "line": 34,
+                                                                              "incomingRelationKind": "biological",
+                                                                              "unions": []
+                                                                            },
+                                                                            {
+                                                                              "kind": "person",
+                                                                              "personId": "tommen_baratheon",
+                                                                              "line": 35,
+                                                                              "incomingRelationKind": "biological",
+                                                                              "unions": []
+                                                                            }
+                                                                          ]
+                                                                        }
+                                                                      ]
+                                                                    },
+                                                                    {
+                                                                      "kind": "person",
+                                                                      "personId": "tyrion_lannister",
+                                                                      "line": 36,
+                                                                      "incomingRelationKind": "biological",
+                                                                      "unions": [
+                                                                        {
+                                                                          "kind": "union",
+                                                                          "unionId": "u16",
+                                                                          "line": 37,
+                                                                          "children": []
+                                                                        },
+                                                                        {
+                                                                          "kind": "union",
+                                                                          "unionId": "u17",
+                                                                          "line": 38,
+                                                                          "children": []
+                                                                        },
+                                                                        {
+                                                                          "kind": "union",
+                                                                          "unionId": "implicit-tyrion_lannister-shae-39",
+                                                                          "line": 39,
+                                                                          "children": [
+                                                                            {
+                                                                              "kind": "person",
+                                                                              "personId": "shae",
+                                                                              "line": 39,
+                                                                              "incomingRelationKind": "step",
+                                                                              "unions": []
+                                                                            }
+                                                                          ]
+                                                                        }
+                                                                      ]
+                                                                    }
+                                                                  ]
+                                                                }
+                                                              ]
+                                                            },
+                                                            {
+                                                              "kind": "person",
+                                                              "personId": "kevan_lannister",
+                                                              "line": 40,
+                                                              "incomingRelationKind": "biological",
+                                                              "unions": [
+                                                                {
+                                                                  "kind": "union",
+                                                                  "unionId": "u19",
+                                                                  "line": 41,
+                                                                  "children": [
+                                                                    {
+                                                                      "kind": "person",
+                                                                      "personId": "lancel_lannister",
+                                                                      "line": 42,
+                                                                      "incomingRelationKind": "biological",
+                                                                      "unions": [
+                                                                        {
+                                                                          "kind": "union",
+                                                                          "unionId": "u20",
+                                                                          "line": 43,
+                                                                          "children": []
+                                                                        }
+                                                                      ]
+                                                                    },
+                                                                    {
+                                                                      "kind": "person",
+                                                                      "personId": "willem_lannister",
+                                                                      "line": 44,
+                                                                      "incomingRelationKind": "biological",
+                                                                      "unions": []
+                                                                    },
+                                                                    {
+                                                                      "kind": "person",
+                                                                      "personId": "martyn_lannister",
+                                                                      "line": 45,
+                                                                      "incomingRelationKind": "biological",
+                                                                      "unions": []
+                                                                    },
+                                                                    {
+                                                                      "kind": "person",
+                                                                      "personId": "janei_lannister",
+                                                                      "line": 46,
+                                                                      "incomingRelationKind": "biological",
+                                                                      "unions": []
+                                                                    }
+                                                                  ]
+                                                                }
+                                                              ]
+                                                            },
+                                                            {
+                                                              "kind": "person",
+                                                              "personId": "genna_lannister",
+                                                              "line": 47,
+                                                              "incomingRelationKind": "biological",
+                                                              "unions": [
+                                                                {
+                                                                  "kind": "union",
+                                                                  "unionId": "u21",
+                                                                  "line": 48,
+                                                                  "children": [
+                                                                    {
+                                                                      "kind": "person",
+                                                                      "personId": "cleos_frey",
+                                                                      "line": 49,
+                                                                      "incomingRelationKind": "biological",
+                                                                      "unions": [
+                                                                        {
+                                                                          "kind": "union",
+                                                                          "unionId": "u22",
+                                                                          "line": 50,
+                                                                          "children": [
+                                                                            {
+                                                                              "kind": "person",
+                                                                              "personId": "tywin_frey",
+                                                                              "line": 51,
+                                                                              "incomingRelationKind": "biological",
+                                                                              "unions": []
+                                                                            },
+                                                                            {
+                                                                              "kind": "person",
+                                                                              "personId": "willem_frey",
+                                                                              "line": 52,
+                                                                              "incomingRelationKind": "biological",
+                                                                              "unions": []
+                                                                            }
+                                                                          ]
+                                                                        }
+                                                                      ]
+                                                                    },
+                                                                    {
+                                                                      "kind": "person",
+                                                                      "personId": "lyonel_frey",
+                                                                      "line": 53,
+                                                                      "incomingRelationKind": "biological",
+                                                                      "unions": []
+                                                                    },
+                                                                    {
+                                                                      "kind": "person",
+                                                                      "personId": "tion_frey",
+                                                                      "line": 54,
+                                                                      "incomingRelationKind": "biological",
+                                                                      "unions": []
+                                                                    },
+                                                                    {
+                                                                      "kind": "person",
+                                                                      "personId": "walder_frey_son_emmon",
+                                                                      "line": 55,
+                                                                      "incomingRelationKind": "biological",
+                                                                      "unions": []
+                                                                    }
+                                                                  ]
+                                                                }
+                                                              ]
+                                                            },
+                                                            {
+                                                              "kind": "person",
+                                                              "personId": "tygett_lannister",
+                                                              "line": 56,
+                                                              "incomingRelationKind": "biological",
+                                                              "unions": [
+                                                                {
+                                                                  "kind": "union",
+                                                                  "unionId": "u23",
+                                                                  "line": 57,
+                                                                  "children": [
+                                                                    {
+                                                                      "kind": "person",
+                                                                      "personId": "tyrek_lannister",
+                                                                      "line": 58,
+                                                                      "incomingRelationKind": "biological",
+                                                                      "unions": [
+                                                                        {
+                                                                          "kind": "union",
+                                                                          "unionId": "u24",
+                                                                          "line": 59,
+                                                                          "children": []
+                                                                        }
+                                                                      ]
+                                                                    }
+                                                                  ]
+                                                                }
+                                                              ]
+                                                            },
+                                                            {
+                                                              "kind": "person",
+                                                              "personId": "gerion_lannister",
+                                                              "line": 60,
+                                                              "incomingRelationKind": "biological",
+                                                              "unions": [
+                                                                {
+                                                                  "kind": "union",
+                                                                  "unionId": "u25",
+                                                                  "line": 61,
+                                                                  "children": [
+                                                                    {
+                                                                      "kind": "person",
+                                                                      "personId": "joy_hill",
+                                                                      "line": 62,
+                                                                      "incomingRelationKind": "biological",
+                                                                      "unions": []
+                                                                    }
+                                                                  ]
+                                                                }
+                                                              ]
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "kind": "person",
+                                                      "personId": "jason_lannister",
+                                                      "line": 63,
+                                                      "incomingRelationKind": "biological",
+                                                      "unions": []
+                                                    },
+                                                    {
+                                                      "kind": "person",
+                                                      "personId": "tion_lannister",
+                                                      "line": 64,
+                                                      "incomingRelationKind": "biological",
+                                                      "unions": []
+                                                    },
+                                                    {
+                                                      "kind": "person",
+                                                      "personId": "tywald_lannister",
+                                                      "line": 65,
+                                                      "incomingRelationKind": "biological",
+                                                      "unions": []
+                                                    },
+                                                    {
+                                                      "kind": "person",
+                                                      "personId": "cerelle_lannister",
+                                                      "line": 66,
+                                                      "incomingRelationKind": "biological",
+                                                      "unions": []
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

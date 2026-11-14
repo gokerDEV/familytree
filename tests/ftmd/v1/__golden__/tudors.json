@@ -1,0 +1,832 @@
+{
+  "version": 1,
+  "title": "Tudor Dynasty Family Tree",
+  "persons": [
+    {
+      "id": "henry7",
+      "explicitId": "henry7",
+      "displayName": "Henry VII",
+      "name": "Henry",
+      "surname": "VII",
+      "birthDate": "1457",
+      "deathDate": "1509",
+      "nickname": "Henry VII",
+      "tags": [
+        "v"
+      ],
+      "raw": "Henry VII @henry7 \"Henry VII\" [v] (1457-1509)"
+    },
+    {
+      "id": "elizabeth_york",
+      "explicitId": "elizabeth_york",
+      "displayName": "Elizabeth of York",
+      "name": "Elizabeth of",
+      "surname": "York",
+      "birthDate": "1466",
+      "deathDate": "1503",
+      "tags": [],
+      "raw": "Elizabeth of York @elizabeth_york (1466-1503)"
+    },
+    {
+      "id": "arthur_tudor",
+      "explicitId": "arthur_tudor",
+      "displayName": "Arthur Tudor",
+      "name": "Arthur",
+      "surname": "Tudor",
+      "birthDate": "1486",
+      "deathDate": "1502",
+      "tags": [],
+      "raw": "Arthur Tudor @arthur_tudor (1486-1502)"
+    },
+    {
+      "id": "catherine_aragon",
+      "explicitId": "catherine_aragon",
+      "displayName": "Catherine of Aragon",
+      "name": "Catherine of",
+      "surname": "Aragon",
+      "birthDate": "1485",
+      "deathDate": "1536",
+      "tags": [],
+      "raw": "Catherine of Aragon @catherine_aragon (1485-1536)"
+    },
+    {
+      "id": "margaret_tudor",
+      "explicitId": "margaret_tudor",
+      "displayName": "Margaret Tudor",
+      "name": "Margaret",
+      "surname": "Tudor",
+      "birthDate": "1489",
+      "deathDate": "1541",
+      "tags": [],
+      "raw": "Margaret Tudor @margaret_tudor (1489-1541)"
+    },
+    {
+      "id": "james4_scotland",
+      "explicitId": "james4_scotland",
+      "displayName": "James IV of Scotland",
+      "name": "James IV of",
+      "surname": "Scotland",
+      "birthDate": "1473",
+      "deathDate": "1513",
+      "nickname": "James IV",
+      "tags": [
+        "v"
+      ],
+      "raw": "James IV of Scotland @james4_scotland \"James IV\" [v] (1473-1513)"
+    },
+    {
+      "id": "james5_scotland",
+      "explicitId": "james5_scotland",
+      "displayName": "James V of Scotland",
+      "name": "James V of",
+      "surname": "Scotland",
+      "birthDate": "1512",
+      "deathDate": "1542",
+      "nickname": "James V",
+      "tags": [
+        "v"
+      ],
+      "raw": "James V of Scotland @james5_scotland \"James V\" [v] (1512-1542)"
+    },
+    {
+      "id": "mary_guise",
+      "explicitId": "mary_guise",
+      "displayName": "Mary of Guise",
+      "name": "Mary of",
+      "surname": "Guise",
+      "birthDate": "1515",
+      "deathDate": "1560",
+      "tags": [],
+      "raw": "Mary of Guise @mary_guise (1515-1560)"
+    },
+    {
+      "id": "mary_queen_scots",
+      "explicitId": "mary_queen_scots",
+      "displayName": "Mary Stuart",
+      "name": "Mary",
+      "surname": "Stuart",
+      "birthDate": "1542",
+      "deathDate": "1587",
+      "nickname": "Mary, Queen of Scots",
+      "tags": [
+        "v"
+      ],
+      "raw": "Mary Stuart @mary_queen_scots \"Mary, Queen of Scots\" [v] (1542-1587)"
+    },
+    {
+      "id": "lord_darnley",
+      "explicitId": "lord_darnley",
+      "displayName": "Henry Stuart",
+      "name": "Henry",
+      "surname": "Stuart",
+      "birthDate": "1545",
+      "deathDate": "1567",
+      "nickname": "Lord Darnley",
+      "tags": [],
+      "raw": "Henry Stuart @lord_darnley \"Lord Darnley\" (1545-1567)"
+    },
+    {
+      "id": "james6_1",
+      "explicitId": "james6_1",
+      "displayName": "James VI and I",
+      "name": "James VI and",
+      "surname": "I",
+      "birthDate": "1566",
+      "deathDate": "1625",
+      "nickname": "James VI & I",
+      "tags": [
+        "v"
+      ],
+      "raw": "James VI and I @james6_1 \"James VI & I\" [v] (1566-1625)"
+    },
+    {
+      "id": "henry8",
+      "explicitId": "henry8",
+      "displayName": "Henry VIII",
+      "name": "Henry",
+      "surname": "VIII",
+      "birthDate": "1491",
+      "deathDate": "1547",
+      "nickname": "Henry VIII",
+      "tags": [
+        "v"
+      ],
+      "raw": "Henry VIII @henry8 \"Henry VIII\" [v] (1491-1547)"
+    },
+    {
+      "id": "mary1",
+      "explicitId": "mary1",
+      "displayName": "Mary I",
+      "name": "Mary",
+      "surname": "I",
+      "birthDate": "1516",
+      "deathDate": "1558",
+      "nickname": "Mary I",
+      "tags": [
+        "v"
+      ],
+      "raw": "Mary I @mary1 \"Mary I\" [v] (1516-1558)"
+    },
+    {
+      "id": "philip2_spain",
+      "explicitId": "philip2_spain",
+      "displayName": "Philip II of Spain",
+      "name": "Philip II of",
+      "surname": "Spain",
+      "birthDate": "1527",
+      "deathDate": "1598",
+      "nickname": "Philip II",
+      "tags": [
+        "v"
+      ],
+      "raw": "Philip II of Spain @philip2_spain \"Philip II\" [v] (1527-1598)"
+    },
+    {
+      "id": "anne_boleyn",
+      "explicitId": "anne_boleyn",
+      "displayName": "Anne Boleyn",
+      "name": "Anne",
+      "surname": "Boleyn",
+      "birthDate": "1501",
+      "deathDate": "1536",
+      "tags": [],
+      "raw": "Anne Boleyn @anne_boleyn (1501-1536)"
+    },
+    {
+      "id": "elizabeth1",
+      "explicitId": "elizabeth1",
+      "displayName": "Elizabeth I",
+      "name": "Elizabeth",
+      "surname": "I",
+      "birthDate": "1533",
+      "deathDate": "1603",
+      "nickname": "Elizabeth I",
+      "tags": [
+        "v"
+      ],
+      "raw": "Elizabeth I @elizabeth1 \"Elizabeth I\" [v] (1533-1603)"
+    },
+    {
+      "id": "jane_seymour",
+      "explicitId": "jane_seymour",
+      "displayName": "Jane Seymour",
+      "name": "Jane",
+      "surname": "Seymour",
+      "birthDate": "1508",
+      "deathDate": "1537",
+      "tags": [],
+      "raw": "Jane Seymour @jane_seymour (1508-1537)"
+    },
+    {
+      "id": "edward6",
+      "explicitId": "edward6",
+      "displayName": "Edward VI",
+      "name": "Edward",
+      "surname": "VI",
+      "birthDate": "1537",
+      "deathDate": "1553",
+      "nickname": "Edward VI",
+      "tags": [
+        "v"
+      ],
+      "raw": "Edward VI @edward6 \"Edward VI\" [v] (1537-1553)"
+    },
+    {
+      "id": "anne_cleves",
+      "explicitId": "anne_cleves",
+      "displayName": "Anne of Cleves",
+      "name": "Anne of",
+      "surname": "Cleves",
+      "birthDate": "1515",
+      "deathDate": "1557",
+      "tags": [],
+      "raw": "Anne of Cleves @anne_cleves (1515-1557)"
+    },
+    {
+      "id": "catherine_howard",
+      "explicitId": "catherine_howard",
+      "displayName": "Catherine Howard",
+      "name": "Catherine",
+      "surname": "Howard",
+      "birthDate": "1523",
+      "deathDate": "1542",
+      "tags": [],
+      "raw": "Catherine Howard @catherine_howard (1523-1542)"
+    },
+    {
+      "id": "catherine_parr",
+      "explicitId": "catherine_parr",
+      "displayName": "Catherine Parr",
+      "name": "Catherine",
+      "surname": "Parr",
+      "birthDate": "1512",
+      "deathDate": "1548",
+      "tags": [],
+      "raw": "Catherine Parr @catherine_parr (1512-1548)"
+    },
+    {
+      "id": "mary_tudor_france",
+      "explicitId": "mary_tudor_france",
+      "displayName": "Mary Tudor",
+      "name": "Mary",
+      "surname": "Tudor",
+      "birthDate": "1496",
+      "deathDate": "1533",
+      "nickname": "Mary Tudor",
+      "tags": [],
+      "raw": "Mary Tudor @mary_tudor_france \"Mary Tudor\" (1496-1533)"
+    },
+    {
+      "id": "louis12_france",
+      "explicitId": "louis12_france",
+      "displayName": "Louis XII of France",
+      "name": "Louis XII of",
+      "surname": "France",
+      "birthDate": "1462",
+      "deathDate": "1515",
+      "nickname": "Louis XII",
+      "tags": [
+        "v"
+      ],
+      "raw": "Louis XII of France @louis12_france \"Louis XII\" [v] (1462-1515)"
+    },
+    {
+      "id": "charles_brandon",
+      "explicitId": "charles_brandon",
+      "displayName": "Charles Brandon",
+      "name": "Charles",
+      "surname": "Brandon",
+      "birthDate": "1484",
+      "deathDate": "1545",
+      "nickname": "Duke of Suffolk",
+      "tags": [],
+      "raw": "Charles Brandon @charles_brandon \"Duke of Suffolk\" (1484-1545)"
+    },
+    {
+      "id": "frances_brandon",
+      "explicitId": "frances_brandon",
+      "displayName": "Frances Brandon",
+      "name": "Frances",
+      "surname": "Brandon",
+      "birthDate": "1517",
+      "deathDate": "1559",
+      "tags": [],
+      "raw": "Frances Brandon @frances_brandon (1517-1559)"
+    },
+    {
+      "id": "henry_grey",
+      "explicitId": "henry_grey",
+      "displayName": "Henry Grey",
+      "name": "Henry",
+      "surname": "Grey",
+      "birthDate": "1517",
+      "deathDate": "1554",
+      "nickname": "Duke of Suffolk",
+      "tags": [],
+      "raw": "Henry Grey @henry_grey \"Duke of Suffolk\" (1517-1554)"
+    },
+    {
+      "id": "lady_jane_grey",
+      "explicitId": "lady_jane_grey",
+      "displayName": "Lady Jane Grey",
+      "name": "Lady Jane",
+      "surname": "Grey",
+      "birthDate": "1537",
+      "deathDate": "1554",
+      "nickname": "Nine Days' Queen",
+      "tags": [
+        "v"
+      ],
+      "raw": "Lady Jane Grey @lady_jane_grey \"Nine Days' Queen\" [v] (1537-1554)"
+    },
+    {
+      "id": "catherine_grey",
+      "explicitId": "catherine_grey",
+      "displayName": "Lady Catherine Grey",
+      "name": "Lady Catherine",
+      "surname": "Grey",
+      "birthDate": "1540",
+      "deathDate": "1568",
+      "tags": [],
+      "raw": "Lady Catherine Grey @catherine_grey (1540-1568)"
+    },
+    {
+      "id": "mary_grey",
+      "explicitId": "mary_grey",
+      "displayName": "Lady Mary Grey",
+      "name": "Lady Mary",
+      "surname": "Grey",
+      "birthDate": "1545",
+      "deathDate": "1578",
+      "tags": [],
+      "raw": "Lady Mary Grey @mary_grey (1545-1578)"
+    }
+  ],
+  "unions": [
+    {
+      "id": "u1",
+      "kind": "current",
+      "partnerIds": [
+        "henry7",
+        "elizabeth_york"
+      ],
+      "line": 5,
+      "anchorPersonId": "henry7"
+    },
+    {
+      "id": "u2",
+      "kind": "current",
+      "partnerIds": [
+        "arthur_tudor",
+        "catherine_aragon"
+      ],
+      "line": 7,
+      "anchorPersonId": "arthur_tudor"
+    },
+    {
+      "id": "u3",
+      "kind": "current",
+      "partnerIds": [
+        "margaret_tudor",
+        "james4_scotland"
+      ],
+      "line": 9,
+      "anchorPersonId": "margaret_tudor"
+    },
+    {
+      "id": "u4",
+      "kind": "current",
+      "partnerIds": [
+        "james5_scotland",
+        "mary_guise"
+      ],
+      "line": 11,
+      "anchorPersonId": "james5_scotland"
+    },
+    {
+      "id": "u5",
+      "kind": "current",
+      "partnerIds": [
+        "mary_queen_scots",
+        "lord_darnley"
+      ],
+      "line": 13,
+      "anchorPersonId": "mary_queen_scots"
+    },
+    {
+      "id": "u6",
+      "kind": "former",
+      "partnerIds": [
+        "henry8",
+        "catherine_aragon"
+      ],
+      "line": 16,
+      "anchorPersonId": "henry8"
+    },
+    {
+      "id": "u7",
+      "kind": "current",
+      "partnerIds": [
+        "mary1",
+        "philip2_spain"
+      ],
+      "line": 18,
+      "anchorPersonId": "mary1"
+    },
+    {
+      "id": "u8",
+      "kind": "former",
+      "partnerIds": [
+        "henry8",
+        "anne_boleyn"
+      ],
+      "line": 19,
+      "anchorPersonId": "henry8"
+    },
+    {
+      "id": "u9",
+      "kind": "current",
+      "partnerIds": [
+        "henry8",
+        "jane_seymour"
+      ],
+      "line": 21,
+      "anchorPersonId": "henry8"
+    },
+    {
+      "id": "u10",
+      "kind": "former",
+      "partnerIds": [
+        "henry8",
+        "anne_cleves"
+      ],
+      "line": 23,
+      "anchorPersonId": "henry8"
+    },
+    {
+      "id": "u11",
+      "kind": "former",
+      "partnerIds": [
+        "henry8",
+        "catherine_howard"
+      ],
+      "line": 24,
+      "anchorPersonId": "henry8"
+    },
+    {
+      "id": "u12",
+      "kind": "current",
+      "partnerIds": [
+        "henry8",
+        "catherine_parr"
+      ],
+      "line": 25,
+      "anchorPersonId": "henry8"
+    },
+    {
+      "id": "u13",
+      "kind": "current",
+      "partnerIds": [
+        "mary_tudor_france",
+        "louis12_france"
+      ],
+      "line": 27,
+      "anchorPersonId": "mary_tudor_france"
+    },
+    {
+      "id": "u14",
+      "kind": "current",
+      "partnerIds": [
+        "mary_tudor_france",
+        "charles_brandon"
+      ],
+      "line": 28,
+      "anchorPersonId": "mary_tudor_france"
+    },
+    {
+      "id": "u15",
+      "kind": "current",
+      "partnerIds": [
+        "frances_brandon",
+        "henry_grey"
+      ],
+      "line": 30,
+      "anchorPersonId": "frances_brandon"
+    }
+  ],
+  "childRelations": [
+    {
+      "id": "c1",
+      "unionId": "u1",
+      "childId": "arthur_tudor",
+      "kind": "biological",
+      "line": 6
+    },
+    {
+      "id": "c2",
+      "unionId": "u1",
+      "childId": "margaret_tudor",
+      "kind": "biological",
+      "line": 8
+    },
+    {
+      "id": "c3",
+      "unionId": "u3",
+      "childId": "james5_scotland",
+      "kind": "biological",
+      "line": 10
+    },
+    {
+      "id": "c4",
+      "unionId": "u4",
+      "childId": "mary_queen_scots",
+      "kind": "biological",
+      "line": 12
+    },
+    {
+      "id": "c5",
+      "unionId": "u5",
+      "childId": "james6_1",
+      "kind": "biological",
+      "line": 14
+    },
+    {
+      "id": "c6",
+      "unionId": "u1",
+      "childId": "henry8",
+      "kind": "biological",
+      "line": 15
+    },
+    {
+      "id": "c7",
+      "unionId": "u6",
+      "childId": "mary1",
+      "kind": "biological",
+      "line": 17
+    },
+    {
+      "id": "c8",
+      "unionId": "u8",
+      "childId": "elizabeth1",
+      "kind": "biological",
+      "line": 20
+    },
+    {
+      "id": "c9",
+      "unionId": "u9",
+      "childId": "edward6",
+      "kind": "biological",
+      "line": 22
+    },
+    {
+      "id": "c10",
+      "unionId": "u1",
+      "childId": "mary_tudor_france",
+      "kind": "biological",
+      "line": 26
+    },
+    {
+      "id": "c11",
+      "unionId": "u14",
+      "childId": "frances_brandon",
+      "kind": "biological",
+      "line": 29
+    },
+    {
+      "id": "c12",
+      "unionId": "u15",
+      "childId": "lady_jane_grey",
+      "kind": "biological",
+      "line": 31
+    },
+    {
+      "id": "c13",
+      "unionId": "u15",
+      "childId": "catherine_grey",
+      "kind": "biological",
+      "line": 32
+    },
+    {
+      "id": "c14",
+      "unionId": "u15",
+      "childId": "mary_grey",
+      "kind": "biological",
+      "line": 33
+    }
+  ],
+  "roots": [
+    {
+      "kind": "person",
+      "personId": "henry7",
+      "line": 4,
+      "incomingRelationKind": "biological",
+      "unions": [
+        {
+          "kind": "union",
+          "unionId": "u1",
+          "line": 5,
+          "children": [
+            {
+              "kind": "person",
+              "personId": "arthur_tudor",
+              "line": 6,
+              "incomingRelationKind": "biological",
+              "unions": [
+                {
+                  "kind": "union",
+                  "unionId": "u2",
+                  "line": 7,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "kind": "person",
+              "personId": "margaret_tudor",
+              "line": 8,
+              "incomingRelationKind": "biological",
+              "unions": [
+                {
+                  "kind": "union",
+                  "unionId": "u3",
+                  "line": 9,
+                  "children": [
+                    {
+                      "kind": "person",
+                      "personId": "james5_scotland",
+                      "line": 10,
+                      "incomingRelationKind": "biological",
+                      "unions": [
+                        {
+                          "kind": "union",
+                          "unionId": "u4",
+                          "line": 11,
+                          "children": [
+                            {
+                              "kind": "person",
+                              "personId": "mary_queen_scots",
+                              "line": 12,
+                              "incomingRelationKind": "biological",
+                              "unions": [
+                                {
+                                  "kind": "union",
+                                  "unionId": "u5",
+                                  "line": 13,
+                                  "children": [
+                                    {
+                                      "kind": "person",
+                                      "personId": "james6_1",
+                                      "line": 14,
+                                      "incomingRelationKind": "biological",
+                                      "unions": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "person",
+              "personId": "henry8",
+              "line": 15,
+              "incomingRelationKind": "biological",
+              "unions": [
+                {
+                  "kind": "union",
+                  "unionId": "u6",
+                  "line": 16,
+                  "children": [
+                    {
+                      "kind": "person",
+                      "personId": "mary1",
+                      "line": 17,
+                      "incomingRelationKind": "biological",
+                      "unions": [
+                        {
+                          "kind": "union",
+                          "unionId": "u7",
+                          "line": 18,
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "union",
+                  "unionId": "u8",
+                  "line": 19,
+                  "children": [
+                    {
+                      "kind": "person",
+                      "personId": "elizabeth1",
+                      "line": 20,
+                      "incomingRelationKind": "biological",
+                      "unions": []
+                    }
+                  ]
+                },
+                {
+                  "kind": "union",
+                  "unionId": "u9",
+                  "line": 21,
+                  "children": [
+                    {
+                      "kind": "person",
+                      "personId": "edward6",
+                      "line": 22,
+                      "incomingRelationKind": "biological",
+                      "unions": []
+                    }
+                  ]
+                },
+                {
+                  "kind": "union",
+                  "unionId": "u10",
+                  "line": 23,
+                  "children": []
+                },
+                {
+                  "kind": "union",
+                  "unionId": "u11",
+                  "line": 24,
+                  "children": []
+                },
+                {
+                  "kind": "union",
+                  "unionId": "u12",
+                  "line": 25,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "kind": "person",
+              "personId": "mary_tudor_france",
+              "line": 26,
+              "incomingRelationKind": "biological",
+              "unions": [
+                {
+                  "kind": "union",
+                  "unionId": "u13",
+                  "line": 27,
+                  "children": []
+                },
+                {
+                  "kind": "union",
+                  "unionId": "u14",
+                  "line": 28,
+                  "children": [
+                    {
+                      "kind": "person",
+                      "personId": "frances_brandon",
+                      "line": 29,
+                      "incomingRelationKind": "biological",
+                      "unions": [
+                        {
+                          "kind": "union",
+                          "unionId": "u15",
+                          "line": 30,
+                          "children": [
+                            {
+                              "kind": "person",
+                              "personId": "lady_jane_grey",
+                              "line": 31,
+                              "incomingRelationKind": "biological",
+                              "unions": []
+                            },
+                            {
+                              "kind": "person",
+                              "personId": "catherine_grey",
+                              "line": 32,
+                              "incomingRelationKind": "biological",
+                              "unions": []
+                            },
+                            {
+                              "kind": "person",
+                              "personId": "mary_grey",
+                              "line": 33,
+                              "incomingRelationKind": "biological",
+                              "unions": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

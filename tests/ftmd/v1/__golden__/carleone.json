@@ -1,0 +1,488 @@
+{
+  "version": 1,
+  "title": "The Corleone Family — Compact Portrait Tree",
+  "persons": [
+    {
+      "id": "antonio_andolini",
+      "explicitId": "antonio_andolini",
+      "displayName": "Antonio Andolini",
+      "name": "Antonio",
+      "surname": "Andolini",
+      "birthDate": "?-1901",
+      "tags": [],
+      "raw": "Antonio Andolini @antonio_andolini (?-1901)"
+    },
+    {
+      "id": "unknown_andolini",
+      "explicitId": "unknown_andolini",
+      "displayName": "Unknown Andolini",
+      "name": "Unknown",
+      "surname": "Andolini",
+      "tags": [],
+      "raw": "Unknown Andolini @unknown_andolini"
+    },
+    {
+      "id": "vito_corleone",
+      "explicitId": "vito_corleone",
+      "displayName": "Vito Corleone",
+      "name": "Vito",
+      "surname": "Corleone",
+      "birthDate": "1891",
+      "deathDate": "1955",
+      "nickname": "The Godfather",
+      "tags": [
+        "v"
+      ],
+      "raw": "Vito Corleone @vito_corleone \"The Godfather\" [v] (1891-1955)"
+    },
+    {
+      "id": "carmela_corleone",
+      "explicitId": "carmela_corleone",
+      "displayName": "Carmela Corleone",
+      "name": "Carmela",
+      "surname": "Corleone",
+      "birthDate": "1897",
+      "deathDate": "1959",
+      "nickname": "Mama Corleone",
+      "tags": [],
+      "raw": "Carmela Corleone @carmela_corleone \"Mama Corleone\" (1897-1959)"
+    },
+    {
+      "id": "sonny_corleone",
+      "explicitId": "sonny_corleone",
+      "displayName": "Sonny Corleone",
+      "name": "Sonny",
+      "surname": "Corleone",
+      "birthDate": "1916",
+      "deathDate": "1948",
+      "nickname": "Sonny",
+      "tags": [
+        "m:heir"
+      ],
+      "raw": "Sonny Corleone @sonny_corleone \"Sonny\" [m:heir] (1916-1948)"
+    },
+    {
+      "id": "sandra_corleone",
+      "explicitId": "sandra_corleone",
+      "displayName": "Sandra Corleone",
+      "name": "Sandra",
+      "surname": "Corleone",
+      "tags": [],
+      "raw": "Sandra Corleone @sandra_corleone"
+    },
+    {
+      "id": "santino_corleone_jr",
+      "explicitId": "santino_corleone_jr",
+      "displayName": "Santino Corleone Jr.",
+      "name": "Santino Corleone",
+      "surname": "Jr.",
+      "tags": [],
+      "raw": "Santino Corleone Jr. @santino_corleone_jr"
+    },
+    {
+      "id": "francesca_corleone",
+      "explicitId": "francesca_corleone",
+      "displayName": "Francesca Corleone",
+      "name": "Francesca",
+      "surname": "Corleone",
+      "tags": [],
+      "raw": "Francesca Corleone @francesca_corleone"
+    },
+    {
+      "id": "fredo_corleone",
+      "explicitId": "fredo_corleone",
+      "displayName": "Fredo Corleone",
+      "name": "Fredo",
+      "surname": "Corleone",
+      "birthDate": "1919",
+      "deathDate": "1959",
+      "nickname": "Fredo",
+      "tags": [],
+      "raw": "Fredo Corleone @fredo_corleone \"Fredo\" (1919-1959)"
+    },
+    {
+      "id": "michael_corleone",
+      "explicitId": "michael_corleone",
+      "displayName": "Michael Corleone",
+      "name": "Michael",
+      "surname": "Corleone",
+      "birthDate": "1920",
+      "deathDate": "1997",
+      "nickname": "Michael",
+      "tags": [
+        "v"
+      ],
+      "raw": "Michael Corleone @michael_corleone \"Michael\" [v] (1920-1997)"
+    },
+    {
+      "id": "apollonia_vitelli",
+      "explicitId": "apollonia_vitelli",
+      "displayName": "Apollonia Vitelli",
+      "name": "Apollonia",
+      "surname": "Vitelli",
+      "birthDate": "1931",
+      "deathDate": "1947",
+      "tags": [],
+      "raw": "Apollonia Vitelli @apollonia_vitelli (1931-1947)"
+    },
+    {
+      "id": "kay_adams",
+      "explicitId": "kay_adams",
+      "displayName": "Kay Adams",
+      "name": "Kay",
+      "surname": "Adams",
+      "tags": [],
+      "raw": "Kay Adams @kay_adams"
+    },
+    {
+      "id": "anthony_corleone",
+      "explicitId": "anthony_corleone",
+      "displayName": "Anthony Corleone",
+      "name": "Anthony",
+      "surname": "Corleone",
+      "tags": [],
+      "raw": "Anthony Corleone @anthony_corleone"
+    },
+    {
+      "id": "mary_corleone",
+      "explicitId": "mary_corleone",
+      "displayName": "Mary Corleone",
+      "name": "Mary",
+      "surname": "Corleone",
+      "birthDate": "1953",
+      "deathDate": "1979",
+      "tags": [],
+      "raw": "Mary Corleone @mary_corleone (1953-1979)"
+    },
+    {
+      "id": "connie_corleone",
+      "explicitId": "connie_corleone",
+      "displayName": "Connie Corleone",
+      "name": "Connie",
+      "surname": "Corleone",
+      "nickname": "Connie",
+      "tags": [],
+      "raw": "Connie Corleone @connie_corleone \"Connie\""
+    },
+    {
+      "id": "carlo_rizzi",
+      "explicitId": "carlo_rizzi",
+      "displayName": "Carlo Rizzi",
+      "name": "Carlo",
+      "surname": "Rizzi",
+      "tags": [],
+      "raw": "Carlo Rizzi @carlo_rizzi"
+    },
+    {
+      "id": "victor_rizzi",
+      "explicitId": "victor_rizzi",
+      "displayName": "Victor Rizzi",
+      "name": "Victor",
+      "surname": "Rizzi",
+      "tags": [],
+      "raw": "Victor Rizzi @victor_rizzi"
+    },
+    {
+      "id": "tom_hagen",
+      "explicitId": "tom_hagen",
+      "displayName": "Tom Hagen",
+      "name": "Tom",
+      "surname": "Hagen",
+      "nickname": "Tom",
+      "info": "Unofficially adopted by Vito",
+      "tags": [
+        "m:consigliere"
+      ],
+      "raw": "Tom Hagen @tom_hagen \"Tom\" [m:consigliere] {Unofficially adopted by Vito}"
+    }
+  ],
+  "unions": [
+    {
+      "id": "u1",
+      "kind": "current",
+      "partnerIds": [
+        "antonio_andolini",
+        "unknown_andolini"
+      ],
+      "line": 5,
+      "anchorPersonId": "antonio_andolini"
+    },
+    {
+      "id": "u2",
+      "kind": "current",
+      "partnerIds": [
+        "vito_corleone",
+        "carmela_corleone"
+      ],
+      "line": 7,
+      "anchorPersonId": "vito_corleone"
+    },
+    {
+      "id": "u3",
+      "kind": "current",
+      "partnerIds": [
+        "sonny_corleone",
+        "sandra_corleone"
+      ],
+      "line": 9,
+      "anchorPersonId": "sonny_corleone"
+    },
+    {
+      "id": "u4",
+      "kind": "current",
+      "partnerIds": [
+        "michael_corleone",
+        "apollonia_vitelli"
+      ],
+      "line": 14,
+      "anchorPersonId": "michael_corleone"
+    },
+    {
+      "id": "u5",
+      "kind": "current",
+      "partnerIds": [
+        "michael_corleone",
+        "kay_adams"
+      ],
+      "line": 15,
+      "anchorPersonId": "michael_corleone"
+    },
+    {
+      "id": "u6",
+      "kind": "current",
+      "partnerIds": [
+        "connie_corleone",
+        "carlo_rizzi"
+      ],
+      "line": 19,
+      "anchorPersonId": "connie_corleone"
+    },
+    {
+      "id": "implicit-vito_corleone-tom_hagen-21",
+      "kind": "current",
+      "partnerIds": [
+        "vito_corleone"
+      ],
+      "line": 21,
+      "anchorPersonId": "vito_corleone"
+    }
+  ],
+  "childRelations": [
+    {
+      "id": "c1",
+      "unionId": "u1",
+      "childId": "vito_corleone",
+      "kind": "biological",
+      "line": 6
+    },
+    {
+      "id": "c2",
+      "unionId": "u2",
+      "childId": "sonny_corleone",
+      "kind": "biological",
+      "line": 8
+    },
+    {
+      "id": "c3",
+      "unionId": "u3",
+      "childId": "santino_corleone_jr",
+      "kind": "biological",
+      "line": 10
+    },
+    {
+      "id": "c4",
+      "unionId": "u3",
+      "childId": "francesca_corleone",
+      "kind": "biological",
+      "line": 11
+    },
+    {
+      "id": "c5",
+      "unionId": "u2",
+      "childId": "fredo_corleone",
+      "kind": "biological",
+      "line": 12
+    },
+    {
+      "id": "c6",
+      "unionId": "u2",
+      "childId": "michael_corleone",
+      "kind": "biological",
+      "line": 13
+    },
+    {
+      "id": "c7",
+      "unionId": "u5",
+      "childId": "anthony_corleone",
+      "kind": "biological",
+      "line": 16
+    },
+    {
+      "id": "c8",
+      "unionId": "u5",
+      "childId": "mary_corleone",
+      "kind": "biological",
+      "line": 17
+    },
+    {
+      "id": "c9",
+      "unionId": "u2",
+      "childId": "connie_corleone",
+      "kind": "biological",
+      "line": 18
+    },
+    {
+      "id": "c10",
+      "unionId": "u6",
+      "childId": "victor_rizzi",
+      "kind": "biological",
+      "line": 20
+    },
+    {
+      "id": "c11",
+      "parentId": "vito_corleone",
+      "childId": "tom_hagen",
+      "kind": "adopted",
+      "line": 21
+    }
+  ],
+  "roots": [
+    {
+      "kind": "person",
+      "personId": "antonio_andolini",
+      "line": 4,
+      "incomingRelationKind": "biological",
+      "unions": [
+        {
+          "kind": "union",
+          "unionId": "u1",
+          "line": 5,
+          "children": [
+            {
+              "kind": "person",
+              "personId": "vito_corleone",
+              "line": 6,
+              "incomingRelationKind": "biological",
+              "unions": [
+                {
+                  "kind": "union",
+                  "unionId": "u2",
+                  "line": 7,
+                  "children": [
+                    {
+                      "kind": "person",
+                      "personId": "sonny_corleone",
+                      "line": 8,
+                      "incomingRelationKind": "biological",
+                      "unions": [
+                        {
+                          "kind": "union",
+                          "unionId": "u3",
+                          "line": 9,
+                          "children": [
+                            {
+                              "kind": "person",
+                              "personId": "santino_corleone_jr",
+                              "line": 10,
+                              "incomingRelationKind": "biological",
+                              "unions": []
+                            },
+                            {
+                              "kind": "person",
+                              "personId": "francesca_corleone",
+                              "line": 11,
+                              "incomingRelationKind": "biological",
+                              "unions": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "person",
+                      "personId": "fredo_corleone",
+                      "line": 12,
+                      "incomingRelationKind": "biological",
+                      "unions": []
+                    },
+                    {
+                      "kind": "person",
+                      "personId": "michael_corleone",
+                      "line": 13,
+                      "incomingRelationKind": "biological",
+                      "unions": [
+                        {
+                          "kind": "union",
+                          "unionId": "u4",
+                          "line": 14,
+                          "children": []
+                        },
+                        {
+                          "kind": "union",
+                          "unionId": "u5",
+                          "line": 15,
+                          "children": [
+                            {
+                              "kind": "person",
+                              "personId": "anthony_corleone",
+                              "line": 16,
+                              "incomingRelationKind": "biological",
+                              "unions": []
+                            },
+                            {
+                              "kind": "person",
+                              "personId": "mary_corleone",
+                              "line": 17,
+                              "incomingRelationKind": "biological",
+                              "unions": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "person",
+                      "personId": "connie_corleone",
+                      "line": 18,
+                      "incomingRelationKind": "biological",
+                      "unions": [
+                        {
+                          "kind": "union",
+                          "unionId": "u6",
+                          "line": 19,
+                          "children": [
+                            {
+                              "kind": "person",
+                              "personId": "victor_rizzi",
+                              "line": 20,
+                              "incomingRelationKind": "biological",
+                              "unions": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "union",
+                  "unionId": "implicit-vito_corleone-tom_hagen-21",
+                  "line": 21,
+                  "children": [
+                    {
+                      "kind": "person",
+                      "personId": "tom_hagen",
+                      "line": 21,
+                      "incomingRelationKind": "adopted",
+                      "unions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

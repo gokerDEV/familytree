@@ -1,0 +1,1325 @@
+{
+  "version": 1,
+  "title": "Romanov Dynasty Family Tree",
+  "persons": [
+    {
+      "id": "michael1",
+      "explicitId": "michael1",
+      "displayName": "Michael I",
+      "name": "Michael",
+      "surname": "I",
+      "birthDate": "1596",
+      "deathDate": "1645",
+      "nickname": "Michael I",
+      "tags": [
+        "v"
+      ],
+      "raw": "Michael I @michael1 \"Michael I\" [v] (1596-1645)"
+    },
+    {
+      "id": "eudoxia_streshneva",
+      "explicitId": "eudoxia_streshneva",
+      "displayName": "Eudoxia Streshneva",
+      "name": "Eudoxia",
+      "surname": "Streshneva",
+      "birthDate": "1608",
+      "deathDate": "1645",
+      "tags": [],
+      "raw": "Eudoxia Streshneva @eudoxia_streshneva (1608-1645)"
+    },
+    {
+      "id": "alexis1",
+      "explicitId": "alexis1",
+      "displayName": "Alexis I",
+      "name": "Alexis",
+      "surname": "I",
+      "birthDate": "1629",
+      "deathDate": "1676",
+      "nickname": "Alexis I",
+      "tags": [
+        "v"
+      ],
+      "raw": "Alexis I @alexis1 \"Alexis I\" [v] (1629-1676)"
+    },
+    {
+      "id": "maria_miloslavskaya",
+      "explicitId": "maria_miloslavskaya",
+      "displayName": "Maria Miloslavskaya",
+      "name": "Maria",
+      "surname": "Miloslavskaya",
+      "birthDate": "1624",
+      "deathDate": "1669",
+      "tags": [],
+      "raw": "Maria Miloslavskaya @maria_miloslavskaya (1624-1669)"
+    },
+    {
+      "id": "feodor3",
+      "explicitId": "feodor3",
+      "displayName": "Feodor III",
+      "name": "Feodor",
+      "surname": "III",
+      "birthDate": "1661",
+      "deathDate": "1682",
+      "nickname": "Feodor III",
+      "tags": [
+        "v"
+      ],
+      "raw": "Feodor III @feodor3 \"Feodor III\" [v] (1661-1682)"
+    },
+    {
+      "id": "sophia_alekseyevna",
+      "explicitId": "sophia_alekseyevna",
+      "displayName": "Sophia Alekseyevna",
+      "name": "Sophia",
+      "surname": "Alekseyevna",
+      "birthDate": "1657",
+      "deathDate": "1704",
+      "tags": [
+        "m:regent"
+      ],
+      "raw": "Sophia Alekseyevna @sophia_alekseyevna [m:regent] (1657-1704)"
+    },
+    {
+      "id": "ivan5",
+      "explicitId": "ivan5",
+      "displayName": "Ivan V",
+      "name": "Ivan",
+      "surname": "V",
+      "birthDate": "1666",
+      "deathDate": "1696",
+      "nickname": "Ivan V",
+      "tags": [
+        "v"
+      ],
+      "raw": "Ivan V @ivan5 \"Ivan V\" [v] (1666-1696)"
+    },
+    {
+      "id": "praskovia_saltykova",
+      "explicitId": "praskovia_saltykova",
+      "displayName": "Praskovia Saltykova",
+      "name": "Praskovia",
+      "surname": "Saltykova",
+      "birthDate": "1664",
+      "deathDate": "1723",
+      "tags": [],
+      "raw": "Praskovia Saltykova @praskovia_saltykova (1664-1723)"
+    },
+    {
+      "id": "catherine_ivanovna",
+      "explicitId": "catherine_ivanovna",
+      "displayName": "Catherine Ivanovna",
+      "name": "Catherine",
+      "surname": "Ivanovna",
+      "birthDate": "1691",
+      "deathDate": "1733",
+      "tags": [],
+      "raw": "Catherine Ivanovna @catherine_ivanovna (1691-1733)"
+    },
+    {
+      "id": "charles_leopold",
+      "explicitId": "charles_leopold",
+      "displayName": "Charles Leopold of Mecklenburg-Schwerin",
+      "name": "Charles Leopold of",
+      "surname": "Mecklenburg-Schwerin",
+      "birthDate": "1678",
+      "deathDate": "1747",
+      "tags": [],
+      "raw": "Charles Leopold of Mecklenburg-Schwerin @charles_leopold (1678-1747)"
+    },
+    {
+      "id": "anna_leopoldovna",
+      "explicitId": "anna_leopoldovna",
+      "displayName": "Anna Leopoldovna",
+      "name": "Anna",
+      "surname": "Leopoldovna",
+      "birthDate": "1718",
+      "deathDate": "1746",
+      "tags": [
+        "m:regent"
+      ],
+      "raw": "Anna Leopoldovna @anna_leopoldovna [m:regent] (1718-1746)"
+    },
+    {
+      "id": "anthony_ulrich",
+      "explicitId": "anthony_ulrich",
+      "displayName": "Anthony Ulrich of Brunswick",
+      "name": "Anthony Ulrich of",
+      "surname": "Brunswick",
+      "birthDate": "1714",
+      "deathDate": "1774",
+      "tags": [],
+      "raw": "Anthony Ulrich of Brunswick @anthony_ulrich (1714-1774)"
+    },
+    {
+      "id": "ivan6",
+      "explicitId": "ivan6",
+      "displayName": "Ivan VI",
+      "name": "Ivan",
+      "surname": "VI",
+      "birthDate": "1740",
+      "deathDate": "1764",
+      "nickname": "Ivan VI",
+      "tags": [
+        "v"
+      ],
+      "raw": "Ivan VI @ivan6 \"Ivan VI\" [v] (1740-1764)"
+    },
+    {
+      "id": "anna_ioannovna",
+      "explicitId": "anna_ioannovna",
+      "displayName": "Anna Ioannovna",
+      "name": "Anna",
+      "surname": "Ioannovna",
+      "birthDate": "1693",
+      "deathDate": "1740",
+      "nickname": "Anna of Russia",
+      "tags": [
+        "v"
+      ],
+      "raw": "Anna Ioannovna @anna_ioannovna \"Anna of Russia\" [v] (1693-1740)"
+    },
+    {
+      "id": "natalya_naryshkina",
+      "explicitId": "natalya_naryshkina",
+      "displayName": "Natalya Naryshkina",
+      "name": "Natalya",
+      "surname": "Naryshkina",
+      "birthDate": "1651",
+      "deathDate": "1694",
+      "tags": [],
+      "raw": "Natalya Naryshkina @natalya_naryshkina (1651-1694)"
+    },
+    {
+      "id": "peter1",
+      "explicitId": "peter1",
+      "displayName": "Peter I",
+      "name": "Peter",
+      "surname": "I",
+      "birthDate": "1672",
+      "deathDate": "1725",
+      "nickname": "Peter the Great",
+      "tags": [
+        "v"
+      ],
+      "raw": "Peter I @peter1 \"Peter the Great\" [v] (1672-1725)"
+    },
+    {
+      "id": "eudoxia_lopukhina",
+      "explicitId": "eudoxia_lopukhina",
+      "displayName": "Eudoxia Lopukhina",
+      "name": "Eudoxia",
+      "surname": "Lopukhina",
+      "birthDate": "1669",
+      "deathDate": "1731",
+      "tags": [],
+      "raw": "Eudoxia Lopukhina @eudoxia_lopukhina (1669-1731)"
+    },
+    {
+      "id": "alexei_petrovich",
+      "explicitId": "alexei_petrovich",
+      "displayName": "Alexei Petrovich",
+      "name": "Alexei",
+      "surname": "Petrovich",
+      "birthDate": "1690",
+      "deathDate": "1718",
+      "tags": [],
+      "raw": "Alexei Petrovich @alexei_petrovich (1690-1718)"
+    },
+    {
+      "id": "charlotte_christine",
+      "explicitId": "charlotte_christine",
+      "displayName": "Charlotte Christine of Brunswick-Wolfenbüttel",
+      "name": "Charlotte Christine of",
+      "surname": "Brunswick-Wolfenbüttel",
+      "birthDate": "1694",
+      "deathDate": "1715",
+      "tags": [],
+      "raw": "Charlotte Christine of Brunswick-Wolfenbüttel @charlotte_christine (1694-1715)"
+    },
+    {
+      "id": "peter2",
+      "explicitId": "peter2",
+      "displayName": "Peter II",
+      "name": "Peter",
+      "surname": "II",
+      "birthDate": "1715",
+      "deathDate": "1730",
+      "nickname": "Peter II",
+      "tags": [
+        "v"
+      ],
+      "raw": "Peter II @peter2 \"Peter II\" [v] (1715-1730)"
+    },
+    {
+      "id": "catherine1",
+      "explicitId": "catherine1",
+      "displayName": "Catherine I",
+      "name": "Catherine",
+      "surname": "I",
+      "birthDate": "1684",
+      "deathDate": "1727",
+      "nickname": "Catherine I",
+      "tags": [
+        "v"
+      ],
+      "raw": "Catherine I @catherine1 \"Catherine I\" [v] (1684-1727)"
+    },
+    {
+      "id": "anna_petrovna",
+      "explicitId": "anna_petrovna",
+      "displayName": "Anna Petrovna",
+      "name": "Anna",
+      "surname": "Petrovna",
+      "birthDate": "1708",
+      "deathDate": "1728",
+      "tags": [],
+      "raw": "Anna Petrovna @anna_petrovna (1708-1728)"
+    },
+    {
+      "id": "charles_frederick",
+      "explicitId": "charles_frederick",
+      "displayName": "Charles Frederick of Holstein-Gottorp",
+      "name": "Charles Frederick of",
+      "surname": "Holstein-Gottorp",
+      "birthDate": "1700",
+      "deathDate": "1739",
+      "tags": [],
+      "raw": "Charles Frederick of Holstein-Gottorp @charles_frederick (1700-1739)"
+    },
+    {
+      "id": "peter3",
+      "explicitId": "peter3",
+      "displayName": "Peter III",
+      "name": "Peter",
+      "surname": "III",
+      "birthDate": "1728",
+      "deathDate": "1762",
+      "nickname": "Peter III",
+      "tags": [
+        "v"
+      ],
+      "raw": "Peter III @peter3 \"Peter III\" [v] (1728-1762)"
+    },
+    {
+      "id": "catherine2",
+      "explicitId": "catherine2",
+      "displayName": "Catherine II",
+      "name": "Catherine",
+      "surname": "II",
+      "birthDate": "1729",
+      "deathDate": "1796",
+      "nickname": "Catherine the Great",
+      "tags": [
+        "v"
+      ],
+      "raw": "Catherine II @catherine2 \"Catherine the Great\" [v] (1729-1796)"
+    },
+    {
+      "id": "paul1",
+      "explicitId": "paul1",
+      "displayName": "Paul I",
+      "name": "Paul",
+      "surname": "I",
+      "birthDate": "1754",
+      "deathDate": "1801",
+      "nickname": "Paul I",
+      "tags": [
+        "v"
+      ],
+      "raw": "Paul I @paul1 \"Paul I\" [v] (1754-1801)"
+    },
+    {
+      "id": "maria_feodorovna_sophie",
+      "explicitId": "maria_feodorovna_sophie",
+      "displayName": "Maria Feodorovna",
+      "name": "Maria",
+      "surname": "Feodorovna",
+      "birthDate": "1759",
+      "deathDate": "1828",
+      "tags": [],
+      "raw": "Maria Feodorovna @maria_feodorovna_sophie (1759-1828)"
+    },
+    {
+      "id": "alexander1",
+      "explicitId": "alexander1",
+      "displayName": "Alexander I",
+      "name": "Alexander",
+      "surname": "I",
+      "birthDate": "1777",
+      "deathDate": "1825",
+      "nickname": "Alexander I",
+      "tags": [
+        "v"
+      ],
+      "raw": "Alexander I @alexander1 \"Alexander I\" [v] (1777-1825)"
+    },
+    {
+      "id": "constantine_pavlovich",
+      "explicitId": "constantine_pavlovich",
+      "displayName": "Constantine Pavlovich",
+      "name": "Constantine",
+      "surname": "Pavlovich",
+      "birthDate": "1779",
+      "deathDate": "1831",
+      "tags": [],
+      "raw": "Constantine Pavlovich @constantine_pavlovich (1779-1831)"
+    },
+    {
+      "id": "nicholas1",
+      "explicitId": "nicholas1",
+      "displayName": "Nicholas I",
+      "name": "Nicholas",
+      "surname": "I",
+      "birthDate": "1796",
+      "deathDate": "1855",
+      "nickname": "Nicholas I",
+      "tags": [
+        "v"
+      ],
+      "raw": "Nicholas I @nicholas1 \"Nicholas I\" [v] (1796-1855)"
+    },
+    {
+      "id": "alexandra_feodorovna_charlotte",
+      "explicitId": "alexandra_feodorovna_charlotte",
+      "displayName": "Alexandra Feodorovna",
+      "name": "Alexandra",
+      "surname": "Feodorovna",
+      "birthDate": "1798",
+      "deathDate": "1860",
+      "tags": [],
+      "raw": "Alexandra Feodorovna @alexandra_feodorovna_charlotte (1798-1860)"
+    },
+    {
+      "id": "alexander2",
+      "explicitId": "alexander2",
+      "displayName": "Alexander II",
+      "name": "Alexander",
+      "surname": "II",
+      "birthDate": "1818",
+      "deathDate": "1881",
+      "nickname": "Alexander II",
+      "tags": [
+        "v"
+      ],
+      "raw": "Alexander II @alexander2 \"Alexander II\" [v] (1818-1881)"
+    },
+    {
+      "id": "maria_alexandrovna",
+      "explicitId": "maria_alexandrovna",
+      "displayName": "Maria Alexandrovna",
+      "name": "Maria",
+      "surname": "Alexandrovna",
+      "birthDate": "1824",
+      "deathDate": "1880",
+      "tags": [],
+      "raw": "Maria Alexandrovna @maria_alexandrovna (1824-1880)"
+    },
+    {
+      "id": "alexander3",
+      "explicitId": "alexander3",
+      "displayName": "Alexander III",
+      "name": "Alexander",
+      "surname": "III",
+      "birthDate": "1845",
+      "deathDate": "1894",
+      "nickname": "Alexander III",
+      "tags": [
+        "v"
+      ],
+      "raw": "Alexander III @alexander3 \"Alexander III\" [v] (1845-1894)"
+    },
+    {
+      "id": "maria_feodorovna_dagmar",
+      "explicitId": "maria_feodorovna_dagmar",
+      "displayName": "Maria Feodorovna",
+      "name": "Maria",
+      "surname": "Feodorovna",
+      "birthDate": "1847",
+      "deathDate": "1928",
+      "tags": [],
+      "raw": "Maria Feodorovna @maria_feodorovna_dagmar (1847-1928)"
+    },
+    {
+      "id": "nicholas2",
+      "explicitId": "nicholas2",
+      "displayName": "Nicholas II",
+      "name": "Nicholas",
+      "surname": "II",
+      "birthDate": "1868",
+      "deathDate": "1918",
+      "nickname": "Nicholas II",
+      "tags": [
+        "v"
+      ],
+      "raw": "Nicholas II @nicholas2 \"Nicholas II\" [v] (1868-1918)"
+    },
+    {
+      "id": "alexandra_feodorovna_alix",
+      "explicitId": "alexandra_feodorovna_alix",
+      "displayName": "Alexandra Feodorovna",
+      "name": "Alexandra",
+      "surname": "Feodorovna",
+      "birthDate": "1872",
+      "deathDate": "1918",
+      "tags": [],
+      "raw": "Alexandra Feodorovna @alexandra_feodorovna_alix (1872-1918)"
+    },
+    {
+      "id": "olga_nikolaevna",
+      "explicitId": "olga_nikolaevna",
+      "displayName": "Olga Nikolaevna",
+      "name": "Olga",
+      "surname": "Nikolaevna",
+      "birthDate": "1895",
+      "deathDate": "1918",
+      "tags": [],
+      "raw": "Olga Nikolaevna @olga_nikolaevna (1895-1918)"
+    },
+    {
+      "id": "tatiana_nikolaevna",
+      "explicitId": "tatiana_nikolaevna",
+      "displayName": "Tatiana Nikolaevna",
+      "name": "Tatiana",
+      "surname": "Nikolaevna",
+      "birthDate": "1897",
+      "deathDate": "1918",
+      "tags": [],
+      "raw": "Tatiana Nikolaevna @tatiana_nikolaevna (1897-1918)"
+    },
+    {
+      "id": "maria_nikolaevna",
+      "explicitId": "maria_nikolaevna",
+      "displayName": "Maria Nikolaevna",
+      "name": "Maria",
+      "surname": "Nikolaevna",
+      "birthDate": "1899",
+      "deathDate": "1918",
+      "tags": [],
+      "raw": "Maria Nikolaevna @maria_nikolaevna (1899-1918)"
+    },
+    {
+      "id": "anastasia_nikolaevna",
+      "explicitId": "anastasia_nikolaevna",
+      "displayName": "Anastasia Nikolaevna",
+      "name": "Anastasia",
+      "surname": "Nikolaevna",
+      "birthDate": "1901",
+      "deathDate": "1918",
+      "tags": [],
+      "raw": "Anastasia Nikolaevna @anastasia_nikolaevna (1901-1918)"
+    },
+    {
+      "id": "alexei_nikolaevich",
+      "explicitId": "alexei_nikolaevich",
+      "displayName": "Alexei Nikolaevich",
+      "name": "Alexei",
+      "surname": "Nikolaevich",
+      "birthDate": "1904",
+      "deathDate": "1918",
+      "tags": [],
+      "raw": "Alexei Nikolaevich @alexei_nikolaevich (1904-1918)"
+    },
+    {
+      "id": "vladimir_alexandrovich",
+      "explicitId": "vladimir_alexandrovich",
+      "displayName": "Vladimir Alexandrovich",
+      "name": "Vladimir",
+      "surname": "Alexandrovich",
+      "birthDate": "1847",
+      "deathDate": "1909",
+      "tags": [],
+      "raw": "Vladimir Alexandrovich @vladimir_alexandrovich (1847-1909)"
+    },
+    {
+      "id": "maria_alexandrovna_duchess",
+      "explicitId": "maria_alexandrovna_duchess",
+      "displayName": "Maria Alexandrovna",
+      "name": "Maria",
+      "surname": "Alexandrovna",
+      "birthDate": "1853",
+      "deathDate": "1920",
+      "tags": [],
+      "raw": "Maria Alexandrovna @maria_alexandrovna_duchess (1853-1920)"
+    },
+    {
+      "id": "konstantin_nikolaevich",
+      "explicitId": "konstantin_nikolaevich",
+      "displayName": "Konstantin Nikolaevich",
+      "name": "Konstantin",
+      "surname": "Nikolaevich",
+      "birthDate": "1827",
+      "deathDate": "1892",
+      "tags": [],
+      "raw": "Konstantin Nikolaevich @konstantin_nikolaevich (1827-1892)"
+    },
+    {
+      "id": "mikhail_nikolaevich",
+      "explicitId": "mikhail_nikolaevich",
+      "displayName": "Mikhail Nikolaevich",
+      "name": "Mikhail",
+      "surname": "Nikolaevich",
+      "birthDate": "1832",
+      "deathDate": "1909",
+      "tags": [],
+      "raw": "Mikhail Nikolaevich @mikhail_nikolaevich (1832-1909)"
+    },
+    {
+      "id": "michael_pavlovich",
+      "explicitId": "michael_pavlovich",
+      "displayName": "Michael Pavlovich",
+      "name": "Michael",
+      "surname": "Pavlovich",
+      "birthDate": "1798",
+      "deathDate": "1849",
+      "tags": [],
+      "raw": "Michael Pavlovich @michael_pavlovich (1798-1849)"
+    },
+    {
+      "id": "elizabeth_petrovna",
+      "explicitId": "elizabeth_petrovna",
+      "displayName": "Elizabeth Petrovna",
+      "name": "Elizabeth",
+      "surname": "Petrovna",
+      "birthDate": "1709",
+      "deathDate": "1762",
+      "nickname": "Elizabeth of Russia",
+      "tags": [
+        "v"
+      ],
+      "raw": "Elizabeth Petrovna @elizabeth_petrovna \"Elizabeth of Russia\" [v] (1709-1762)"
+    }
+  ],
+  "unions": [
+    {
+      "id": "u1",
+      "kind": "current",
+      "partnerIds": [
+        "michael1",
+        "eudoxia_streshneva"
+      ],
+      "line": 5,
+      "anchorPersonId": "michael1"
+    },
+    {
+      "id": "u2",
+      "kind": "current",
+      "partnerIds": [
+        "alexis1",
+        "maria_miloslavskaya"
+      ],
+      "line": 7,
+      "anchorPersonId": "alexis1"
+    },
+    {
+      "id": "u3",
+      "kind": "current",
+      "partnerIds": [
+        "ivan5",
+        "praskovia_saltykova"
+      ],
+      "line": 11,
+      "anchorPersonId": "ivan5"
+    },
+    {
+      "id": "u4",
+      "kind": "current",
+      "partnerIds": [
+        "catherine_ivanovna",
+        "charles_leopold"
+      ],
+      "line": 13,
+      "anchorPersonId": "catherine_ivanovna"
+    },
+    {
+      "id": "u5",
+      "kind": "current",
+      "partnerIds": [
+        "anna_leopoldovna",
+        "anthony_ulrich"
+      ],
+      "line": 15,
+      "anchorPersonId": "anna_leopoldovna"
+    },
+    {
+      "id": "u6",
+      "kind": "current",
+      "partnerIds": [
+        "alexis1",
+        "natalya_naryshkina"
+      ],
+      "line": 18,
+      "anchorPersonId": "alexis1"
+    },
+    {
+      "id": "u7",
+      "kind": "former",
+      "partnerIds": [
+        "peter1",
+        "eudoxia_lopukhina"
+      ],
+      "line": 20,
+      "anchorPersonId": "peter1"
+    },
+    {
+      "id": "u8",
+      "kind": "current",
+      "partnerIds": [
+        "alexei_petrovich",
+        "charlotte_christine"
+      ],
+      "line": 22,
+      "anchorPersonId": "alexei_petrovich"
+    },
+    {
+      "id": "u9",
+      "kind": "current",
+      "partnerIds": [
+        "peter1",
+        "catherine1"
+      ],
+      "line": 24,
+      "anchorPersonId": "peter1"
+    },
+    {
+      "id": "u10",
+      "kind": "current",
+      "partnerIds": [
+        "anna_petrovna",
+        "charles_frederick"
+      ],
+      "line": 26,
+      "anchorPersonId": "anna_petrovna"
+    },
+    {
+      "id": "u11",
+      "kind": "current",
+      "partnerIds": [
+        "peter3",
+        "catherine2"
+      ],
+      "line": 28,
+      "anchorPersonId": "peter3"
+    },
+    {
+      "id": "u12",
+      "kind": "current",
+      "partnerIds": [
+        "paul1",
+        "maria_feodorovna_sophie"
+      ],
+      "line": 30,
+      "anchorPersonId": "paul1"
+    },
+    {
+      "id": "u13",
+      "kind": "current",
+      "partnerIds": [
+        "nicholas1",
+        "alexandra_feodorovna_charlotte"
+      ],
+      "line": 34,
+      "anchorPersonId": "nicholas1"
+    },
+    {
+      "id": "u14",
+      "kind": "current",
+      "partnerIds": [
+        "alexander2",
+        "maria_alexandrovna"
+      ],
+      "line": 36,
+      "anchorPersonId": "alexander2"
+    },
+    {
+      "id": "u15",
+      "kind": "current",
+      "partnerIds": [
+        "alexander3",
+        "maria_feodorovna_dagmar"
+      ],
+      "line": 38,
+      "anchorPersonId": "alexander3"
+    },
+    {
+      "id": "u16",
+      "kind": "current",
+      "partnerIds": [
+        "nicholas2",
+        "alexandra_feodorovna_alix"
+      ],
+      "line": 40,
+      "anchorPersonId": "nicholas2"
+    }
+  ],
+  "childRelations": [
+    {
+      "id": "c1",
+      "unionId": "u1",
+      "childId": "alexis1",
+      "kind": "biological",
+      "line": 6
+    },
+    {
+      "id": "c2",
+      "unionId": "u2",
+      "childId": "feodor3",
+      "kind": "biological",
+      "line": 8
+    },
+    {
+      "id": "c3",
+      "unionId": "u2",
+      "childId": "sophia_alekseyevna",
+      "kind": "biological",
+      "line": 9
+    },
+    {
+      "id": "c4",
+      "unionId": "u2",
+      "childId": "ivan5",
+      "kind": "biological",
+      "line": 10
+    },
+    {
+      "id": "c5",
+      "unionId": "u3",
+      "childId": "catherine_ivanovna",
+      "kind": "biological",
+      "line": 12
+    },
+    {
+      "id": "c6",
+      "unionId": "u4",
+      "childId": "anna_leopoldovna",
+      "kind": "biological",
+      "line": 14
+    },
+    {
+      "id": "c7",
+      "unionId": "u5",
+      "childId": "ivan6",
+      "kind": "biological",
+      "line": 16
+    },
+    {
+      "id": "c8",
+      "unionId": "u3",
+      "childId": "anna_ioannovna",
+      "kind": "biological",
+      "line": 17
+    },
+    {
+      "id": "c9",
+      "unionId": "u6",
+      "childId": "peter1",
+      "kind": "biological",
+      "line": 19
+    },
+    {
+      "id": "c10",
+      "unionId": "u7",
+      "childId": "alexei_petrovich",
+      "kind": "biological",
+      "line": 21
+    },
+    {
+      "id": "c11",
+      "unionId": "u8",
+      "childId": "peter2",
+      "kind": "biological",
+      "line": 23
+    },
+    {
+      "id": "c12",
+      "unionId": "u9",
+      "childId": "anna_petrovna",
+      "kind": "biological",
+      "line": 25
+    },
+    {
+      "id": "c13",
+      "unionId": "u10",
+      "childId": "peter3",
+      "kind": "biological",
+      "line": 27
+    },
+    {
+      "id": "c14",
+      "unionId": "u11",
+      "childId": "paul1",
+      "kind": "biological",
+      "line": 29
+    },
+    {
+      "id": "c15",
+      "unionId": "u12",
+      "childId": "alexander1",
+      "kind": "biological",
+      "line": 31
+    },
+    {
+      "id": "c16",
+      "unionId": "u12",
+      "childId": "constantine_pavlovich",
+      "kind": "biological",
+      "line": 32
+    },
+    {
+      "id": "c17",
+      "unionId": "u12",
+      "childId": "nicholas1",
+      "kind": "biological",
+      "line": 33
+    },
+    {
+      "id": "c18",
+      "unionId": "u13",
+      "childId": "alexander2",
+      "kind": "biological",
+      "line": 35
+    },
+    {
+      "id": "c19",
+      "unionId": "u14",
+      "childId": "alexander3",
+      "kind": "biological",
+      "line": 37
+    },
+    {
+      "id": "c20",
+      "unionId": "u15",
+      "childId": "nicholas2",
+      "kind": "biological",
+      "line": 39
+    },
+    {
+      "id": "c21",
+      "unionId": "u16",
+      "childId": "olga_nikolaevna",
+      "kind": "biological",
+      "line": 41
+    },
+    {
+      "id": "c22",
+      "unionId": "u16",
+      "childId": "tatiana_nikolaevna",
+      "kind": "biological",
+      "line": 42
+    },
+    {
+      "id": "c23",
+      "unionId": "u16",
+      "childId": "maria_nikolaevna",
+      "kind": "biological",
+      "line": 43
+    },
+    {
+      "id": "c24",
+      "unionId": "u16",
+      "childId": "anastasia_nikolaevna",
+      "kind": "biological",
+      "line": 44
+    },
+    {
+      "id": "c25",
+      "unionId": "u16",
+      "childId": "alexei_nikolaevich",
+      "kind": "biological",
+      "line": 45
+    },
+    {
+      "id": "c26",
+      "unionId": "u14",
+      "childId": "vladimir_alexandrovich",
+      "kind": "biological",
+      "line": 46
+    },
+    {
+      "id": "c27",
+      "unionId": "u14",
+      "childId": "maria_alexandrovna_duchess",
+      "kind": "biological",
+      "line": 47
+    },
+    {
+      "id": "c28",
+      "unionId": "u13",
+      "childId": "konstantin_nikolaevich",
+      "kind": "biological",
+      "line": 48
+    },
+    {
+      "id": "c29",
+      "unionId": "u13",
+      "childId": "mikhail_nikolaevich",
+      "kind": "biological",
+      "line": 49
+    },
+    {
+      "id": "c30",
+      "unionId": "u12",
+      "childId": "michael_pavlovich",
+      "kind": "biological",
+      "line": 50
+    },
+    {
+      "id": "c31",
+      "unionId": "u9",
+      "childId": "elizabeth_petrovna",
+      "kind": "biological",
+      "line": 51
+    }
+  ],
+  "roots": [
+    {
+      "kind": "person",
+      "personId": "michael1",
+      "line": 4,
+      "incomingRelationKind": "biological",
+      "unions": [
+        {
+          "kind": "union",
+          "unionId": "u1",
+          "line": 5,
+          "children": [
+            {
+              "kind": "person",
+              "personId": "alexis1",
+              "line": 6,
+              "incomingRelationKind": "biological",
+              "unions": [
+                {
+                  "kind": "union",
+                  "unionId": "u2",
+                  "line": 7,
+                  "children": [
+                    {
+                      "kind": "person",
+                      "personId": "feodor3",
+                      "line": 8,
+                      "incomingRelationKind": "biological",
+                      "unions": []
+                    },
+                    {
+                      "kind": "person",
+                      "personId": "sophia_alekseyevna",
+                      "line": 9,
+                      "incomingRelationKind": "biological",
+                      "unions": []
+                    },
+                    {
+                      "kind": "person",
+                      "personId": "ivan5",
+                      "line": 10,
+                      "incomingRelationKind": "biological",
+                      "unions": [
+                        {
+                          "kind": "union",
+                          "unionId": "u3",
+                          "line": 11,
+                          "children": [
+                            {
+                              "kind": "person",
+                              "personId": "catherine_ivanovna",
+                              "line": 12,
+                              "incomingRelationKind": "biological",
+                              "unions": [
+                                {
+                                  "kind": "union",
+                                  "unionId": "u4",
+                                  "line": 13,
+                                  "children": [
+                                    {
+                                      "kind": "person",
+                                      "personId": "anna_leopoldovna",
+                                      "line": 14,
+                                      "incomingRelationKind": "biological",
+                                      "unions": [
+                                        {
+                                          "kind": "union",
+                                          "unionId": "u5",
+                                          "line": 15,
+                                          "children": [
+                                            {
+                                              "kind": "person",
+                                              "personId": "ivan6",
+                                              "line": 16,
+                                              "incomingRelationKind": "biological",
+                                              "unions": []
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "person",
+                              "personId": "anna_ioannovna",
+                              "line": 17,
+                              "incomingRelationKind": "biological",
+                              "unions": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "union",
+                  "unionId": "u6",
+                  "line": 18,
+                  "children": [
+                    {
+                      "kind": "person",
+                      "personId": "peter1",
+                      "line": 19,
+                      "incomingRelationKind": "biological",
+                      "unions": [
+                        {
+                          "kind": "union",
+                          "unionId": "u7",
+                          "line": 20,
+                          "children": [
+                            {
+                              "kind": "person",
+                              "personId": "alexei_petrovich",
+                              "line": 21,
+                              "incomingRelationKind": "biological",
+                              "unions": [
+                                {
+                                  "kind": "union",
+                                  "unionId": "u8",
+                                  "line": 22,
+                                  "children": [
+                                    {
+                                      "kind": "person",
+                                      "personId": "peter2",
+                                      "line": 23,
+                                      "incomingRelationKind": "biological",
+                                      "unions": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "union",
+                          "unionId": "u9",
+                          "line": 24,
+                          "children": [
+                            {
+                              "kind": "person",
+                              "personId": "anna_petrovna",
+                              "line": 25,
+                              "incomingRelationKind": "biological",
+                              "unions": [
+                                {
+                                  "kind": "union",
+                                  "unionId": "u10",
+                                  "line": 26,
+                                  "children": [
+                                    {
+                                      "kind": "person",
+                                      "personId": "peter3",
+                                      "line": 27,
+                                      "incomingRelationKind": "biological",
+                                      "unions": [
+                                        {
+                                          "kind": "union",
+                                          "unionId": "u11",
+                                          "line": 28,
+                                          "children": [
+                                            {
+                                              "kind": "person",
+                                              "personId": "paul1",
+                                              "line": 29,
+                                              "incomingRelationKind": "biological",
+                                              "unions": [
+                                                {
+                                                  "kind": "union",
+                                                  "unionId": "u12",
+                                                  "line": 30,
+                                                  "children": [
+                                                    {
+                                                      "kind": "person",
+                                                      "personId": "alexander1",
+                                                      "line": 31,
+                                                      "incomingRelationKind": "biological",
+                                                      "unions": []
+                                                    },
+                                                    {
+                                                      "kind": "person",
+                                                      "personId": "constantine_pavlovich",
+                                                      "line": 32,
+                                                      "incomingRelationKind": "biological",
+                                                      "unions": []
+                                                    },
+                                                    {
+                                                      "kind": "person",
+                                                      "personId": "nicholas1",
+                                                      "line": 33,
+                                                      "incomingRelationKind": "biological",
+                                                      "unions": [
+                                                        {
+                                                          "kind": "union",
+                                                          "unionId": "u13",
+                                                          "line": 34,
+                                                          "children": [
+                                                            {
+                                                              "kind": "person",
+                                                              "personId": "alexander2",
+                                                              "line": 35,
+                                                              "incomingRelationKind": "biological",
+                                                              "unions": [
+                                                                {
+                                                                  "kind": "union",
+                                                                  "unionId": "u14",
+                                                                  "line": 36,
+                                                                  "children": [
+                                                                    {
+                                                                      "kind": "person",
+                                                                      "personId": "alexander3",
+                                                                      "line": 37,
+                                                                      "incomingRelationKind": "biological",
+                                                                      "unions": [
+                                                                        {
+                                                                          "kind": "union",
+                                                                          "unionId": "u15",
+                                                                          "line": 38,
+                                                                          "children": [
+                                                                            {
+                                                                              "kind": "person",
+                                                                              "personId": "nicholas2",
+                                                                              "line": 39,
+                                                                              "incomingRelationKind": "biological",
+                                                                              "unions": [
+                                                                                {
+                                                                                  "kind": "union",
+                                                                                  "unionId": "u16",
+                                                                                  "line": 40,
+                                                                                  "children": [
+                                                                                    {
+                                                                                      "kind": "person",
+                                                                                      "personId": "olga_nikolaevna",
+                                                                                      "line": 41,
+                                                                                      "incomingRelationKind": "biological",
+                                                                                      "unions": []
+                                                                                    },
+                                                                                    {
+                                                                                      "kind": "person",
+                                                                                      "personId": "tatiana_nikolaevna",
+                                                                                      "line": 42,
+                                                                                      "incomingRelationKind": "biological",
+                                                                                      "unions": []
+                                                                                    },
+                                                                                    {
+                                                                                      "kind": "person",
+                                                                                      "personId": "maria_nikolaevna",
+                                                                                      "line": 43,
+                                                                                      "incomingRelationKind": "biological",
+                                                                                      "unions": []
+                                                                                    },
+                                                                                    {
+                                                                                      "kind": "person",
+                                                                                      "personId": "anastasia_nikolaevna",
+                                                                                      "line": 44,
+                                                                                      "incomingRelationKind": "biological",
+                                                                                      "unions": []
+                                                                                    },
+                                                                                    {
+                                                                                      "kind": "person",
+                                                                                      "personId": "alexei_nikolaevich",
+                                                                                      "line": 45,
+                                                                                      "incomingRelationKind": "biological",
+                                                                                      "unions": []
+                                                                                    }
+                                                                                  ]
+                                                                                }
+                                                                              ]
+                                                                            }
+                                                                          ]
+                                                                        }
+                                                                      ]
+                                                                    },
+                                                                    {
+                                                                      "kind": "person",
+                                                                      "personId": "vladimir_alexandrovich",
+                                                                      "line": 46,
+                                                                      "incomingRelationKind": "biological",
+                                                                      "unions": []
+                                                                    },
+                                                                    {
+                                                                      "kind": "person",
+                                                                      "personId": "maria_alexandrovna_duchess",
+                                                                      "line": 47,
+                                                                      "incomingRelationKind": "biological",
+                                                                      "unions": []
+                                                                    }
+                                                                  ]
+                                                                }
+                                                              ]
+                                                            },
+                                                            {
+                                                              "kind": "person",
+                                                              "personId": "konstantin_nikolaevich",
+                                                              "line": 48,
+                                                              "incomingRelationKind": "biological",
+                                                              "unions": []
+                                                            },
+                                                            {
+                                                              "kind": "person",
+                                                              "personId": "mikhail_nikolaevich",
+                                                              "line": 49,
+                                                              "incomingRelationKind": "biological",
+                                                              "unions": []
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "kind": "person",
+                                                      "personId": "michael_pavlovich",
+                                                      "line": 50,
+                                                      "incomingRelationKind": "biological",
+                                                      "unions": []
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "person",
+                              "personId": "elizabeth_petrovna",
+                              "line": 51,
+                              "incomingRelationKind": "biological",
+                              "unions": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

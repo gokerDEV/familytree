@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "title": "The Dutton Family — Yellowstone",
+  "persons": [
+    {
+      "id": "john_dutton2",
+      "explicitId": "john_dutton2",
+      "displayName": "John Dutton II",
+      "name": "John Dutton",
+      "surname": "II",
+      "tags": [
+        "v"
+      ],
+      "raw": "John Dutton II @john_dutton2 [v]"
+    },
+    {
+      "id": "unknown_dutton",
+      "explicitId": "unknown_dutton",
+      "displayName": "Unknown Dutton",
+      "name": "Unknown",
+      "surname": "Dutton",
+      "tags": [],
+      "raw": "Unknown Dutton @unknown_dutton"
+    },
+    {
+      "id": "john_dutton3",
+      "explicitId": "john_dutton3",
+      "displayName": "John Dutton III",
+      "name": "John Dutton",
+      "surname": "III",
+      "nickname": "John",
+      "tags": [
+        "v"
+      ],
+      "raw": "John Dutton III @john_dutton3 \"John\" [v]"
+    },
+    {
+      "id": "evelyn_dutton",
+      "explicitId": "evelyn_dutton",
+      "displayName": "Evelyn Dutton",
+      "name": "Evelyn",
+      "surname": "Dutton",
+      "birthDate": "?-1997",
+      "tags": [],
+      "raw": "Evelyn Dutton @evelyn_dutton (?-1997)"
+    },
+    {
+      "id": "lee_dutton",
+      "explicitId": "lee_dutton",
+      "displayName": "Lee Dutton",
+      "name": "Lee",
+      "surname": "Dutton",
+      "birthDate": "?-2018",
+      "tags": [
+        "m:heir"
+      ],
+      "raw": "Lee Dutton @lee_dutton [m:heir] (?-2018)"
+    },
+    {
+      "id": "beth_dutton",
+      "explicitId": "beth_dutton",
+      "displayName": "Beth Dutton",
+      "name": "Beth",
+      "surname": "Dutton",
+      "nickname": "Beth",
+      "tags": [
+        "v"
+      ],
+      "raw": "Beth Dutton @beth_dutton \"Beth\" [v]"
+    },
+    {
+      "id": "rip_wheeler",
+      "explicitId": "rip_wheeler",
+      "displayName": "Rip Wheeler",
+      "name": "Rip",
+      "surname": "Wheeler",
+      "nickname": "Rip",
+      "tags": [],
+      "raw": "Rip Wheeler @rip_wheeler \"Rip\""
+    },
+    {
+      "id": "carter_yellowstone",
+      "explicitId": "carter_yellowstone",
+      "displayName": "Carter",
+      "name": "Carter",
+      "surname": "",
+      "info": "Taken in by Beth and Rip",
+      "tags": [],
+      "raw": "Carter @carter_yellowstone {Taken in by Beth and Rip}"
+    },
+    {
+      "id": "kayce_dutton",
+      "explicitId": "kayce_dutton",
+      "displayName": "Kayce Dutton",
+      "name": "Kayce",
+      "surname": "Dutton",
+      "nickname": "Kayce",
+      "tags": [],
+      "raw": "Kayce Dutton @kayce_dutton \"Kayce\""
+    },
+    {
+      "id": "monica_dutton",
+      "explicitId": "monica_dutton",
+      "displayName": "Monica Long Dutton",
+      "name": "Monica Long",
+      "surname": "Dutton",
+      "nickname": "Monica",
+      "tags": [],
+      "raw": "Monica Long Dutton @monica_dutton \"Monica\""
+    },
+    {
+      "id": "tate_dutton",
+      "explicitId": "tate_dutton",
+      "displayName": "Tate Dutton",
+      "name": "Tate",
+      "surname": "Dutton",
+      "nickname": "Tate",
+      "tags": [],
+      "raw": "Tate Dutton @tate_dutton \"Tate\""
+    },
+    {
+      "id": "jamie_dutton",
+      "explicitId": "jamie_dutton",
+      "displayName": "Jamie Dutton",
+      "name": "Jamie",
+      "surname": "Dutton",
+      "nickname": "Jamie",
+      "tags": [
+        "m:adopted",
+        "m:biological"
+      ],
+      "raw": "Jamie Dutton @jamie_dutton \"Jamie\" [m:adopted]"
+    },
+    {
+      "id": "christina_yellowstone",
+      "explicitId": "christina_yellowstone",
+      "displayName": "Christina",
+      "name": "Christina",
+      "surname": "",
+      "tags": [],
+      "raw": "Christina @christina_yellowstone"
+    },
+    {
+      "id": "jamie_dutton_jr",
+      "explicitId": "jamie_dutton_jr",
+      "displayName": "Jamie Dutton Jr.",
+      "name": "Jamie Dutton",
+      "surname": "Jr.",
+      "tags": [],
+      "raw": "Jamie Dutton Jr. @jamie_dutton_jr"
+    },
+    {
+      "id": "garrett_randall",
+      "explicitId": "garrett_randall",
+      "displayName": "Garrett Randall",
+      "name": "Garrett",
+      "surname": "Randall",
+      "tags": [],
+      "raw": "Garrett Randall @garrett_randall"
+    },
+    {
+      "id": "phyllis_randall",
+      "explicitId": "phyllis_randall",
+      "displayName": "Phyllis Mary Randall",
+      "name": "Phyllis Mary",
+      "surname": "Randall",
+      "tags": [],
+      "raw": "Phyllis Mary Randall @phyllis_randall"
+    }
+  ],
+  "unions": [
+    {
+      "id": "u1",
+      "kind": "current",
+      "partnerIds": [
+        "john_dutton2",
+        "unknown_dutton"
+      ],
+      "line": 5,
+      "anchorPersonId": "john_dutton2"
+    },
+    {
+      "id": "u2",
+      "kind": "current",
+      "partnerIds": [
+        "john_dutton3",
+        "evelyn_dutton"
+      ],
+      "line": 7,
+      "anchorPersonId": "john_dutton3"
+    },
+    {
+      "id": "u3",
+      "kind": "current",
+      "partnerIds": [
+        "beth_dutton",
+        "rip_wheeler"
+      ],
+      "line": 10,
+      "anchorPersonId": "beth_dutton"
+    },
+    {
+      "id": "u4",
+      "kind": "current",
+      "partnerIds": [
+        "kayce_dutton",
+        "monica_dutton"
+      ],
+      "line": 13,
+      "anchorPersonId": "kayce_dutton"
+    },
+    {
+      "id": "u5",
+      "kind": "current",
+      "partnerIds": [
+        "jamie_dutton",
+        "christina_yellowstone"
+      ],
+      "line": 16,
+      "anchorPersonId": "jamie_dutton"
+    },
+    {
+      "id": "u6",
+      "kind": "current",
+      "partnerIds": [
+        "garrett_randall",
+        "phyllis_randall"
+      ],
+      "line": 20,
+      "anchorPersonId": "garrett_randall"
+    }
+  ],
+  "childRelations": [
+    {
+      "id": "c1",
+      "unionId": "u1",
+      "childId": "john_dutton3",
+      "kind": "biological",
+      "line": 6
+    },
+    {
+      "id": "c2",
+      "unionId": "u2",
+      "childId": "lee_dutton",
+      "kind": "biological",
+      "line": 8
+    },
+    {
+      "id": "c3",
+      "unionId": "u2",
+      "childId": "beth_dutton",
+      "kind": "biological",
+      "line": 9
+    },
+    {
+      "id": "c4",
+      "unionId": "u3",
+      "childId": "carter_yellowstone",
+      "kind": "adopted",
+      "line": 11
+    },
+    {
+      "id": "c5",
+      "unionId": "u2",
+      "childId": "kayce_dutton",
+      "kind": "biological",
+      "line": 12
+    },
+    {
+      "id": "c6",
+      "unionId": "u4",
+      "childId": "tate_dutton",
+      "kind": "biological",
+      "line": 14
+    },
+    {
+      "id": "c7",
+      "unionId": "u2",
+      "childId": "jamie_dutton",
+      "kind": "adopted",
+      "line": 15
+    },
+    {
+      "id": "c8",
+      "unionId": "u5",
+      "childId": "jamie_dutton_jr",
+      "kind": "biological",
+      "line": 17
+    },
+    {
+      "id": "c9",
+      "unionId": "u6",
+      "childId": "jamie_dutton",
+      "kind": "biological",
+      "line": 21
+    }
+  ],
+  "roots": [
+    {
+      "kind": "person",
+      "personId": "john_dutton2",
+      "line": 4,
+      "incomingRelationKind": "biological",
+      "unions": [
+        {
+          "kind": "union",
+          "unionId": "u1",
+          "line": 5,
+          "children": [
+            {
+              "kind": "person",
+              "personId": "john_dutton3",
+              "line": 6,
+              "incomingRelationKind": "biological",
+              "unions": [
+                {
+                  "kind": "union",
+                  "unionId": "u2",
+                  "line": 7,
+                  "children": [
+                    {
+                      "kind": "person",
+                      "personId": "lee_dutton",
+                      "line": 8,
+                      "incomingRelationKind": "biological",
+                      "unions": []
+                    },
+                    {
+                      "kind": "person",
+                      "personId": "beth_dutton",
+                      "line": 9,
+                      "incomingRelationKind": "biological",
+                      "unions": [
+                        {
+                          "kind": "union",
+                          "unionId": "u3",
+                          "line": 10,
+                          "children": [
+                            {
+                              "kind": "person",
+                              "personId": "carter_yellowstone",
+                              "line": 11,
+                              "incomingRelationKind": "adopted",
+                              "unions": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "person",
+                      "personId": "kayce_dutton",
+                      "line": 12,
+                      "incomingRelationKind": "biological",
+                      "unions": [
+                        {
+                          "kind": "union",
+                          "unionId": "u4",
+                          "line": 13,
+                          "children": [
+                            {
+                              "kind": "person",
+                              "personId": "tate_dutton",
+                              "line": 14,
+                              "incomingRelationKind": "biological",
+                              "unions": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "person",
+                      "personId": "jamie_dutton",
+                      "line": 15,
+                      "incomingRelationKind": "adopted",
+                      "unions": [
+                        {
+                          "kind": "union",
+                          "unionId": "u5",
+                          "line": 16,
+                          "children": [
+                            {
+                              "kind": "person",
+                              "personId": "jamie_dutton_jr",
+                              "line": 17,
+                              "incomingRelationKind": "biological",
+                              "unions": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "person",
+      "personId": "garrett_randall",
+      "line": 19,
+      "incomingRelationKind": "biological",
+      "unions": [
+        {
+          "kind": "union",
+          "unionId": "u6",
+          "line": 20,
+          "children": [
+            {
+              "kind": "person",
+              "personId": "jamie_dutton",
+              "line": 21,
+              "incomingRelationKind": "biological",
+              "unions": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

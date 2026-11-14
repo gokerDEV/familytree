@@ -27,6 +27,7 @@ import type {
   FamilyTreeLineStyle,
   FamilyTreeVisualConfig,
 } from "@/lib/familytree";
+import { REPOSITORY_URL } from "@/lib/site";
 
 interface FamilyTreeHowToSheetProps {
   visualConfig: FamilyTreeVisualConfig;
@@ -99,9 +100,12 @@ export function FamilyTreeHowToSheet({
         <ScrollArea className="flex-1 min-h-0 p-6 pt-4">
           <div className="flex flex-col gap-6">
             <div className="space-y-3">
-              <h3 className="font-medium text-sm">Notation Guide</h3>
+              <h3 className="font-medium text-sm">Notation Guide (FTMD v1)</h3>
               <div className="text-sm font-mono bg-muted p-3 rounded-md text-muted-foreground whitespace-pre">
-                {`+      marriage / spouse
+                {`<!-- ftmd v1 -->  version (first line, optional)
+# Title
+- Person            2 spaces per level
++      marriage / spouse
 x+     divorced / former spouse
 a+     adopted child relation
 ~      step / external relation
@@ -111,6 +115,14 @@ a+     adopted child relation
 {...}  plain text info
 [...]  status / inheritance / succession tag`}
               </div>
+              <a
+                href={`${REPOSITORY_URL}/blob/main/docs/ftmd-v1.md`}
+                target="_blank"
+                rel="noreferrer"
+                className="text-xs text-primary underline underline-offset-4"
+              >
+                Full FTMD v1 specification
+              </a>
             </div>
 
             <Separator />

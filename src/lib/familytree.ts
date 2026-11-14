@@ -2,6 +2,21 @@ export type FamilyTreeRelationKind = "biological" | "adopted" | "step";
 export type FamilyTreeUnionKind = "current" | "former";
 export type FamilyTreeIssueSeverity = "error" | "warning";
 
+/** Current (and only) FTMD notation version. */
+export const FTMD_VERSION = 1;
+export type FtmdVersion = typeof FTMD_VERSION;
+/** Version directive written as the first line of .ftmd files. */
+export const FTMD_VERSION_DIRECTIVE = `<!-- ftmd v${FTMD_VERSION} -->`;
+const FTMD_VERSION_DIRECTIVE_PATTERN = /^\s*<!--\s*ftmd\s+v(\d+)\s*-->\s*$/i;
+
+/** Prepends the version directive unless the source already declares one. */
+export function withFtmdVersionDirective(source: string): string {
+  const firstContentLine = source.split(/\r\n?|\n/).find((l) => l.trim());
+  if (firstContentLine && FTMD_VERSION_DIRECTIVE_PATTERN.test(firstContentLine))
+    return source;
+  return `${FTMD_VERSION_DIRECTIVE}\n${source}`;
+}
+
 export type FamilyTreeIssue = {
   line: number;
   column: number;
@@ -58,6 +73,8 @@ export type FamilyTreeUnionNode = {
 export type FamilyTreeRootNode = FamilyTreePersonNode | FamilyTreeUnionNode;
 
 export type FamilyTreeDocument = {
+  /** FTMD notation version. Documents without a directive are v1. */
+  version: FtmdVersion;
   title?: string;
   persons: FamilyTreePerson[];
   unions: FamilyTreeUnion[];
@@ -287,7 +304,8 @@ export function mergeFamilyTreeVisualConfig(
   };
 }
 
-export const DEFAULT_FAMILY_TREE_EXAMPLE = `# Yılmaz Krallığı / Ailesi
+export const DEFAULT_FAMILY_TREE_EXAMPLE = `<!-- ftmd v1 -->
+# Yılmaz Krallığı / Ailesi
 
 - Ahmet Yılmaz @ahmet1945 "Kral Ahmet" (1945)
   - + Ayşe Yılmaz @ayse1948 "Kraliçe Ayşe" (1948)
@@ -401,6 +419,7 @@ export function parseFamilyTree(
     roots: [],
   };
   const stack: StackEntry[] = [];
+  let seenContent = false;
 
   source
     .replace(/\r\n?/g, "\n")
@@ -408,6 +427,34 @@ export function parseFamilyTree(
     .forEach((rawLine, index) => {
       const line = index + 1;
       if (!rawLine.trim()) return;
+
+      const directive = rawLine.match(FTMD_VERSION_DIRECTIVE_PATTERN);
+      if (directive) {
+        if (seenContent) {
+          issues.push(
+            issue(
+              line,
+              1,
+              "error",
+              "misplaced-version",
+              "The version directive must be the first non-blank line.",
+            ),
+          );
+        } else if (Number(directive[1]) !== FTMD_VERSION) {
+          issues.push(
+            issue(
+              line,
+              1,
+              "error",
+              "unsupported-version",
+              `Unsupported notation version v${directive[1]}. This app supports ftmd v${FTMD_VERSION}.`,
+            ),
+          );
+        }
+        seenContent = true;
+        return;
+      }
+      seenContent = true;
 
       if (/^\s*#\s+/.test(rawLine)) {
         document.title ??= rawLine.replace(/^\s*#+\s+/, "").trim();
@@ -571,6 +618,7 @@ export function parseFamilyTree(
     });
 
   const finalDocument: FamilyTreeDocument = {
+    version: FTMD_VERSION,
     title: document.title,
     persons: Array.from(document.personsById.values()),
     unions: document.unions,
@@ -1583,10 +1631,22 @@ function slug(value: string): string {
       .normalize("NFKD")
       .replace(/[\u0300-\u036f]/g, "")
       .toLowerCase()
-      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/[ıßæœøłđþ]/g, (char) => SLUG_TRANSLITERATION[char] ?? char)
+      .replace(/[^\p{L}\p{N}]+/gu, "-")
       .replace(/(^-|-$)/g, "") || "person"
   );
 }
+
+const SLUG_TRANSLITERATION: Record<string, string> = {
+  ı: "i",
+  ß: "ss",
+  æ: "ae",
+  œ: "oe",
+  ø: "o",
+  ł: "l",
+  đ: "d",
+  þ: "th",
+};
 
 function truncate(value: string, maxLength: number): string {
   return value.length <= maxLength

@@ -1,0 +1,342 @@
+{
+  "version": 1,
+  "title": "The Skywalker Family — Compact Portrait Tree",
+  "persons": [
+    {
+      "id": "shmi_skywalker",
+      "explicitId": "shmi_skywalker",
+      "displayName": "Shmi Skywalker",
+      "name": "Shmi",
+      "surname": "Skywalker",
+      "nickname": "Shmi",
+      "tags": [],
+      "raw": "Shmi Skywalker @shmi_skywalker \"Shmi\""
+    },
+    {
+      "id": "cliegg_lars",
+      "explicitId": "cliegg_lars",
+      "displayName": "Cliegg Lars",
+      "name": "Cliegg",
+      "surname": "Lars",
+      "nickname": "Cliegg Lars",
+      "tags": [],
+      "raw": "Cliegg Lars @cliegg_lars \"Cliegg Lars\""
+    },
+    {
+      "id": "owen_lars",
+      "explicitId": "owen_lars",
+      "displayName": "Owen Lars",
+      "name": "Owen",
+      "surname": "Lars",
+      "nickname": "Owen",
+      "tags": [],
+      "raw": "Owen Lars @owen_lars \"Owen\""
+    },
+    {
+      "id": "beru_lars",
+      "explicitId": "beru_lars",
+      "displayName": "Beru Whitesun Lars",
+      "name": "Beru Whitesun",
+      "surname": "Lars",
+      "nickname": "Beru",
+      "tags": [],
+      "raw": "Beru Whitesun Lars @beru_lars \"Beru\""
+    },
+    {
+      "id": "luke_skywalker",
+      "explicitId": "luke_skywalker",
+      "displayName": "Luke Skywalker",
+      "name": "Luke",
+      "surname": "Skywalker",
+      "nickname": "Raised by Owen & Beru",
+      "tags": [
+        "v"
+      ],
+      "raw": "Luke Skywalker @luke_skywalker \"Raised by Owen & Beru\""
+    },
+    {
+      "id": "anakin_skywalker",
+      "explicitId": "anakin_skywalker",
+      "displayName": "Anakin Skywalker",
+      "name": "Anakin",
+      "surname": "Skywalker",
+      "nickname": "Darth Vader",
+      "tags": [
+        "v"
+      ],
+      "raw": "Anakin Skywalker @anakin_skywalker \"Darth Vader\" [v]"
+    },
+    {
+      "id": "padme_amidala",
+      "explicitId": "padme_amidala",
+      "displayName": "Padmé Amidala",
+      "name": "Padmé",
+      "surname": "Amidala",
+      "nickname": "Padmé",
+      "tags": [],
+      "raw": "Padmé Amidala @padme_amidala \"Padmé\""
+    },
+    {
+      "id": "leia_organa",
+      "explicitId": "leia_organa",
+      "displayName": "Leia Organa",
+      "name": "Leia",
+      "surname": "Organa",
+      "nickname": "Leia",
+      "tags": [
+        "v"
+      ],
+      "raw": "Leia Organa @leia_organa \"Leia\" [v]"
+    },
+    {
+      "id": "han_solo",
+      "explicitId": "han_solo",
+      "displayName": "Han Solo",
+      "name": "Han",
+      "surname": "Solo",
+      "nickname": "Han",
+      "tags": [],
+      "raw": "Han Solo @han_solo \"Han\""
+    },
+    {
+      "id": "ben_solo",
+      "explicitId": "ben_solo",
+      "displayName": "Ben Solo",
+      "name": "Ben",
+      "surname": "Solo",
+      "nickname": "Kylo Ren",
+      "tags": [
+        "m:heir"
+      ],
+      "raw": "Ben Solo @ben_solo \"Kylo Ren\" [m:heir]"
+    },
+    {
+      "id": "bail_organa",
+      "explicitId": "bail_organa",
+      "displayName": "Bail Organa",
+      "name": "Bail",
+      "surname": "Organa",
+      "nickname": "Bail",
+      "tags": [],
+      "raw": "Bail Organa @bail_organa \"Bail\""
+    },
+    {
+      "id": "breha_organa",
+      "explicitId": "breha_organa",
+      "displayName": "Breha Organa",
+      "name": "Breha",
+      "surname": "Organa",
+      "nickname": "Breha",
+      "tags": [],
+      "raw": "Breha Organa @breha_organa \"Breha\""
+    }
+  ],
+  "unions": [
+    {
+      "id": "u1",
+      "kind": "current",
+      "partnerIds": [
+        "shmi_skywalker",
+        "cliegg_lars"
+      ],
+      "line": 5,
+      "anchorPersonId": "shmi_skywalker"
+    },
+    {
+      "id": "u2",
+      "kind": "current",
+      "partnerIds": [
+        "owen_lars",
+        "beru_lars"
+      ],
+      "line": 7,
+      "anchorPersonId": "owen_lars"
+    },
+    {
+      "id": "u3",
+      "kind": "current",
+      "partnerIds": [
+        "anakin_skywalker",
+        "padme_amidala"
+      ],
+      "line": 10,
+      "anchorPersonId": "anakin_skywalker"
+    },
+    {
+      "id": "u4",
+      "kind": "current",
+      "partnerIds": [
+        "leia_organa",
+        "han_solo"
+      ],
+      "line": 13,
+      "anchorPersonId": "leia_organa"
+    },
+    {
+      "id": "u5",
+      "kind": "current",
+      "partnerIds": [
+        "bail_organa",
+        "breha_organa"
+      ],
+      "line": 17,
+      "anchorPersonId": "bail_organa"
+    }
+  ],
+  "childRelations": [
+    {
+      "id": "c1",
+      "unionId": "u1",
+      "childId": "owen_lars",
+      "kind": "step",
+      "line": 6
+    },
+    {
+      "id": "c2",
+      "unionId": "u2",
+      "childId": "luke_skywalker",
+      "kind": "step",
+      "line": 8
+    },
+    {
+      "id": "c3",
+      "unionId": "u1",
+      "childId": "anakin_skywalker",
+      "kind": "biological",
+      "line": 9
+    },
+    {
+      "id": "c4",
+      "unionId": "u3",
+      "childId": "luke_skywalker",
+      "kind": "biological",
+      "line": 11
+    },
+    {
+      "id": "c5",
+      "unionId": "u3",
+      "childId": "leia_organa",
+      "kind": "biological",
+      "line": 12
+    },
+    {
+      "id": "c6",
+      "unionId": "u4",
+      "childId": "ben_solo",
+      "kind": "biological",
+      "line": 14
+    },
+    {
+      "id": "c7",
+      "unionId": "u5",
+      "childId": "leia_organa",
+      "kind": "adopted",
+      "line": 18
+    }
+  ],
+  "roots": [
+    {
+      "kind": "person",
+      "personId": "shmi_skywalker",
+      "line": 4,
+      "incomingRelationKind": "biological",
+      "unions": [
+        {
+          "kind": "union",
+          "unionId": "u1",
+          "line": 5,
+          "children": [
+            {
+              "kind": "person",
+              "personId": "owen_lars",
+              "line": 6,
+              "incomingRelationKind": "step",
+              "unions": [
+                {
+                  "kind": "union",
+                  "unionId": "u2",
+                  "line": 7,
+                  "children": [
+                    {
+                      "kind": "person",
+                      "personId": "luke_skywalker",
+                      "line": 8,
+                      "incomingRelationKind": "step",
+                      "unions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "person",
+              "personId": "anakin_skywalker",
+              "line": 9,
+              "incomingRelationKind": "biological",
+              "unions": [
+                {
+                  "kind": "union",
+                  "unionId": "u3",
+                  "line": 10,
+                  "children": [
+                    {
+                      "kind": "person",
+                      "personId": "luke_skywalker",
+                      "line": 11,
+                      "incomingRelationKind": "biological",
+                      "unions": []
+                    },
+                    {
+                      "kind": "person",
+                      "personId": "leia_organa",
+                      "line": 12,
+                      "incomingRelationKind": "biological",
+                      "unions": [
+                        {
+                          "kind": "union",
+                          "unionId": "u4",
+                          "line": 13,
+                          "children": [
+                            {
+                              "kind": "person",
+                              "personId": "ben_solo",
+                              "line": 14,
+                              "incomingRelationKind": "biological",
+                              "unions": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "person",
+      "personId": "bail_organa",
+      "line": 16,
+      "incomingRelationKind": "biological",
+      "unions": [
+        {
+          "kind": "union",
+          "unionId": "u5",
+          "line": 17,
+          "children": [
+            {
+              "kind": "person",
+              "personId": "leia_organa",
+              "line": 18,
+              "incomingRelationKind": "adopted",
+              "unions": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,363 @@
+{
+  "version": 1,
+  "title": "The Duck Family",
+  "persons": [
+    {
+      "id": "fergus_mcduck",
+      "explicitId": "fergus_mcduck",
+      "displayName": "Fergus McDuck",
+      "name": "Fergus",
+      "surname": "McDuck",
+      "tags": [],
+      "raw": "Fergus McDuck @fergus_mcduck"
+    },
+    {
+      "id": "downy_odrake",
+      "explicitId": "downy_odrake",
+      "displayName": "Downy O'Drake",
+      "name": "Downy",
+      "surname": "O'Drake",
+      "tags": [],
+      "raw": "Downy O'Drake @downy_odrake"
+    },
+    {
+      "id": "scrooge_mcduck",
+      "explicitId": "scrooge_mcduck",
+      "displayName": "Scrooge McDuck",
+      "name": "Scrooge",
+      "surname": "McDuck",
+      "nickname": "Scrooge",
+      "tags": [
+        "v"
+      ],
+      "raw": "Scrooge McDuck @scrooge_mcduck \"Scrooge\" [v]"
+    },
+    {
+      "id": "matilda_mcduck",
+      "explicitId": "matilda_mcduck",
+      "displayName": "Matilda McDuck",
+      "name": "Matilda",
+      "surname": "McDuck",
+      "nickname": "Matilda",
+      "tags": [],
+      "raw": "Matilda McDuck @matilda_mcduck \"Matilda\""
+    },
+    {
+      "id": "hortense_mcduck",
+      "explicitId": "hortense_mcduck",
+      "displayName": "Hortense McDuck",
+      "name": "Hortense",
+      "surname": "McDuck",
+      "nickname": "Hortense",
+      "tags": [],
+      "raw": "Hortense McDuck @hortense_mcduck \"Hortense\""
+    },
+    {
+      "id": "quackmore_duck",
+      "explicitId": "quackmore_duck",
+      "displayName": "Quackmore Duck",
+      "name": "Quackmore",
+      "surname": "Duck",
+      "tags": [],
+      "raw": "Quackmore Duck @quackmore_duck"
+    },
+    {
+      "id": "donald_duck",
+      "explicitId": "donald_duck",
+      "displayName": "Donald Duck",
+      "name": "Donald",
+      "surname": "Duck",
+      "nickname": "Donald",
+      "tags": [
+        "v"
+      ],
+      "raw": "Donald Duck @donald_duck \"Donald\" [v]"
+    },
+    {
+      "id": "della_duck",
+      "explicitId": "della_duck",
+      "displayName": "Della Duck",
+      "name": "Della",
+      "surname": "Duck",
+      "nickname": "Della",
+      "tags": [],
+      "raw": "Della Duck @della_duck \"Della\""
+    },
+    {
+      "id": "unknown_triplets_father",
+      "explicitId": "unknown_triplets_father",
+      "displayName": "Unknown Father",
+      "name": "Unknown",
+      "surname": "Father",
+      "tags": [],
+      "raw": "Unknown Father @unknown_triplets_father"
+    },
+    {
+      "id": "huey_duck",
+      "explicitId": "huey_duck",
+      "displayName": "Huey Duck",
+      "name": "Huey",
+      "surname": "Duck",
+      "nickname": "Huey",
+      "tags": [],
+      "raw": "Huey Duck @huey_duck \"Huey\""
+    },
+    {
+      "id": "dewey_duck",
+      "explicitId": "dewey_duck",
+      "displayName": "Dewey Duck",
+      "name": "Dewey",
+      "surname": "Duck",
+      "nickname": "Dewey",
+      "tags": [],
+      "raw": "Dewey Duck @dewey_duck \"Dewey\""
+    },
+    {
+      "id": "louie_duck",
+      "explicitId": "louie_duck",
+      "displayName": "Louie Duck",
+      "name": "Louie",
+      "surname": "Duck",
+      "nickname": "Louie",
+      "tags": [],
+      "raw": "Louie Duck @louie_duck \"Louie\""
+    },
+    {
+      "id": "grandma_duck",
+      "explicitId": "grandma_duck",
+      "displayName": "Elvira Coot",
+      "name": "Elvira",
+      "surname": "Coot",
+      "nickname": "Grandma Duck",
+      "tags": [],
+      "raw": "Elvira Coot @grandma_duck \"Grandma Duck\""
+    },
+    {
+      "id": "humperdink_duck",
+      "explicitId": "humperdink_duck",
+      "displayName": "Humperdink Duck",
+      "name": "Humperdink",
+      "surname": "Duck",
+      "tags": [],
+      "raw": "Humperdink Duck @humperdink_duck"
+    }
+  ],
+  "unions": [
+    {
+      "id": "u1",
+      "kind": "current",
+      "partnerIds": [
+        "fergus_mcduck",
+        "downy_odrake"
+      ],
+      "line": 5,
+      "anchorPersonId": "fergus_mcduck"
+    },
+    {
+      "id": "u2",
+      "kind": "current",
+      "partnerIds": [
+        "hortense_mcduck",
+        "quackmore_duck"
+      ],
+      "line": 9,
+      "anchorPersonId": "hortense_mcduck"
+    },
+    {
+      "id": "u3",
+      "kind": "current",
+      "partnerIds": [
+        "della_duck",
+        "unknown_triplets_father"
+      ],
+      "line": 12,
+      "anchorPersonId": "della_duck"
+    },
+    {
+      "id": "u4",
+      "kind": "current",
+      "partnerIds": [
+        "grandma_duck",
+        "humperdink_duck"
+      ],
+      "line": 18,
+      "anchorPersonId": "grandma_duck"
+    }
+  ],
+  "childRelations": [
+    {
+      "id": "c1",
+      "unionId": "u1",
+      "childId": "scrooge_mcduck",
+      "kind": "biological",
+      "line": 6
+    },
+    {
+      "id": "c2",
+      "unionId": "u1",
+      "childId": "matilda_mcduck",
+      "kind": "biological",
+      "line": 7
+    },
+    {
+      "id": "c3",
+      "unionId": "u1",
+      "childId": "hortense_mcduck",
+      "kind": "biological",
+      "line": 8
+    },
+    {
+      "id": "c4",
+      "unionId": "u2",
+      "childId": "donald_duck",
+      "kind": "biological",
+      "line": 10
+    },
+    {
+      "id": "c5",
+      "unionId": "u2",
+      "childId": "della_duck",
+      "kind": "biological",
+      "line": 11
+    },
+    {
+      "id": "c6",
+      "unionId": "u3",
+      "childId": "huey_duck",
+      "kind": "biological",
+      "line": 13
+    },
+    {
+      "id": "c7",
+      "unionId": "u3",
+      "childId": "dewey_duck",
+      "kind": "biological",
+      "line": 14
+    },
+    {
+      "id": "c8",
+      "unionId": "u3",
+      "childId": "louie_duck",
+      "kind": "biological",
+      "line": 15
+    },
+    {
+      "id": "c9",
+      "unionId": "u4",
+      "childId": "quackmore_duck",
+      "kind": "biological",
+      "line": 19
+    }
+  ],
+  "roots": [
+    {
+      "kind": "person",
+      "personId": "fergus_mcduck",
+      "line": 4,
+      "incomingRelationKind": "biological",
+      "unions": [
+        {
+          "kind": "union",
+          "unionId": "u1",
+          "line": 5,
+          "children": [
+            {
+              "kind": "person",
+              "personId": "scrooge_mcduck",
+              "line": 6,
+              "incomingRelationKind": "biological",
+              "unions": []
+            },
+            {
+              "kind": "person",
+              "personId": "matilda_mcduck",
+              "line": 7,
+              "incomingRelationKind": "biological",
+              "unions": []
+            },
+            {
+              "kind": "person",
+              "personId": "hortense_mcduck",
+              "line": 8,
+              "incomingRelationKind": "biological",
+              "unions": [
+                {
+                  "kind": "union",
+                  "unionId": "u2",
+                  "line": 9,
+                  "children": [
+                    {
+                      "kind": "person",
+                      "personId": "donald_duck",
+                      "line": 10,
+                      "incomingRelationKind": "biological",
+                      "unions": []
+                    },
+                    {
+                      "kind": "person",
+                      "personId": "della_duck",
+                      "line": 11,
+                      "incomingRelationKind": "biological",
+                      "unions": [
+                        {
+                          "kind": "union",
+                          "unionId": "u3",
+                          "line": 12,
+                          "children": [
+                            {
+                              "kind": "person",
+                              "personId": "huey_duck",
+                              "line": 13,
+                              "incomingRelationKind": "biological",
+                              "unions": []
+                            },
+                            {
+                              "kind": "person",
+                              "personId": "dewey_duck",
+                              "line": 14,
+                              "incomingRelationKind": "biological",
+                              "unions": []
+                            },
+                            {
+                              "kind": "person",
+                              "personId": "louie_duck",
+                              "line": 15,
+                              "incomingRelationKind": "biological",
+                              "unions": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "person",
+      "personId": "grandma_duck",
+      "line": 17,
+      "incomingRelationKind": "biological",
+      "unions": [
+        {
+          "kind": "union",
+          "unionId": "u4",
+          "line": 18,
+          "children": [
+            {
+              "kind": "person",
+              "personId": "quackmore_duck",
+              "line": 19,
+              "incomingRelationKind": "biological",
+              "unions": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

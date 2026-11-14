@@ -1,0 +1,354 @@
+{
+  "version": 1,
+  "title": "The Simpsons Family",
+  "persons": [
+    {
+      "id": "abraham_simpson",
+      "explicitId": "abraham_simpson",
+      "displayName": "Abraham Simpson",
+      "name": "Abraham",
+      "surname": "Simpson",
+      "nickname": "Grampa Abe",
+      "tags": [],
+      "raw": "Abraham Simpson @abraham_simpson \"Grampa Abe\""
+    },
+    {
+      "id": "mona_simpson",
+      "explicitId": "mona_simpson",
+      "displayName": "Mona Simpson",
+      "name": "Mona",
+      "surname": "Simpson",
+      "tags": [],
+      "raw": "Mona Simpson @mona_simpson"
+    },
+    {
+      "id": "herbert_powell",
+      "explicitId": "herbert_powell",
+      "displayName": "Herbert Powell",
+      "name": "Herbert",
+      "surname": "Powell",
+      "nickname": "Herb",
+      "tags": [],
+      "raw": "Herbert Powell @herbert_powell \"Herb\""
+    },
+    {
+      "id": "homer_simpson",
+      "explicitId": "homer_simpson",
+      "displayName": "Homer Simpson",
+      "name": "Homer",
+      "surname": "Simpson",
+      "nickname": "Homer",
+      "tags": [
+        "v"
+      ],
+      "raw": "Homer Simpson @homer_simpson \"Homer\" [v]"
+    },
+    {
+      "id": "marge_simpson",
+      "explicitId": "marge_simpson",
+      "displayName": "Marge Bouvier",
+      "name": "Marge",
+      "surname": "Bouvier",
+      "nickname": "Marge",
+      "tags": [
+        "v"
+      ],
+      "raw": "Marge Bouvier @marge_simpson \"Marge\" [v]"
+    },
+    {
+      "id": "bart_simpson",
+      "explicitId": "bart_simpson",
+      "displayName": "Bart Simpson",
+      "name": "Bart",
+      "surname": "Simpson",
+      "nickname": "Bart",
+      "tags": [],
+      "raw": "Bart Simpson @bart_simpson \"Bart\""
+    },
+    {
+      "id": "lisa_simpson",
+      "explicitId": "lisa_simpson",
+      "displayName": "Lisa Simpson",
+      "name": "Lisa",
+      "surname": "Simpson",
+      "nickname": "Lisa",
+      "tags": [],
+      "raw": "Lisa Simpson @lisa_simpson \"Lisa\""
+    },
+    {
+      "id": "maggie_simpson",
+      "explicitId": "maggie_simpson",
+      "displayName": "Maggie Simpson",
+      "name": "Maggie",
+      "surname": "Simpson",
+      "nickname": "Maggie",
+      "tags": [],
+      "raw": "Maggie Simpson @maggie_simpson \"Maggie\""
+    },
+    {
+      "id": "clancy_bouvier",
+      "explicitId": "clancy_bouvier",
+      "displayName": "Clancy Bouvier",
+      "name": "Clancy",
+      "surname": "Bouvier",
+      "tags": [],
+      "raw": "Clancy Bouvier @clancy_bouvier"
+    },
+    {
+      "id": "jacqueline_bouvier",
+      "explicitId": "jacqueline_bouvier",
+      "displayName": "Jacqueline Bouvier",
+      "name": "Jacqueline",
+      "surname": "Bouvier",
+      "tags": [],
+      "raw": "Jacqueline Bouvier @jacqueline_bouvier"
+    },
+    {
+      "id": "patty_bouvier",
+      "explicitId": "patty_bouvier",
+      "displayName": "Patty Bouvier",
+      "name": "Patty",
+      "surname": "Bouvier",
+      "nickname": "Patty",
+      "tags": [],
+      "raw": "Patty Bouvier @patty_bouvier \"Patty\""
+    },
+    {
+      "id": "selma_bouvier",
+      "explicitId": "selma_bouvier",
+      "displayName": "Selma Bouvier",
+      "name": "Selma",
+      "surname": "Bouvier",
+      "nickname": "Selma",
+      "tags": [],
+      "raw": "Selma Bouvier @selma_bouvier \"Selma\""
+    },
+    {
+      "id": "ling_bouvier",
+      "explicitId": "ling_bouvier",
+      "displayName": "Ling Bouvier",
+      "name": "Ling",
+      "surname": "Bouvier",
+      "nickname": "Ling",
+      "tags": [],
+      "raw": "Ling Bouvier @ling_bouvier \"Ling\""
+    }
+  ],
+  "unions": [
+    {
+      "id": "u1",
+      "kind": "current",
+      "partnerIds": [
+        "abraham_simpson",
+        "mona_simpson"
+      ],
+      "line": 5,
+      "anchorPersonId": "abraham_simpson"
+    },
+    {
+      "id": "u2",
+      "kind": "current",
+      "partnerIds": [
+        "homer_simpson",
+        "marge_simpson"
+      ],
+      "line": 8,
+      "anchorPersonId": "homer_simpson"
+    },
+    {
+      "id": "u3",
+      "kind": "current",
+      "partnerIds": [
+        "clancy_bouvier",
+        "jacqueline_bouvier"
+      ],
+      "line": 14,
+      "anchorPersonId": "clancy_bouvier"
+    },
+    {
+      "id": "implicit-selma_bouvier-ling_bouvier-18",
+      "kind": "current",
+      "partnerIds": [
+        "selma_bouvier"
+      ],
+      "line": 18,
+      "anchorPersonId": "selma_bouvier"
+    }
+  ],
+  "childRelations": [
+    {
+      "id": "c1",
+      "unionId": "u1",
+      "childId": "herbert_powell",
+      "kind": "biological",
+      "line": 6
+    },
+    {
+      "id": "c2",
+      "unionId": "u1",
+      "childId": "homer_simpson",
+      "kind": "biological",
+      "line": 7
+    },
+    {
+      "id": "c3",
+      "unionId": "u2",
+      "childId": "bart_simpson",
+      "kind": "biological",
+      "line": 9
+    },
+    {
+      "id": "c4",
+      "unionId": "u2",
+      "childId": "lisa_simpson",
+      "kind": "biological",
+      "line": 10
+    },
+    {
+      "id": "c5",
+      "unionId": "u2",
+      "childId": "maggie_simpson",
+      "kind": "biological",
+      "line": 11
+    },
+    {
+      "id": "c6",
+      "unionId": "u3",
+      "childId": "marge_simpson",
+      "kind": "biological",
+      "line": 15
+    },
+    {
+      "id": "c7",
+      "unionId": "u3",
+      "childId": "patty_bouvier",
+      "kind": "biological",
+      "line": 16
+    },
+    {
+      "id": "c8",
+      "unionId": "u3",
+      "childId": "selma_bouvier",
+      "kind": "biological",
+      "line": 17
+    },
+    {
+      "id": "c9",
+      "parentId": "selma_bouvier",
+      "childId": "ling_bouvier",
+      "kind": "adopted",
+      "line": 18
+    }
+  ],
+  "roots": [
+    {
+      "kind": "person",
+      "personId": "abraham_simpson",
+      "line": 4,
+      "incomingRelationKind": "biological",
+      "unions": [
+        {
+          "kind": "union",
+          "unionId": "u1",
+          "line": 5,
+          "children": [
+            {
+              "kind": "person",
+              "personId": "herbert_powell",
+              "line": 6,
+              "incomingRelationKind": "biological",
+              "unions": []
+            },
+            {
+              "kind": "person",
+              "personId": "homer_simpson",
+              "line": 7,
+              "incomingRelationKind": "biological",
+              "unions": [
+                {
+                  "kind": "union",
+                  "unionId": "u2",
+                  "line": 8,
+                  "children": [
+                    {
+                      "kind": "person",
+                      "personId": "bart_simpson",
+                      "line": 9,
+                      "incomingRelationKind": "biological",
+                      "unions": []
+                    },
+                    {
+                      "kind": "person",
+                      "personId": "lisa_simpson",
+                      "line": 10,
+                      "incomingRelationKind": "biological",
+                      "unions": []
+                    },
+                    {
+                      "kind": "person",
+                      "personId": "maggie_simpson",
+                      "line": 11,
+                      "incomingRelationKind": "biological",
+                      "unions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "person",
+      "personId": "clancy_bouvier",
+      "line": 13,
+      "incomingRelationKind": "biological",
+      "unions": [
+        {
+          "kind": "union",
+          "unionId": "u3",
+          "line": 14,
+          "children": [
+            {
+              "kind": "person",
+              "personId": "marge_simpson",
+              "line": 15,
+              "incomingRelationKind": "biological",
+              "unions": []
+            },
+            {
+              "kind": "person",
+              "personId": "patty_bouvier",
+              "line": 16,
+              "incomingRelationKind": "biological",
+              "unions": []
+            },
+            {
+              "kind": "person",
+              "personId": "selma_bouvier",
+              "line": 17,
+              "incomingRelationKind": "biological",
+              "unions": [
+                {
+                  "kind": "union",
+                  "unionId": "implicit-selma_bouvier-ling_bouvier-18",
+                  "line": 18,
+                  "children": [
+                    {
+                      "kind": "person",
+                      "personId": "ling_bouvier",
+                      "line": 18,
+                      "incomingRelationKind": "adopted",
+                      "unions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

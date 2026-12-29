@@ -200,7 +200,7 @@ export function FamilyTreePreview({
       <ContextMenu>
         <ContextMenuTrigger
           ref={containerRef}
-          className="flex-1 overflow-hidden bg-background relative cursor-grab active:cursor-grabbing"
+          className="relative flex-1 overflow-hidden bg-muted/35 bg-[radial-gradient(color-mix(in_oklab,var(--border)_75%,transparent)_1px,transparent_1px)] [background-size:18px_18px] cursor-grab active:cursor-grabbing"
           onWheel={handleWheel}
           onPointerDown={handlePointerDown}
           onPointerMove={handlePointerMove}
@@ -214,7 +214,7 @@ export function FamilyTreePreview({
             }}
             // biome-ignore lint/security/noDangerouslySetInnerHtml: The SVG output is trusted
             dangerouslySetInnerHTML={{ __html: svg }}
-            className="absolute inset-0"
+            className="absolute inset-0 [&>svg]:rounded-xl [&>svg]:shadow-md [&>svg]:ring-1 [&>svg]:ring-border/60"
           />
         </ContextMenuTrigger>
         <ContextMenuContent>

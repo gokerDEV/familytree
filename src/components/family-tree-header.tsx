@@ -28,6 +28,8 @@ interface FamilyTreeHeaderProps {
   onOpenImagesSheet: () => void;
   onExportProject: () => void;
   onImportProject: (file: File) => void;
+  showBrand?: boolean;
+  showGitHubLink?: boolean;
 }
 
 type PendingConfirm = {
@@ -46,6 +48,8 @@ export function FamilyTreeHeader({
   onOpenImagesSheet,
   onExportProject,
   onImportProject,
+  showBrand = true,
+  showGitHubLink = true,
 }: FamilyTreeHeaderProps) {
   const { samples, getSampleLabel } = useSamples();
   const [pendingConfirm, setPendingConfirm] = useState<PendingConfirm | null>(
@@ -87,15 +91,17 @@ export function FamilyTreeHeader({
   };
 
   return (
-    <header className="flex h-14 items-center justify-between border-b border-border bg-background px-4">
-      <div className="flex items-center gap-4">
-        <a
-          href="/"
-          className="font-semibold text-foreground transition-colors hover:text-muted-foreground"
-          aria-label="Familytree home"
-        >
-          familyTree
-        </a>
+    <header className="flex min-h-12 flex-wrap items-center justify-between gap-2 border-b border-border bg-background/95 px-4 py-2">
+      <div className="flex flex-wrap items-center gap-2.5">
+        {showBrand && (
+          <a
+            href="/"
+            className="mr-1.5 font-semibold text-foreground transition-colors hover:text-muted-foreground"
+            aria-label="Familytree home"
+          >
+            familyTree
+          </a>
+        )}
         <Select value={activeSample} onValueChange={handleSampleChange}>
           <SelectTrigger
             className="w-[180px] h-8 text-xs"
@@ -181,14 +187,16 @@ export function FamilyTreeHeader({
           onChange={handleImportFile}
         />
         <FamilyTreeHowToSheet />
-        <a
-          href={REPOSITORY_URL}
-          target="_blank"
-          rel="noreferrer"
-          className={buttonVariants({ variant: "ghost", size: "sm" })}
-        >
-          GitHub
-        </a>
+        {showGitHubLink && (
+          <a
+            href={REPOSITORY_URL}
+            target="_blank"
+            rel="noreferrer"
+            className={buttonVariants({ variant: "ghost", size: "sm" })}
+          >
+            GitHub
+          </a>
+        )}
       </div>
 
       <FamilyTreeTemplateSheet
@@ -216,17 +224,13 @@ export function FamilyTreeHeader({
                 {pendingConfirm?.description}
               </Dialog.Description>
             </div>
-            <div className="flex flex-col-reverse sm:flex-row sm:justify-end sm:space-x-2 mt-4">
-              <Dialog.Close className="mt-2 sm:mt-0 inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-medium border border-input bg-background hover:bg-accent hover:text-accent-foreground h-9 px-4 py-2">
+            <div className="mt-4 flex flex-col-reverse gap-2 sm:flex-row sm:justify-end">
+              <Dialog.Close render={<Button variant="outline" />}>
                 Cancel
               </Dialog.Close>
-              <button
-                type="button"
-                onClick={confirm}
-                className="inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-medium bg-primary text-primary-foreground hover:bg-primary/90 h-9 px-4 py-2"
-              >
+              <Button type="button" onClick={confirm}>
                 Continue
-              </button>
+              </Button>
             </div>
           </Dialog.Popup>
         </Dialog.Portal>

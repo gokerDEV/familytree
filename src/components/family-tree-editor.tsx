@@ -4,6 +4,7 @@ import { markdown } from "@codemirror/lang-markdown";
 import CodeMirror from "@uiw/react-codemirror";
 import { useEffect, useState } from "react";
 import { useFamilyTreeStore } from "../hooks/use-family-tree-store";
+import { useIsDarkTheme } from "../hooks/use-is-dark-theme";
 import { downloadFile, fileSlug } from "../lib/download";
 import { parseFamilyTree, withFtmdVersionDirective } from "../lib/familytree";
 import { fetchCardTemplate } from "../lib/samples";
@@ -21,11 +22,18 @@ import {
 export interface FamilyTreeEditorProps {
   /** Base URL prefix for `/samples/*.ftmd` and `/templates/*.svg` assets. */
   assetBasePath?: string;
+  /** Show standalone brand wordmark in toolbar (disable when hosted inside a studio shell). */
+  showBrand?: boolean;
+  /** Show GitHub link in toolbar (disable when host shell already renders it). */
+  showGitHubLink?: boolean;
 }
 
 export function FamilyTreeEditor({
   assetBasePath = "",
+  showBrand = true,
+  showGitHubLink = true,
 }: FamilyTreeEditorProps = {}) {
+  const isDark = useIsDarkTheme();
   const store = useFamilyTreeStore(assetBasePath);
   const { visualConfig, reportError } = store;
   const [isImagesSheetOpen, setIsImagesSheetOpen] = useState(false);
@@ -99,6 +107,8 @@ export function FamilyTreeEditor({
         onOpenImagesSheet={() => setIsImagesSheetOpen(true)}
         onExportProject={handleExportProject}
         onImportProject={handleImportProject}
+        showBrand={showBrand}
+        showGitHubLink={showGitHubLink}
       />
 
       {!store.persistent && (
@@ -134,9 +144,10 @@ export function FamilyTreeEditor({
               <CodeMirror
                 value={store.source}
                 height="100%"
+                theme={isDark ? "dark" : "light"}
                 extensions={[markdown()]}
                 onChange={store.setSource}
-                className="absolute inset-0"
+                className="absolute inset-0 text-sm"
                 aria-label="Family tree notation (FTMD)"
               />
             </div>

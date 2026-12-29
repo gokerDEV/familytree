@@ -2,12 +2,6 @@
 
 import { AlertCircle } from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import {
-  ContextMenu,
-  ContextMenuContent,
-  ContextMenuItem,
-  ContextMenuTrigger,
-} from "./ui/context-menu";
 import { downloadFile, fileSlug } from "../lib/download";
 import {
   type FamilyTreeDataMap,
@@ -15,6 +9,12 @@ import {
   parseAndRenderFamilyTreeSvg,
   withFtmdVersionDirective,
 } from "../lib/familytree";
+import {
+  ContextMenu,
+  ContextMenuContent,
+  ContextMenuItem,
+  ContextMenuTrigger,
+} from "./ui/context-menu";
 
 interface FamilyTreePreviewProps {
   source: string;

@@ -1,6 +1,11 @@
 "use client";
 
 import { Lock } from "lucide-react";
+import type {
+  FamilyTreeConnectorShape,
+  FamilyTreeLineStyle,
+  FamilyTreeVisualConfig,
+} from "../lib/familytree";
 import { Button } from "./ui/button";
 import { Label } from "./ui/label";
 import { ScrollArea } from "./ui/scroll-area";
@@ -20,11 +25,6 @@ import {
 } from "./ui/sheet";
 import { Slider } from "./ui/slider";
 import { Switch } from "./ui/switch";
-import type {
-  FamilyTreeConnectorShape,
-  FamilyTreeLineStyle,
-  FamilyTreeVisualConfig,
-} from "../lib/familytree";
 
 interface FamilyTreeTemplateSheetProps {
   open: boolean;

@@ -16,6 +16,12 @@
       "@/*": ["./src/*"]
     }
   },
-  "include": ["src/**/*.ts", "src/**/*.tsx", "mcp/**/*.ts", "tests/**/*.ts", "**/*.mts"],
+  "include": [
+    "src/**/*.ts",
+    "src/**/*.tsx",
+    "mcp/**/*.ts",
+    "tests/**/*.ts",
+    "**/*.mts"
+  ],
   "exclude": ["node_modules"]
 }

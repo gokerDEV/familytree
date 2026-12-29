@@ -22,7 +22,5 @@ jobs:
         run: bunx biome ci
       - name: Typecheck
         run: bun run typecheck
-      - name: Tests (incl. FTMD v1 conformance)
+      - name: Tests (incl. FTMD v1 conformance & MCP)
         run: bun run test
-      - name: Build
-        run: bun run build

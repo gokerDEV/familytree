@@ -11,7 +11,9 @@ export interface FamilyTreeStudioHostContract {
   /** Optional initial FTMD source (e.g. loaded from user's saved project or MCP handoff). */
   initialSource?: string;
   /** Host quota/auth gate invoked before high-value exports (SVG/Print). Return false to block. */
-  onBeforeExport?: (format: FamilyTreeExportFormat) => Promise<boolean> | boolean;
+  onBeforeExport?: (
+    format: FamilyTreeExportFormat,
+  ) => Promise<boolean> | boolean;
   /** Telemetry/toast hook after export completes. */
   onExportComplete?: (format: FamilyTreeExportFormat) => void;
 }

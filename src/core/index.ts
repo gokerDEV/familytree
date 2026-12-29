@@ -2,13 +2,6 @@ export {
   DEFAULT_FAMILY_TREE_EXAMPLE,
   DEFAULT_FAMILY_TREE_THEME,
   DEFAULT_FAMILY_TREE_VISUAL_CONFIG,
-  FTMD_VERSION,
-  FTMD_VERSION_DIRECTIVE,
-  mergeFamilyTreeVisualConfig,
-  parseAndRenderFamilyTreeSvg,
-  parseFamilyTree,
-  renderFamilyTreeSvg,
-  withFtmdVersionDirective,
   type FamilyTreeChildRelation,
   type FamilyTreeConnectorShape,
   type FamilyTreeDataMap,
@@ -30,7 +23,14 @@ export {
   type FamilyTreeUnionNode,
   type FamilyTreeVisualConfig,
   type FamilyTreeVisualRule,
+  FTMD_VERSION,
+  FTMD_VERSION_DIRECTIVE,
   type FtmdVersion,
+  mergeFamilyTreeVisualConfig,
+  parseAndRenderFamilyTreeSvg,
+  parseFamilyTree,
+  renderFamilyTreeSvg,
+  withFtmdVersionDirective,
 } from "../lib/familytree";
 
 /** Compact FTMD v1 reference provided to AI assistants via MCP. */

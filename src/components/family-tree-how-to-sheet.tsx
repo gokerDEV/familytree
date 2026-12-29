@@ -1,5 +1,6 @@
 "use client";
 
+import { REPOSITORY_URL } from "../lib/site";
 import { buttonVariants } from "./ui/button";
 import { ScrollArea } from "./ui/scroll-area";
 import { Separator } from "./ui/separator";
@@ -11,7 +12,6 @@ import {
   SheetTitle,
   SheetTrigger,
 } from "./ui/sheet";
-import { REPOSITORY_URL } from "../lib/site";
 
 function Code({ children }: { children: string }) {
   return (

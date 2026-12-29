@@ -6,12 +6,12 @@
  */
 
 import {
+  type FamilyTreeConnectorShape,
   FTMD_MCP_SPEC,
   mergeFamilyTreeVisualConfig,
   parseAndRenderFamilyTreeSvg,
   parseFamilyTree,
   withFtmdVersionDirective,
-  type FamilyTreeConnectorShape,
 } from "../src/core";
 
 export interface JsonRpcRequest {
@@ -38,7 +38,11 @@ export const MCP_TOOLS = [
     name: "get_ftmd_spec",
     description:
       "Return the FTMD v1 Family Tree Markdown notation grammar and Tudor Dynasty example so you can author valid family trees.",
-    inputSchema: { type: "object", properties: {}, additionalProperties: false },
+    inputSchema: {
+      type: "object",
+      properties: {},
+      additionalProperties: false,
+    },
   },
   {
     name: "validate_family_tree",
@@ -48,8 +52,14 @@ export const MCP_TOOLS = [
       type: "object",
       required: ["ftmd"],
       properties: {
-        ftmd: { type: "string", description: "FTMD v1 family tree source text." },
-        indentSize: { type: "number", description: "Spaces per indentation level (default 2)." },
+        ftmd: {
+          type: "string",
+          description: "FTMD v1 family tree source text.",
+        },
+        indentSize: {
+          type: "number",
+          description: "Spaces per indentation level (default 2).",
+        },
       },
     },
   },
@@ -61,8 +71,14 @@ export const MCP_TOOLS = [
       type: "object",
       required: ["ftmd"],
       properties: {
-        ftmd: { type: "string", description: "FTMD v1 family tree source text." },
-        title: { type: "string", description: "Optional chart title override." },
+        ftmd: {
+          type: "string",
+          description: "FTMD v1 family tree source text.",
+        },
+        title: {
+          type: "string",
+          description: "Optional chart title override.",
+        },
         connectorShape: {
           type: "string",
           enum: ["curved", "elbow"],
@@ -77,12 +93,15 @@ export const MCP_RESOURCES = [
   {
     uri: "ftmd://spec",
     name: "FTMD v1 Notation Specification",
-    description: "Concise grammar and examples for authoring FTMD family trees.",
+    description:
+      "Concise grammar and examples for authoring FTMD family trees.",
     mimeType: "text/markdown",
   },
 ] as const;
 
-export async function handleMcpRequest(req: JsonRpcRequest): Promise<JsonRpcResponse | null> {
+export async function handleMcpRequest(
+  req: JsonRpcRequest,
+): Promise<JsonRpcResponse | null> {
   const id = req.id ?? null;
 
   if (req.method === "notifications/initialized") return null;
@@ -113,10 +132,16 @@ export async function handleMcpRequest(req: JsonRpcRequest): Promise<JsonRpcResp
       return {
         jsonrpc: "2.0",
         id,
-        result: { contents: [{ uri, mimeType: "text/markdown", text: FTMD_MCP_SPEC }] },
+        result: {
+          contents: [{ uri, mimeType: "text/markdown", text: FTMD_MCP_SPEC }],
+        },
       };
     }
-    return { jsonrpc: "2.0", id, error: { code: -32602, message: `Unknown resource URI: ${uri}` } };
+    return {
+      jsonrpc: "2.0",
+      id,
+      error: { code: -32602, message: `Unknown resource URI: ${uri}` },
+    };
   }
 
   if (req.method === "tools/list") {
@@ -137,7 +162,8 @@ export async function handleMcpRequest(req: JsonRpcRequest): Promise<JsonRpcResp
 
     if (name === "validate_family_tree") {
       const ftmd = String(args.ftmd ?? "");
-      const indentSize = typeof args.indentSize === "number" ? args.indentSize : undefined;
+      const indentSize =
+        typeof args.indentSize === "number" ? args.indentSize : undefined;
       const parsed = parseFamilyTree(ftmd, { indentSize });
       const summary = {
         ok: parsed.ok,
@@ -172,7 +198,9 @@ export async function handleMcpRequest(req: JsonRpcRequest): Promise<JsonRpcResp
       const { result: parsed, svg } = parseAndRenderFamilyTreeSvg(ftmd, {
         title,
         visualConfig: connectorShape
-          ? mergeFamilyTreeVisualConfig({ connectors: { shape: connectorShape } })
+          ? mergeFamilyTreeVisualConfig({
+              connectors: { shape: connectorShape },
+            })
           : undefined,
       });
 
@@ -198,10 +226,18 @@ export async function handleMcpRequest(req: JsonRpcRequest): Promise<JsonRpcResp
       };
     }
 
-    return { jsonrpc: "2.0", id, error: { code: -32601, message: `Unknown tool: ${name}` } };
+    return {
+      jsonrpc: "2.0",
+      id,
+      error: { code: -32601, message: `Unknown tool: ${name}` },
+    };
   }
 
-  return { jsonrpc: "2.0", id, error: { code: -32601, message: `Method not found: ${req.method}` } };
+  return {
+    jsonrpc: "2.0",
+    id,
+    error: { code: -32601, message: `Method not found: ${req.method}` },
+  };
 }
 
 /* Stdio transport when executed directly via `bun run mcp/server.ts` */
@@ -228,7 +264,10 @@ if (isDirectEntry) {
         const errRes: JsonRpcResponse = {
           jsonrpc: "2.0",
           id: null,
-          error: { code: -32700, message: err instanceof Error ? err.message : "Parse error" },
+          error: {
+            code: -32700,
+            message: err instanceof Error ? err.message : "Parse error",
+          },
         };
         process.stdout.write(`${JSON.stringify(errRes)}\n`);
       }

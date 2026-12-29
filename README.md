@@ -4,11 +4,19 @@
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-111113.svg)](./LICENSE)
 [![Notation: FTMD v1](https://img.shields.io/badge/notation-FTMD%20v1-111113.svg)](./docs/ftmd-v1.md)
+[![AI Entry: llms.txt](https://img.shields.io/badge/AI-llms.txt-111113.svg)](./llms.txt)
 [![MCP Ready](https://img.shields.io/badge/MCP-stdio%20%2B%20HTTP-111113.svg)](#mcp-server)
 
 # familytree
 
-Write a family tree as a nested Markdown list (**FTMD v1**) and get a deterministic, printable SVG instantly — usable as a **standalone offline-first app**, a **reusable TypeScript core + React embed for `goker.art`**, and an **MCP server** so AI assistants can generate clear family trees on demand.
+Open-source **FTMD v1** (Family Tree Markdown) parser, deterministic printable SVG engine, **MCP server**, and reusable **React / shadcn / Tailwind** studio components.
+
+> **Looking for the live hosted studio?** Use it directly at **[goker.art/familytree](https://goker.art/familytree)**.
+> This repository intentionally ships **no standalone web app runner** — it is a clean, isolated library, notation spec, MCP server, and embeddable component package ready for host apps (such as `goker.art`).
+
+---
+
+## FTMD v1 Notation (Human & AI Friendly)
 
 ```markdown
 <!-- ftmd v1 -->
@@ -21,56 +29,48 @@ Write a family tree as a nested Markdown list (**FTMD v1**) and get a determinis
         - Elizabeth I @elizabeth1 "Elizabeth I" [v] (1533-1603)
 ```
 
-- Notation specification: [`docs/ftmd-v1.md`](./docs/ftmd-v1.md) (FTMD v1 locked)
-- Built-in samples: [`public/samples`](./public/samples)
+- Full specification: [`docs/ftmd-v1.md`](./docs/ftmd-v1.md) (v1 locked)
+- Compact AI entry point: [`llms.txt`](./llms.txt)
+- Reference samples & SVG templates: [`samples/`](./samples) · [`templates/`](./templates)
 
 ---
 
-## Isolated Architecture (3 Reusable Surfaces)
+## Package Surfaces
 
 | Entrypoint | Purpose | Runtime |
 | :--- | :--- | :--- |
 | `@goker/familytree/core` (`src/core/index.ts`) | Zero-DOM FTMD v1 parser, validator & deterministic SVG renderer | Browser / Bun / Node |
 | `@goker/familytree/mcp` (`mcp/server.ts`) | JSON-RPC 2.0 MCP server (`stdio` + `handleMcpRequest` for HTTP routes) | Bun / Edge / Next.js API |
-| `@goker/familytree/embed` (`src/embed/index.ts`) | Embeddable React studio & quota host contract for `goker.art` | React 19 / Next.js 16 |
+| `@goker/familytree/embed` (`src/embed/index.ts`) | Reusable React 19 + shadcn/Tailwind `<FamilyTreeEditor />` + host quota contract | React 19 / Tailwind 4 |
 
 ---
 
 ## MCP Server
 
-Ask any MCP-compatible AI assistant *"Build the Tudor dynasty family tree"* or describe your own family conversationally:
+Connect to Claude, Gemini, Antigravity, or Cursor so an AI assistant can generate validated family trees from conversation:
 
 ```bash
 bun run mcp
 ```
 
-Exposed MCP capabilities:
-- **Resource:** `ftmd://spec` — compact FTMD v1 grammar & examples
-- **Tool:** `get_ftmd_spec` — returns the notation spec for zero-error generation
-- **Tool:** `validate_family_tree({ ftmd })` — parses & reports structure counts and line-level issues
-- **Tool:** `render_family_tree({ ftmd, title?, connectorShape? })` — outputs normalized FTMD + printable SVG
+- **Resource:** `ftmd://spec`
+- **Tools:** `get_ftmd_spec`, `validate_family_tree`, `render_family_tree`
 
----
+## Embedding in a React / shadcn / Tailwind App
 
-## Features & Privacy
+```tsx
+import { FamilyTreeEditor } from "@goker/familytree/embed";
 
-- Live SVG preview with pan/zoom (`+`, `-`, `0`) and print-ready mm sizing
-- Spouses, former spouses, adopted/step children, and custom tags
-- Card templates with local 4×6 cm portrait cropping
-- Everything stays local in browser **IndexedDB** (`familytree`) — nothing is uploaded
-- Export/import `.familytree.json`, `.ftmd`, or printable `.svg`
+export function FamilyTreePage() {
+  return <FamilyTreeEditor />;
+}
+```
 
-## Development
-
-Requires [Bun](https://bun.sh) 1.3+.
+## Verification
 
 ```bash
 bun install
-bun dev            # http://localhost:3000
-bun run typecheck
-bun run test       # Vitest FTMD v1 golden conformance + storage
-bun run test:mcp   # MCP server contract tests
-bun run build
+bun run verify   # Typecheck + 99 Vitest FTMD v1 conformance, storage & MCP tests
 ```
 
 ---

@@ -1,33 +1,56 @@
 "use client";
 
 import { AlertTriangle, X } from "lucide-react";
-import { type ErrorInfo, unstable_catchError } from "next/error";
-import { useEffect, useRef } from "react";
+import { Component, type ReactNode } from "react";
 import { Button } from "@/components/ui/button";
 
-function PreviewErrorFallback(
-  { resetKey }: { resetKey: string },
-  { error, reset }: ErrorInfo,
-) {
-  // Retry automatically once the input changes (e.g. the user keeps typing).
-  const initialKey = useRef(resetKey);
-  useEffect(() => {
-    if (resetKey !== initialKey.current) reset();
-  }, [resetKey, reset]);
-
-  return (
-    <div className="flex h-full flex-col items-center justify-center gap-3 p-6 text-center">
-      <AlertTriangle className="h-8 w-8 text-destructive" />
-      <p className="font-medium">The preview could not be rendered.</p>
-      <p className="max-w-md text-xs text-muted-foreground">{error.message}</p>
-      <Button variant="outline" size="sm" onClick={() => reset()}>
-        Try again
-      </Button>
-    </div>
-  );
+interface PreviewErrorBoundaryProps {
+  resetKey: string;
+  children: ReactNode;
 }
 
-export const PreviewErrorBoundary = unstable_catchError(PreviewErrorFallback);
+interface PreviewErrorBoundaryState {
+  error: Error | null;
+}
+
+export class PreviewErrorBoundary extends Component<
+  PreviewErrorBoundaryProps,
+  PreviewErrorBoundaryState
+> {
+  state: PreviewErrorBoundaryState = { error: null };
+
+  static getDerivedStateFromError(error: Error): PreviewErrorBoundaryState {
+    return { error };
+  }
+
+  componentDidUpdate(prevProps: PreviewErrorBoundaryProps): void {
+    if (this.state.error && prevProps.resetKey !== this.props.resetKey) {
+      this.setState({ error: null });
+    }
+  }
+
+  render(): ReactNode {
+    if (this.state.error) {
+      return (
+        <div className="flex h-full flex-col items-center justify-center gap-3 p-6 text-center">
+          <AlertTriangle className="h-8 w-8 text-destructive" />
+          <p className="font-medium">The preview could not be rendered.</p>
+          <p className="max-w-md text-xs text-muted-foreground">
+            {this.state.error.message}
+          </p>
+          <Button
+            variant="outline"
+            size="sm"
+            onClick={() => this.setState({ error: null })}
+          >
+            Try again
+          </Button>
+        </div>
+      );
+    }
+    return this.props.children;
+  }
+}
 
 export function StorageBanner({
   message,

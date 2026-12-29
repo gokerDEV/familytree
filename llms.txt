@@ -1,0 +1,40 @@
+# familytree — AI & Developer Entry Point (llms.txt)
+
+@goker/familytree is a reusable TypeScript library, MCP server, and React/shadcn/Tailwind component package for **FTMD v1** (Family Tree Markdown) -> deterministic printable SVG generation.
+
+This repository does NOT ship a standalone demo app. Live hosted studio: https://goker.art/familytree
+
+## Package Surfaces
+- `@goker/familytree/core` (`src/core/index.ts`): Zero-DOM FTMD v1 parser, validator, and SVG renderer.
+- `@goker/familytree/mcp` (`mcp/server.ts`): JSON-RPC 2.0 MCP server (stdio + reusable `handleMcpRequest`).
+- `@goker/familytree/embed` (`src/embed/index.ts`): Embeddable React/shadcn/Tailwind `<FamilyTreeEditor />` + host quota contract.
+
+## Documentation & Samples
+- Full FTMD v1 specification: `docs/ftmd-v1.md`
+- Sample trees: `samples/*.ftmd` (Tudors, Skywalker, Ottoman Dynasty, Romanovs, Addams, Stark, etc.)
+- Card SVG templates: `templates/*.svg`
+
+## FTMD v1 Quick Syntax
+```markdown
+<!-- ftmd v1 -->
+# Tudor Dynasty
+
+- Henry VII @henry7 "Henry VII" [v] (1457-1509)
+  - + Elizabeth of York @elizabeth_york (1466-1503)
+    - Henry VIII @henry8 "Henry VIII" [v] (1491-1547)
+      - x+ Anne Boleyn @anne_boleyn (1501-1536)
+        - Elizabeth I @elizabeth1 "Elizabeth I" [v] (1533-1603)
+```
+
+Prefixes:
+- `- Name @id "Label" [tag] (YYYY-YYYY) {note}` : person / biological child
+- `- + Partner @id` : current spouse / union
+- `- x+ Former Partner @id` : former spouse / union
+- `- a: Child @id` : adopted child
+- `- s: Child @id` : step child
+
+## MCP Tools
+- Resource `ftmd://spec`
+- `get_ftmd_spec()`
+- `validate_family_tree({ ftmd, indentSize? })`
+- `render_family_tree({ ftmd, title?, connectorShape? })`

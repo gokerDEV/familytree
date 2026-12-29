@@ -7,7 +7,7 @@ import {
   renderFamilyTreeSvg,
 } from "@/lib/familytree";
 
-const samplesDir = join(process.cwd(), "public", "samples");
+const samplesDir = join(process.cwd(), "samples");
 const samples = readdirSync(samplesDir).filter((f) => f.endsWith(".ftmd"));
 
 describe("bundled samples", () => {

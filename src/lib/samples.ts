@@ -25,11 +25,18 @@ export function isKnownSample(id: string): boolean {
   return SAMPLES.some((sample) => sample.value === id);
 }
 
-export async function fetchSample(id: string): Promise<string> {
+function normalizeBase(assetBasePath = ""): string {
+  return assetBasePath.replace(/\/+$/, "");
+}
+
+export async function fetchSample(
+  id: string,
+  assetBasePath = "",
+): Promise<string> {
   if (id === CUSTOM_SAMPLE_ID || !isKnownSample(id)) {
     throw new Error(`Unknown sample "${id}"`);
   }
-  const res = await fetch(`/samples/${id}.ftmd`);
+  const res = await fetch(`${normalizeBase(assetBasePath)}/samples/${id}.ftmd`);
   if (!res.ok) throw new Error(`Failed to load sample "${id}" (${res.status})`);
   return res.text();
 }
@@ -46,12 +53,17 @@ export function getCardTemplateLabel(id: string): string {
   return CARD_TEMPLATES.find((t) => t.value === id)?.label ?? "Card Template";
 }
 
-export async function fetchCardTemplate(id: string): Promise<string | null> {
+export async function fetchCardTemplate(
+  id: string,
+  assetBasePath = "",
+): Promise<string | null> {
   if (id === "default") return null;
   if (!CARD_TEMPLATE_IDS.includes(id)) {
     throw new Error(`Unknown card template "${id}"`);
   }
-  const res = await fetch(`/templates/${id}.svg`);
+  const res = await fetch(
+    `${normalizeBase(assetBasePath)}/templates/${id}.svg`,
+  );
   if (!res.ok) {
     throw new Error(`Failed to load card template "${id}" (${res.status})`);
   }

@@ -6,9 +6,9 @@ import {
   type FamilyTreeDataMap,
   type FamilyTreeVisualConfig,
   mergeFamilyTreeVisualConfig,
-} from "@/lib/familytree";
-import { CUSTOM_SAMPLE_ID, fetchSample, isKnownSample } from "@/lib/samples";
-import { type FamilyTreeProjectFile, FamilyTreeStorage } from "@/lib/storage";
+} from "../lib/familytree";
+import { CUSTOM_SAMPLE_ID, fetchSample, isKnownSample } from "../lib/samples";
+import { type FamilyTreeProjectFile, FamilyTreeStorage } from "../lib/storage";
 
 const SOURCE_WRITE_DELAY_MS = 300;
 
@@ -24,7 +24,7 @@ function describeError(error: unknown, action: string): string {
   return `Could not ${action}: ${message}`;
 }
 
-export function useFamilyTreeStore() {
+export function useFamilyTreeStore(assetBasePath = "") {
   const [status, setStatus] = useState<StoreStatus>("loading");
   const [persistent, setPersistent] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -87,7 +87,7 @@ export function useFamilyTreeStore() {
       let nextOriginal = nextSource;
       if (sample !== CUSTOM_SAMPLE_ID) {
         try {
-          nextOriginal = await fetchSample(sample);
+          nextOriginal = await fetchSample(sample, assetBasePath);
           nextSource = storedSource ?? nextOriginal;
         } catch (err) {
           console.error(err);
@@ -123,7 +123,7 @@ export function useFamilyTreeStore() {
     return () => {
       cancelled = true;
     };
-  }, []);
+  }, [assetBasePath]);
 
   /* ------------------------------ sources -------------------------------- */
 
@@ -193,7 +193,7 @@ export function useFamilyTreeStore() {
     }
 
     await run("load the sample", async () => {
-      const text = await fetchSample(sampleId);
+      const text = await fetchSample(sampleId, assetBasePath);
       setSourceState(text);
       setOriginalSource(text);
       setActiveSample(sampleId);

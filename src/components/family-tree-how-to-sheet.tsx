@@ -1,8 +1,8 @@
 "use client";
 
-import { buttonVariants } from "@/components/ui/button";
-import { ScrollArea } from "@/components/ui/scroll-area";
-import { Separator } from "@/components/ui/separator";
+import { buttonVariants } from "./ui/button";
+import { ScrollArea } from "./ui/scroll-area";
+import { Separator } from "./ui/separator";
 import {
   Sheet,
   SheetContent,
@@ -10,8 +10,8 @@ import {
   SheetHeader,
   SheetTitle,
   SheetTrigger,
-} from "@/components/ui/sheet";
-import { REPOSITORY_URL } from "@/lib/site";
+} from "./ui/sheet";
+import { REPOSITORY_URL } from "../lib/site";
 
 function Code({ children }: { children: string }) {
   return (

@@ -7,14 +7,14 @@ import {
   ContextMenuContent,
   ContextMenuItem,
   ContextMenuTrigger,
-} from "@/components/ui/context-menu";
-import { downloadFile, fileSlug } from "@/lib/download";
+} from "./ui/context-menu";
+import { downloadFile, fileSlug } from "../lib/download";
 import {
   type FamilyTreeDataMap,
   type FamilyTreeVisualConfig,
   parseAndRenderFamilyTreeSvg,
   withFtmdVersionDirective,
-} from "@/lib/familytree";
+} from "../lib/familytree";
 
 interface FamilyTreePreviewProps {
   source: string;

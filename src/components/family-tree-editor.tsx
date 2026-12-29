@@ -7,26 +7,31 @@ import {
   ResizableHandle,
   ResizablePanel,
   ResizablePanelGroup,
-} from "@/components/ui/resizable";
-import { useFamilyTreeStore } from "@/hooks/use-family-tree-store";
-import { downloadFile, fileSlug } from "@/lib/download";
-import { parseFamilyTree, withFtmdVersionDirective } from "@/lib/familytree";
-import { fetchCardTemplate } from "@/lib/samples";
-import { createProjectFile, parseProjectFile } from "@/lib/storage";
+} from "./ui/resizable";
+import { useFamilyTreeStore } from "../hooks/use-family-tree-store";
+import { downloadFile, fileSlug } from "../lib/download";
+import { parseFamilyTree, withFtmdVersionDirective } from "../lib/familytree";
+import { fetchCardTemplate } from "../lib/samples";
+import { createProjectFile, parseProjectFile } from "../lib/storage";
 import { FamilyTreeDataSheet } from "./family-tree-data-sheet";
 import { PreviewErrorBoundary, StorageBanner } from "./family-tree-feedback";
 import { FamilyTreeHeader } from "./family-tree-header";
 import { FamilyTreePreview } from "./family-tree-preview";
 
-export function FamilyTreeEditor() {
-  const store = useFamilyTreeStore();
+export interface FamilyTreeEditorProps {
+  /** Base URL prefix for `/samples/*.ftmd` and `/templates/*.svg` assets. */
+  assetBasePath?: string;
+}
+
+export function FamilyTreeEditor({ assetBasePath = "" }: FamilyTreeEditorProps = {}) {
+  const store = useFamilyTreeStore(assetBasePath);
   const { visualConfig, reportError } = store;
   const [isImagesSheetOpen, setIsImagesSheetOpen] = useState(false);
   const [templateSvg, setTemplateSvg] = useState<string | null>(null);
 
   useEffect(() => {
     let cancelled = false;
-    fetchCardTemplate(visualConfig.cardTemplateId)
+    fetchCardTemplate(visualConfig.cardTemplateId, assetBasePath)
       .then((svg) => {
         if (!cancelled) setTemplateSvg(svg);
       })
@@ -41,7 +46,7 @@ export function FamilyTreeEditor() {
     return () => {
       cancelled = true;
     };
-  }, [visualConfig.cardTemplateId, reportError]);
+  }, [visualConfig.cardTemplateId, reportError, assetBasePath]);
 
   const handleExportProject = () => {
     const source = withFtmdVersionDirective(store.source);

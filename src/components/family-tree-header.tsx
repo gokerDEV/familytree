@@ -3,18 +3,18 @@
 import { Dialog } from "@base-ui/react/dialog";
 import { Download, Image as ImageIcon, Paintbrush, Upload } from "lucide-react";
 import { useRef, useState } from "react";
-import { Button, buttonVariants } from "@/components/ui/button";
+import { Button, buttonVariants } from "./ui/button";
 import {
   Select,
   SelectContent,
   SelectItem,
   SelectTrigger,
   SelectValue,
-} from "@/components/ui/select";
-import { useSamples } from "@/hooks/use-samples";
-import type { FamilyTreeVisualConfig } from "@/lib/familytree";
-import { CARD_TEMPLATES, getCardTemplateLabel } from "@/lib/samples";
-import { REPOSITORY_URL } from "@/lib/site";
+} from "./ui/select";
+import { useSamples } from "../hooks/use-samples";
+import type { FamilyTreeVisualConfig } from "../lib/familytree";
+import { CARD_TEMPLATES, getCardTemplateLabel } from "../lib/samples";
+import { REPOSITORY_URL } from "../lib/site";
 import { FamilyTreeHowToSheet } from "./family-tree-how-to-sheet";
 import { FamilyTreeTemplateSheet } from "./family-tree-template-sheet";
 

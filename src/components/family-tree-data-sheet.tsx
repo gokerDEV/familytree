@@ -3,16 +3,16 @@
 import { Image as ImageIcon, Trash2, UploadCloud } from "lucide-react";
 import type React from "react";
 import { useMemo, useRef, useState } from "react";
-import { Button } from "@/components/ui/button";
-import { ScrollArea } from "@/components/ui/scroll-area";
-import { Separator } from "@/components/ui/separator";
+import { Button } from "./ui/button";
+import { ScrollArea } from "./ui/scroll-area";
+import { Separator } from "./ui/separator";
 import {
   Sheet,
   SheetContent,
   SheetHeader,
   SheetTitle,
-} from "@/components/ui/sheet";
-import { type FamilyTreeDataMap, parseFamilyTree } from "@/lib/familytree";
+} from "./ui/sheet";
+import { type FamilyTreeDataMap, parseFamilyTree } from "../lib/familytree";
 import { FamilyTreeImageCropDialog } from "./family-tree-image-crop-dialog";
 
 interface FamilyTreeDataSheetProps {

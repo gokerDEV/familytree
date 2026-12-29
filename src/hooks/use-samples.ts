@@ -1,6 +1,6 @@
-import { SAMPLES } from "@/lib/samples";
+import { SAMPLES } from "../lib/samples";
 
-export type { SampleItem } from "@/lib/samples";
+export type { SampleItem } from "../lib/samples";
 
 export function useSamples() {
   const getSampleLabel = (value: string): string =>

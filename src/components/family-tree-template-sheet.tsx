@@ -1,30 +1,30 @@
 "use client";
 
 import { Lock } from "lucide-react";
-import { Button } from "@/components/ui/button";
-import { Label } from "@/components/ui/label";
-import { ScrollArea } from "@/components/ui/scroll-area";
+import { Button } from "./ui/button";
+import { Label } from "./ui/label";
+import { ScrollArea } from "./ui/scroll-area";
 import {
   Select,
   SelectContent,
   SelectItem,
   SelectTrigger,
   SelectValue,
-} from "@/components/ui/select";
+} from "./ui/select";
 import {
   Sheet,
   SheetContent,
   SheetDescription,
   SheetHeader,
   SheetTitle,
-} from "@/components/ui/sheet";
-import { Slider } from "@/components/ui/slider";
-import { Switch } from "@/components/ui/switch";
+} from "./ui/sheet";
+import { Slider } from "./ui/slider";
+import { Switch } from "./ui/switch";
 import type {
   FamilyTreeConnectorShape,
   FamilyTreeLineStyle,
   FamilyTreeVisualConfig,
-} from "@/lib/familytree";
+} from "../lib/familytree";
 
 interface FamilyTreeTemplateSheetProps {
   open: boolean;

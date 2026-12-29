@@ -4,7 +4,7 @@ import {
   type FamilyTreeVisualConfig,
   FTMD_VERSION,
   mergeFamilyTreeVisualConfig,
-} from "@/lib/familytree";
+} from "./familytree";
 
 /* -------------------------------------------------------------------------- */
 /*                                   Schema                                   */

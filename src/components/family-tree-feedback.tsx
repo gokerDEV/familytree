@@ -2,7 +2,7 @@
 
 import { AlertTriangle, X } from "lucide-react";
 import { Component, type ReactNode } from "react";
-import { Button } from "@/components/ui/button";
+import { Button } from "./ui/button";
 
 interface PreviewErrorBoundaryProps {
   resetKey: string;
